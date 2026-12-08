@@ -1,0 +1,224 @@
+
+==============================================================================
+STAGE 0 : PROBLEM FORMULATION
+==============================================================================
+Universe : public events in India with expected attendance of 5,000 or more
+           (religious gatherings, rallies, concerts, sports celebrations,
+           processions, festival-day station surges), 2015-2025.
+Sample   : 1,600 events from 12 states, a venue registry of 420 venues and
+           incident reports (JSON) filed by police and SDMA for the same events.
+H1 : Peak crowd density differs across event types.
+H2 : Events without a filed crowd-risk plan have a higher rate of serious incidents
+     (injuries from crushing or a stampede).
+H3 : Serious incidents become sharply more likely above a density threshold
+     (expected near 4-5 persons per square metre).
+H4 : Emergency response time differs by level of inter-agency coordination.
+
+==============================================================================
+STAGE 1 : DATA GENERATION (venues.csv, events.csv, incident_reports.json)
+==============================================================================
+venues.csv            : (420, 8)
+events.csv            : (1618, 21)
+incident_reports.json : 547 nested records
+gate_sensor.csv       : 256 minute readings
+
+==============================================================================
+STAGE 2 : EXPLORATION AND VERACITY AUDIT
+==============================================================================
+JSON record example:
+ {
+ "event_ref": "EVT/2019/00005",
+ "reported_by": "District Police",
+ "trigger": "none",
+ "casualties": {
+  "injured": 9,
+  "dead": 0
+ },
+ "response": {
+  "first_ambulance_min": 18.0,
+  "agencies": [
+   "Fire",
+   "Police"
+  ],
+  "coordination": "Low"
+ },
+ "inquiry": {
+  "fir_registered": false,
+  "organiser_held_liable": false
+ },
+ "report_date": "2019-09-10"
+}
+
+Flattened JSON columns: ['event_ref', 'reported_by', 'trigger', 'report_date', 'casualties.injured', 'casualties.dead', 'response.first_ambulance_min', 'response.agencies', 'response.coordination', 'inquiry.fir_registered', 'inquiry.organiser_held_liable']
+
+Events: missing %
+ actual_attendance    9.02
+stewards_per_1000    5.01
+heat_index_c         3.40
+  density > 10 or <= 0 p/m2 (physically impossible)   : 13
+  police_per_1000 > 50 (count typed as ratio)         : 3
+  actual attendance > 5x expected                     : 0
+  exact duplicate event rows                          : 18
+  venues with area in acres                           : 74
+  events reported by 2 agencies (JSON)                : 55
+
+Incident severity distribution (0 none, 1 minor, 2 serious, 3 fatal):
+incident_severity
+0    1321
+1     141
+2      86
+3      52
+
+==============================================================================
+STAGE 3 : PREPROCESSING
+==============================================================================
+After de-duplication: 1600 events
+peak_density_ppm2    Z>3 flags   2 | Tukey flags  81 | fences [-2.79, 7.24]
+police_per_1000      Z>3 flags   3 | Tukey flags  44 | fences [-1.94, 7.15]
+Density readings between the upper fence and 10 p/m2 are real crush conditions and
+are kept. Only physically impossible values are set to missing.
+
+Venue areas converted from acres: 74; merged table (1600, 28)
+
+Actual-attendance imputation RMSE (persons) on 15% masked values:
+  Mean             81,798
+  Median           82,299
+  k-NN (k=7)       27,953
+  Regression       26,210
+
+Density smoothing: 10 equal-frequency bins, raw SD 2.112, bin-mean SD 2.072
+Incident reports: 547 -> 492 (SDMA count kept where both agencies reported)
+Year mismatch between event_ref and events.csv: 0
+
+Pearson r(log expected, log actual attendance) = 0.947 -> keep one + overshoot ratio
+Pearson r(control_room, cctv_cameras)          = 0.922
+Chi-square event_type x venue_type = 6400, dof=24, p=0.0e+00, Cramer's V=1.000 -> near duplicate
+Chi-square risk_plan x mock_drill  = 546.9, p=6.1e-121 (drills only happen with a plan)
+
+==============================================================================
+STAGE 3.7 : LEAKAGE-FREE PIPELINE (serious incident: severity >= 2)
+==============================================================================
+Serious-incident rate: 0.086 (n=1600)
+Pipeline ROC-AUC (preprocessing inside folds) : 0.950 +/- 0.017
+Preprocess-then-CV (contaminated)             : 0.951
+With post-event variables (injured, FIR)      : 1.000  <- target leakage
+
+Coefficients (log-odds, robust-scaled numerics):
+bin__risk_plan_filed                 -1.707
+bin__drone_surveillance              -1.091
+cat__event_type_Sports celebration   -1.053
+bin__control_room                    -0.993
+num__police_per_1000                 -0.563
+num__log_expected                     0.567
+cat__event_type_Political rally       0.571
+bin__single_entry_exit_route          0.797
+bin__surge_trigger                    1.447
+num__peak_density_ppm2                2.368
+
+==============================================================================
+STAGE 4 : DATA REDUCTION AND TRANSFORMATION
+==============================================================================
+PCA explained variance: [0.256 0.208 0.12  0.111 0.11  0.093 0.038 0.033 0.03 ] -> 5 PCs for 80%
+                       PC1   PC2
+peak_density_ppm2     0.52 -0.06
+evac_time_min         0.45 -0.10
+overshoot_ratio       0.18 -0.06
+police_per_1000       0.01  0.03
+stewards_per_1000     0.05  0.52
+cctv_cameras          0.07  0.52
+ambulances            0.48 -0.03
+accountability_index  0.08  0.66
+log_expected          0.50 -0.03
+
+Haar gate series: 256 -> 16 coefficients keeps 97.9% energy, RMSE 0.350 p/m2
+                  256 -> 32 coefficients RMSE 0.288
+Minutes above 4 p/m2: raw 14 readings (noisy), 32-coef reconstruction 12 (first alert at minute 147)
+
+log(density) = -0.25 + 0.87 log(attendance) + -0.87 log(area); R^2 = 0.699
+  -> 1,600 density values summarised by 3 parameters for planning estimates
+
+Silhouette: {2: 0.33, 3: 0.228, 4: 0.233, 5: 0.243, 6: 0.252} -> k = 2
+            n  density  evac_min  accountability  serious_rate
+cluster                                                       
+0        1301     1.74       7.3            4.63          0.02
+1         299     6.09      31.1            4.76          0.39
+
+Serious-incident share, true 0.0862 | SD over 300 10% samples: SRS 0.0221, stratified (event type x region) 0.0196
+
+Normalisation of evacuation time:
+  Min-Max  IQR of scaled bulk  0.061  max    1.00
+  Z-score  IQR of scaled bulk  0.661  max   10.07
+  Robust   IQR of scaled bulk  1.000  max   15.69
+
+Entropy cut points for density (p/m2): [3.68 5.15 6.57]
+  info gain supervised 0.1984 vs equal-width 0.1825
+                   count   mean
+peak_density_ppm2              
+(-inf, 3.675]       1229  0.012
+(3.675, 5.155]       164  0.091
+(5.155, 6.565]        95  0.263
+(6.565, inf]         112  0.741
+
+==============================================================================
+STAGE 5 : OLAP CUBE  (Region > State) x Year x Event type x Organiser
+==============================================================================
+Base cuboid cells: 886
+
+ROLL-UP to region:
+         events  serious_pct  deaths  plan_pct
+region                                       
+East       281          7.8   103.0      51.2
+North      518          7.1   246.0      45.8
+South      490          8.6   250.0      49.4
+West       311         11.9   301.0      45.7
+
+DRILL-DOWN North -> state -> event type (first 10):
+                                events  serious_pct
+state  event_type                                 
+Delhi  Political rally             12          0.0
+       Procession                  21          9.5
+       Religious congregation      11          0.0
+       Station festival surge      20          5.0
+       Temple festival             14         14.3
+Punjab Concert/celebrity            3         33.3
+       Political rally             26          3.8
+       Procession                  27          3.7
+       Religious congregation      31         12.9
+       Sports celebration           6         16.7
+
+SLICE year = 2024 by organiser:
+                   events  plan_pct  serious_pct
+organiser_type                                 
+Government            43      67.4         11.6
+Political party       28      17.9         10.7
+Private promoter      23      69.6          0.0
+Religious trust       58      25.9         12.1
+Sports body            3      66.7          0.0
+
+DICE (2022-25, religious events, density >= 4): 62 events, serious-incident rate 40.3%, plan filed in 46.8%
+
+PIVOT organiser x plan (serious-incident %):
+                   No plan  Plan filed
+organiser_type                       
+Government           15.1         8.7
+Political party       5.5         2.0
+Private promoter      4.7         0.0
+Religious trust      15.3         7.5
+Sports body          10.6         6.4
+
+==============================================================================
+STAGE 6 : HYPOTHESIS TESTS
+==============================================================================
+H1 ANOVA density ~ event type: F=42.05, p=8.47e-48, eta^2=0.137
+   Kruskal-Wallis: H=268.9, p=3.8e-55
+H2 Chi-square plan x serious = 12.06, p=5.15e-04; rate no plan 0.110 vs plan 0.060; odds ratio 1.94
+H3 point-biserial r(serious, density) = 0.575, p=9.5e-142; entropy cut points [3.68 5.15 6.57] p/m2
+H4 ANOVA response time ~ coordination: F=335.12, p=2.22e-92, eta^2=0.578; means [19.4, 10.4, 6.2] min (Low, Medium, High)
+
+Accountability: of 138 serious incidents, organiser held liable in 37.7%; FIR in 76.1%
+
+==============================================================================
+STAGE 7 : FIGURES
+==============================================================================
+Saved figures: ['fig1_distributions.png', 'fig2_preprocessing.png', 'fig3_reduction.png', 'fig4_correlation_anova.png', 'fig5_executive_dashboard.png']
+Done.

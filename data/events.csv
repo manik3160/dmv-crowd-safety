@@ -1,0 +1,1619 @@
+event_id,year,state,event_type,organiser_type,venue_code,expected_attendance,actual_attendance,peak_density_ppm2,risk_plan_filed,permit_obtained,mock_drill,control_room,police_per_1000,stewards_per_1000,cctv_cameras,drone_surveillance,ambulances,surge_trigger,heat_index_c,incident_severity
+E00001,2020,Andhra Pradesh,Procession,Government,V-0220,82200.0,98700.0,31.34,1,1,0,0,3.68,0.45,2,1,7,0,37.8,0
+E00002,2021,Tamil Nadu,Political rally,Political party,V-0268,56000.0,95200.0,2.52,0,1,0,1,3.49,1.9,17,0,5,0,27.6,0
+E00003,2025,Kerala,Political rally,Political party,V-0059,156600.0,263600.0,3.98,0,1,0,0,3.61,1.33,5,1,10,0,28.9,0
+E00004,2016,West Bengal,Temple festival,Religious trust,V-0171,65400.0,75100.0,4.01,1,1,0,1,3.98,2.57,23,0,7,0,34.9,0
+E00005,2019,West Bengal,Sports celebration,Government,V-0340,74300.0,172400.0,4.92,0,0,0,0,3.16,1.26,4,1,6,0,32.2,1
+E00006,2020,Maharashtra,Temple festival,Religious trust,V-0256,79800.0,83200.0,9.51,1,1,1,1,2.87,0.97,16,0,5,0,29.4,2
+E00007,2019,Andhra Pradesh,Station festival surge,Government,V-0111,59700.0,66500.0,1.78,1,1,0,1,1.26,2.83,18,0,3,0,35.7,0
+E00008,2023,Punjab,Religious congregation,Religious trust,V-0308,187800.0,207200.0,2.61,0,0,0,1,3.2,1.69,23,1,12,0,26.4,0
+E00009,2025,Gujarat,Temple festival,Government,V-0091,139100.0,108600.0,7.14,1,1,1,1,5.1,0.47,25,0,5,0,34.9,2
+E00010,2017,Rajasthan,Temple festival,Religious trust,V-0073,57700.0,45800.0,2.8,0,0,0,0,1.2,,6,0,6,0,28.1,1
+E00011,2022,Andhra Pradesh,Procession,Government,V-0220,28900.0,26600.0,0.34,0,1,0,1,5.23,1.71,27,0,3,0,38.3,0
+E00012,2021,Delhi,Political rally,Political party,V-0193,31300.0,42500.0,0.38,0,0,0,1,2.07,0.58,26,0,3,1,35.3,0
+E00013,2017,Punjab,Procession,Political party,V-0175,100700.0,,3.98,1,1,0,1,0.55,4.59,26,0,4,0,35.1,0
+E00014,2023,Maharashtra,Political rally,Political party,V-0420,66500.0,84900.0,0.26,0,0,0,0,3.8,1.06,4,0,3,1,31.0,0
+E00015,2022,Maharashtra,Temple festival,Religious trust,V-0112,45600.0,58100.0,2.51,0,0,0,1,3.27,0.82,25,0,3,0,38.2,0
+E00016,2024,Kerala,Procession,Political party,V-0127,21000.0,12700.0,1.6,0,1,0,0,3.41,1.22,6,0,3,0,35.5,0
+E00017,2024,Karnataka,Sports celebration,Sports body,V-0050,34000.0,,4.47,1,1,0,1,2.23,1.82,17,0,7,0,31.7,0
+E00018,2017,Rajasthan,Station festival surge,Government,V-0335,24700.0,37800.0,1.69,1,1,1,1,5.44,2.03,22,0,4,1,33.9,0
+E00019,2019,Maharashtra,Political rally,Political party,V-0404,60100.0,45700.0,0.76,0,1,0,0,2.63,0.42,5,0,3,1,31.4,1
+E00020,2020,Delhi,Temple festival,Religious trust,V-0416,23200.0,20000.0,0.51,0,1,0,0,3.82,0.03,4,0,2,0,36.6,0
+E00021,2023,Karnataka,Temple festival,Religious trust,V-0104,35300.0,37000.0,5.74,1,1,1,1,2.3,0.21,28,0,2,1,41.6,2
+E00022,2025,Delhi,Station festival surge,Government,V-0280,26600.0,24200.0,2.94,1,1,0,1,2.15,4.26,18,1,2,0,34.6,0
+E00023,2016,Punjab,Political rally,Political party,V-0240,20500.0,,0.42,0,0,0,0,2.36,,4,0,8,0,38.1,0
+E00024,2020,Bihar,Political rally,Political party,V-0281,41900.0,71700.0,0.72,1,0,1,0,2.99,0.9,2,0,9,0,40.6,0
+E00025,2022,Rajasthan,Political rally,Political party,V-0149,77600.0,74800.0,0.89,0,0,0,1,2.05,3.68,19,0,7,0,31.5,0
+E00026,2022,West Bengal,Religious congregation,Religious trust,V-0345,170100.0,203500.0,2.38,0,0,0,1,1.42,0.11,30,0,8,0,32.2,0
+E00027,2020,Gujarat,Temple festival,Religious trust,V-0305,17400.0,24000.0,1.43,0,1,0,0,2.17,1.55,4,0,3,0,27.5,0
+E00028,2016,Punjab,Political rally,Political party,V-0308,31900.0,20000.0,0.02,0,0,0,0,2.59,0.77,9,0,6,0,36.3,0
+E00029,2015,Delhi,Religious congregation,Government,V-0193,227100.0,246200.0,2.91,0,0,0,0,4.1,1.36,6,0,15,0,,0
+E00030,2015,Karnataka,Sports celebration,Government,V-0201,86800.0,117700.0,1.8,1,1,0,1,1.54,4.08,17,0,5,0,27.5,0
+E00031,2022,Uttar Pradesh,Concert/celebrity,Private promoter,V-0396,63400.0,47300.0,1.31,1,0,0,1,2.3,2.92,17,0,6,0,29.2,0
+E00032,2023,West Bengal,Concert/celebrity,Private promoter,V-0064,27000.0,25500.0,-0.03,0,0,0,1,2.92,,15,1,4,0,31.7,0
+E00033,2024,Karnataka,Religious congregation,Government,V-0307,361200.0,271300.0,3.52,1,1,1,1,0.95,2.24,19,0,13,0,35.3,0
+E00034,2022,Andhra Pradesh,Procession,Government,V-0103,61500.0,39100.0,2.46,1,1,0,0,0.29,6.59,5,0,2,0,34.6,0
+E00035,2015,Punjab,Concert/celebrity,Private promoter,V-0320,36500.0,43200.0,5.21,0,0,0,0,3.31,0.87,5,0,2,0,32.6,2
+E00036,2024,Maharashtra,Temple festival,Religious trust,V-0256,52800.0,46800.0,6.85,0,1,0,1,1.44,3.93,28,1,7,0,33.5,1
+E00037,2023,Gujarat,Station festival surge,Government,V-0371,21600.0,35400.0,1.05,1,1,0,1,4.12,1.17,22,0,4,0,26.2,0
+E00038,2018,Rajasthan,Religious congregation,Government,V-0051,141900.0,86700.0,0.77,1,1,1,1,1.32,0.57,16,1,4,0,33.2,0
+E00039,2019,West Bengal,Station festival surge,Government,V-0039,135700.0,161100.0,5.84,1,1,0,1,0.8,0.53,22,0,9,0,31.2,2
+E00040,2021,Maharashtra,Temple festival,Government,V-0219,56800.0,70400.0,5.67,1,0,1,1,3.4,0.27,22,1,6,0,33.5,3
+E00041,2019,Uttar Pradesh,Temple festival,Religious trust,V-0125,20300.0,14200.0,2.88,1,1,1,1,2.88,0.71,25,1,3,0,35.5,0
+E00042,2017,Karnataka,Political rally,Political party,V-0344,34900.0,38100.0,0.66,0,0,0,1,4.55,1.44,16,1,5,0,36.3,0
+E00043,2023,Kerala,Temple festival,Religious trust,V-0022,16600.0,19500.0,1.31,0,0,0,0,1.66,0.8,1,0,3,0,35.5,0
+E00044,2025,Uttar Pradesh,Concert/celebrity,Private promoter,V-0287,24800.0,33400.0,1.28,1,1,1,1,1.0,0.5,21,1,3,0,32.2,0
+E00045,2022,Bihar,Political rally,Political party,V-0197,89900.0,101700.0,2.61,1,1,1,0,0.88,0.16,4,1,4,0,26.7,0
+E00046,2018,Uttar Pradesh,Procession,Religious trust,V-0208,18100.0,19100.0,0.77,0,1,0,1,2.19,3.08,26,1,3,0,33.2,0
+E00047,2019,Rajasthan,Religious congregation,Government,V-0099,42600.0,32100.0,0.14,1,1,1,1,1.14,0.7,22,0,2,0,32.0,0
+E00048,2017,Karnataka,Procession,Religious trust,V-0179,31500.0,44100.0,2.0,0,1,0,0,4.86,0.48,8,0,14,0,30.0,0
+E00049,2016,West Bengal,Temple festival,Religious trust,V-0216,40100.0,60900.0,2.18,1,1,1,0,3.53,0.5,4,0,6,0,25.2,0
+E00050,2017,Maharashtra,Concert/celebrity,Private promoter,V-0339,33600.0,53700.0,1.42,1,1,1,1,4.07,1.13,18,0,2,1,37.1,0
+E00051,2021,Punjab,Religious congregation,Government,V-0023,60400.0,66400.0,1.44,1,1,0,1,3.29,2.36,29,0,3,0,35.4,0
+E00052,2020,Karnataka,Temple festival,Government,V-0104,64500.0,,8.92,0,1,0,0,0.92,1.15,4,0,2,0,29.6,3
+E00053,2025,Bihar,Religious congregation,Government,V-0016,52700.0,,1.7,1,1,1,1,2.48,1.97,19,1,5,1,27.7,0
+E00054,2020,West Bengal,Sports celebration,Sports body,V-0064,104000.0,160400.0,4.02,1,1,1,0,1.18,4.98,4,0,10,0,30.8,0
+E00055,2017,Gujarat,Concert/celebrity,Private promoter,V-0014,53000.0,66500.0,4.74,1,1,1,0,0.58,1.64,4,0,3,0,33.9,0
+E00056,2025,West Bengal,Temple festival,Government,V-0006,11200.0,13300.0,1.01,0,0,0,0,3.19,0.91,2,0,3,0,36.7,0
+E00057,2021,Rajasthan,Temple festival,Government,V-0122,20100.0,18300.0,1.32,1,1,0,1,3.28,0.66,27,1,4,0,,0
+E00058,2025,Bihar,Religious congregation,Religious trust,V-0281,483200.0,689400.0,6.81,0,0,0,1,1.27,0.31,20,1,27,0,35.1,2
+E00059,2025,Bihar,Procession,Political party,V-0381,52300.0,38400.0,1.73,0,0,0,1,3.87,2.78,20,0,3,0,32.8,0
+E00060,2015,Karnataka,Temple festival,Religious trust,V-0298,33100.0,32100.0,3.32,0,1,0,1,1.53,1.12,20,0,4,0,38.4,0
+E00061,2022,Gujarat,Procession,Religious trust,V-0233,29300.0,38900.0,0.3,0,1,0,0,1.31,2.29,7,0,8,0,36.6,0
+E00062,2021,Tamil Nadu,Temple festival,Religious trust,V-0046,36900.0,45700.0,6.68,0,0,0,1,3.13,0.93,19,0,4,0,,1
+E00063,2017,Karnataka,Station festival surge,Government,V-0212,66400.0,69100.0,4.36,1,1,0,0,2.63,3.14,1,0,2,0,39.7,0
+E00064,2022,Bihar,Political rally,Political party,V-0386,19300.0,24700.0,0.2,0,1,0,0,1.9,0.76,2,0,1,0,32.1,0
+E00065,2022,Andhra Pradesh,Procession,Religious trust,V-0103,17900.0,11600.0,0.54,0,0,0,1,0.81,3.61,15,0,2,1,25.2,0
+E00066,2023,Uttar Pradesh,Religious congregation,Religious trust,V-0326,89600.0,66500.0,1.24,1,1,1,1,5.02,,19,1,11,0,33.1,0
+E00067,2018,Karnataka,Political rally,Political party,V-0002,80200.0,90200.0,2.5,1,1,0,1,4.0,0.85,18,0,5,1,31.2,0
+E00068,2025,Maharashtra,Concert/celebrity,Private promoter,V-0352,40900.0,35000.0,4.19,0,1,0,1,2.43,6.36,16,1,5,0,34.2,0
+E00069,2023,Bihar,Political rally,Political party,V-0016,38400.0,45900.0,0.76,0,1,0,1,5.08,1.0,23,0,4,0,36.9,0
+E00070,2024,Maharashtra,Temple festival,Religious trust,V-0087,71900.0,89200.0,6.78,0,1,0,0,3.78,0.82,5,1,3,0,35.9,3
+E00071,2019,Gujarat,Station festival surge,Government,V-0331,23000.0,31600.0,1.23,0,0,0,0,3.68,4.74,5,1,3,0,35.2,0
+E00072,2017,Uttar Pradesh,Procession,Religious trust,V-0355,14000.0,16800.0,0.24,0,0,0,0,4.2,2.8,4,1,3,0,,0
+E00073,2025,Uttar Pradesh,Station festival surge,Government,V-0096,36800.0,39200.0,4.99,1,1,0,1,2.75,4.53,26,0,3,0,35.7,1
+E00074,2024,Uttar Pradesh,Sports celebration,Government,V-0017,102100.0,77200.0,2.3,0,1,0,0,2.39,3.7,2,0,3,0,35.3,0
+E00075,2024,Maharashtra,Religious congregation,Religious trust,V-0332,106300.0,149400.0,4.27,1,1,1,1,7.51,5.64,28,1,8,0,32.2,0
+E00076,2021,Kerala,Station festival surge,Government,V-0160,63500.0,105900.0,7.86,0,0,0,0,3.91,1.0,7,1,6,0,28.8,3
+E00077,2017,Maharashtra,Temple festival,Religious trust,V-0285,49800.0,50300.0,2.49,0,1,0,0,3.28,3.69,2,0,8,0,32.9,0
+E00078,2022,Uttar Pradesh,Political rally,Political party,V-0302,51900.0,52000.0,0.47,1,1,0,1,4.41,1.94,29,1,7,0,29.3,0
+E00079,2025,Tamil Nadu,Sports celebration,Sports body,V-0055,76800.0,68500.0,1.58,1,1,0,1,3.94,2.76,24,0,5,1,29.9,0
+E00080,2021,Punjab,Sports celebration,Sports body,V-0320,80100.0,92500.0,2.61,0,0,0,0,0.85,2.68,6,0,4,0,,0
+E00081,2015,Andhra Pradesh,Political rally,Political party,V-0189,69700.0,105800.0,0.68,0,1,0,0,4.73,1.26,3,0,2,0,31.7,0
+E00082,2022,Uttar Pradesh,Procession,Government,V-0255,19800.0,17600.0,0.49,1,1,1,1,0.69,2.19,26,0,6,0,42.9,0
+E00083,2019,Bihar,Concert/celebrity,Private promoter,V-0322,43100.0,,0.34,1,1,1,0,0.4,2.51,1,0,4,0,35.0,0
+E00084,2025,Maharashtra,Temple festival,Religious trust,V-0415,42600.0,49400.0,2.45,1,1,0,1,2.01,6.04,22,0,4,0,42.4,0
+E00085,2020,Kerala,Sports celebration,Sports body,V-0217,110200.0,154300.0,8.57,0,0,0,0,1.66,0.91,3,0,4,0,28.9,2
+E00086,2016,Uttar Pradesh,Temple festival,Religious trust,V-0304,43900.0,33100.0,2.68,1,1,0,0,2.48,4.56,1,0,2,0,39.4,0
+E00087,2021,Punjab,Religious congregation,Religious trust,V-0053,163700.0,174000.0,0.64,1,1,1,1,1.75,0.93,19,1,7,1,34.6,0
+E00088,2015,Bihar,Procession,Political party,V-0080,75200.0,79300.0,8.23,1,1,1,1,6.48,2.0,19,0,7,0,35.7,1
+E00089,2022,Punjab,Temple festival,Religious trust,V-0286,19000.0,19600.0,0.67,0,1,0,0,4.75,,2,0,1,0,26.3,0
+E00090,2015,Karnataka,Station festival surge,Government,V-0212,16300.0,12200.0,0.93,0,1,0,1,2.31,2.74,25,0,9,0,30.5,0
+E00091,2018,Rajasthan,Religious congregation,Religious trust,V-0187,90700.0,82800.0,1.03,0,1,0,0,1.79,0.93,3,1,7,0,41.2,0
+E00092,2021,Andhra Pradesh,Religious congregation,Religious trust,V-0162,263800.0,244300.0,4.88,0,0,0,0,0.89,0.56,2,1,13,0,35.8,2
+E00093,2015,Rajasthan,Sports celebration,Government,V-0238,118900.0,204400.0,3.25,1,1,1,0,1.11,0.97,2,0,7,0,34.0,0
+E00094,2018,Maharashtra,Station festival surge,Government,V-0107,14400.0,14600.0,0.89,1,1,1,1,1.0,1.62,23,0,0,0,29.1,0
+E00095,2022,Gujarat,Temple festival,Religious trust,V-0040,15900.0,18900.0,1.17,1,1,1,1,0.41,6.22,21,0,3,0,38.9,0
+E00096,2016,West Bengal,Procession,Government,V-0351,13100.0,,0.67,1,1,1,0,1.89,0.75,1,0,2,1,33.3,0
+E00097,2018,West Bengal,Political rally,Political party,V-0242,46000.0,37800.0,0.43,0,0,0,0,5.67,1.47,4,0,4,0,35.5,0
+E00098,2024,Uttar Pradesh,Station festival surge,Government,V-0397,47500.0,76500.0,4.72,1,0,0,1,3.87,2.65,22,0,5,0,31.9,0
+E00099,2020,Tamil Nadu,Procession,Political party,V-0095,42300.0,35000.0,0.89,0,0,0,0,0.72,0.4,7,1,2,0,34.4,0
+E00100,2018,Gujarat,Religious congregation,Religious trust,V-0086,104900.0,128600.0,2.11,1,0,0,1,3.04,5.36,17,0,8,0,33.5,0
+E00101,2025,Tamil Nadu,Political rally,Political party,V-0194,88500.0,75700.0,0.7,1,1,1,1,3.45,6.27,26,1,4,0,35.9,0
+E00102,2024,Maharashtra,Concert/celebrity,Private promoter,V-0218,25700.0,29100.0,0.9,0,0,0,1,0.91,1.2,28,1,4,0,27.4,0
+E00103,2018,Gujarat,Temple festival,Religious trust,V-0075,43100.0,,4.96,1,1,0,1,1.98,0.76,24,1,7,1,38.6,1
+E00104,2019,Karnataka,Religious congregation,Government,V-0021,96500.0,129900.0,3.51,1,1,0,1,2.64,3.62,24,0,8,0,30.0,0
+E00105,2020,Tamil Nadu,Procession,Religious trust,V-0010,23700.0,33800.0,4.53,0,1,0,0,3.26,0.49,1,1,2,0,32.9,1
+E00106,2016,Rajasthan,Procession,Religious trust,V-0170,25700.0,35200.0,2.07,0,0,0,0,5.36,3.48,4,0,1,0,31.4,0
+E00107,2025,Kerala,Procession,Government,V-0191,30000.0,27800.0,2.34,1,1,0,0,4.75,1.73,6,0,3,0,30.6,0
+E00108,2022,Karnataka,Political rally,Political party,V-0002,46100.0,75900.0,2.23,0,1,0,0,2.59,0.56,5,0,4,0,35.8,0
+E00109,2022,Maharashtra,Concert/celebrity,Private promoter,V-0254,26900.0,34600.0,5.28,1,1,0,1,2.56,1.0,28,0,4,0,30.3,1
+E00110,2021,Kerala,Temple festival,Religious trust,V-0037,38800.0,35400.0,2.76,0,1,0,0,0.42,1.06,6,0,1,1,32.6,0
+E00111,2025,Karnataka,Religious congregation,Government,V-0021,111700.0,184700.0,2.42,1,1,1,1,1.57,0.38,26,1,9,1,33.6,0
+E00112,2020,West Bengal,Temple festival,Religious trust,V-0165,44800.0,48500.0,1.48,0,1,0,0,3.09,,2,0,5,0,29.2,1
+E00113,2019,Andhra Pradesh,Sports celebration,Sports body,V-0324,57300.0,,1.48,1,1,0,1,0.84,6.84,30,0,9,0,30.5,0
+E00114,2022,Bihar,Concert/celebrity,Private promoter,V-0076,23300.0,22400.0,0.99,1,1,1,0,3.78,0.36,3,0,3,0,34.6,0
+E00115,2021,West Bengal,Sports celebration,Sports body,V-0126,47600.0,71300.0,2.7,1,1,1,1,1.68,3.52,22,0,3,0,30.1,0
+E00116,2023,Tamil Nadu,Religious congregation,Government,V-0194,261100.0,276100.0,2.48,1,1,1,1,1.22,3.3,27,0,16,1,34.9,0
+E00117,2017,Bihar,Temple festival,Religious trust,V-0316,27000.0,26700.0,0.96,0,1,0,0,2.92,1.3,3,0,3,0,26.7,0
+E00118,2015,Uttar Pradesh,Concert/celebrity,Private promoter,V-0248,107700.0,107100.0,5.53,1,1,0,0,1.4,,3,1,9,0,29.6,0
+E00119,2015,Maharashtra,Political rally,Political party,V-0158,27500.0,36800.0,2.25,0,1,0,1,1.12,4.11,26,0,3,0,37.4,0
+E00120,2021,Bihar,Station festival surge,Government,V-0270,92400.0,113900.0,8.66,1,1,1,1,1.99,6.42,23,0,6,0,28.4,2
+E00121,2020,Rajasthan,Procession,Religious trust,V-0174,21900.0,28500.0,1.74,0,1,0,1,0.47,1.69,24,0,2,0,28.2,0
+E00122,2021,Bihar,Concert/celebrity,Private promoter,V-0322,178500.0,249900.0,1.41,1,1,1,1,3.36,3.61,24,1,20,0,31.6,0
+E00123,2015,West Bengal,Political rally,Political party,V-0242,86400.0,82200.0,1.24,1,1,1,1,1.09,4.5,18,0,5,0,34.2,0
+E00124,2025,Maharashtra,Procession,Government,V-0151,17400.0,15900.0,0.47,0,1,0,0,4.54,1.35,6,1,2,0,35.8,0
+E00125,2025,Maharashtra,Temple festival,Religious trust,V-0285,62600.0,49500.0,6.0,0,0,0,0,0.51,0.24,4,1,3,0,37.9,0
+E00126,2016,Punjab,Sports celebration,Sports body,V-0294,63200.0,181600.0,2.33,1,1,1,1,2.09,1.3,19,0,4,0,29.6,0
+E00127,2021,Uttar Pradesh,Station festival surge,Government,V-0405,51500.0,,5.16,1,1,1,1,0.69,0.01,28,1,4,0,29.2,0
+E00128,2025,Rajasthan,Temple festival,Religious trust,V-0122,63100.0,79800.0,3.18,0,1,0,1,2.38,0.93,27,1,8,0,30.2,1
+E00129,2015,Kerala,Sports celebration,Sports body,V-0217,87400.0,106700.0,2.17,0,1,0,0,1.17,2.38,5,0,8,0,29.8,0
+E00130,2015,West Bengal,Procession,Political party,V-0034,18500.0,,0.63,0,0,0,1,3.69,0.57,23,0,2,0,,0
+E00131,2021,Bihar,Concert/celebrity,Private promoter,V-0311,94200.0,139500.0,2.3,0,1,0,1,1.26,,27,1,6,0,27.6,0
+E00132,2017,Maharashtra,Political rally,Political party,V-0019,89700.0,79400.0,1.26,0,0,0,0,2.87,0.45,6,0,2,0,29.2,0
+E00133,2016,Uttar Pradesh,Procession,Political party,V-0264,83300.0,78100.0,2.23,0,1,0,0,1.46,,3,0,3,0,,0
+E00134,2016,Maharashtra,Temple festival,Religious trust,V-0112,40600.0,,2.54,0,0,0,1,1.8,0.41,19,0,4,1,30.0,1
+E00135,2022,Karnataka,Political rally,Political party,V-0094,46500.0,,1.03,1,1,0,1,3.99,1.53,23,1,5,0,31.3,0
+E00136,2024,West Bengal,Concert/celebrity,Private promoter,V-0389,32100.0,30300.0,1.97,1,1,1,1,2.23,2.06,23,0,4,1,35.5,0
+E00137,2022,Uttar Pradesh,Procession,Government,V-0328,42900.0,62600.0,4.66,0,0,0,1,4.08,1.47,30,0,4,0,34.3,1
+E00138,2021,Uttar Pradesh,Procession,Government,V-0150,55000.0,75600.0,4.48,0,1,0,0,4.35,1.59,5,1,7,0,37.1,0
+E00139,2018,Maharashtra,Political rally,Political party,V-0357,68300.0,129500.0,1.12,0,0,0,0,1.37,0.23,4,0,11,0,26.8,0
+E00140,2015,Karnataka,Religious congregation,Religious trust,V-0021,436400.0,423700.0,3.24,0,0,0,0,3.35,0.93,2,0,21,0,37.3,1
+E00141,2018,Rajasthan,Concert/celebrity,Private promoter,V-0301,54100.0,33800.0,0.2,1,1,1,1,1.31,1.23,34,0,7,1,38.4,0
+E00142,2025,Uttar Pradesh,Procession,Government,V-0318,27000.0,47000.0,2.84,1,1,1,1,0.46,0.57,15,1,4,0,37.8,0
+E00143,2025,Maharashtra,Procession,Political party,V-0412,17600.0,,0.48,1,1,1,1,0.31,,29,1,2,0,34.2,0
+E00144,2020,Kerala,Station festival surge,Government,V-0202,29200.0,20700.0,0.66,1,1,1,1,3.14,2.05,16,1,1,0,40.4,0
+E00145,2025,Punjab,Religious congregation,Government,V-0184,106700.0,122900.0,1.99,1,1,1,1,0.89,3.76,34,1,5,0,31.0,0
+E00146,2023,Rajasthan,Religious congregation,Government,V-0267,93100.0,103500.0,4.33,1,1,1,1,5.47,1.32,26,1,10,0,37.8,0
+E00147,2015,Punjab,Political rally,Political party,V-0308,82500.0,128000.0,1.55,0,1,0,1,2.25,0.93,16,0,6,1,29.7,0
+E00148,2023,Bihar,Procession,Religious trust,V-0381,67100.0,79800.0,3.09,0,0,0,0,1.97,2.51,3,1,5,0,32.1,1
+E00149,2016,Bihar,Sports celebration,Government,V-0400,51700.0,,1.39,1,1,1,0,6.14,1.83,6,0,5,0,21.9,0
+E00150,2023,Kerala,Station festival surge,Government,V-0068,51600.0,42000.0,1.88,1,1,0,1,2.79,2.17,22,0,4,0,37.9,0
+E00151,2022,Delhi,Station festival surge,Government,V-0276,25700.0,,0.66,0,1,0,0,0.84,1.25,3,0,1,0,27.8,0
+E00152,2018,Punjab,Political rally,Political party,V-0308,66000.0,77500.0,1.39,0,0,0,0,4.88,0.53,5,1,5,1,38.5,0
+E00153,2016,Gujarat,Sports celebration,Government,V-0252,52600.0,,1.74,1,0,0,1,4.32,0.69,17,0,4,0,32.1,0
+E00154,2024,Delhi,Temple festival,Government,V-0343,30400.0,35700.0,5.72,1,1,0,0,3.14,4.81,4,0,0,1,33.1,2
+E00155,2017,Maharashtra,Procession,Government,V-0205,123500.0,204300.0,6.68,1,1,0,0,6.8,0.7,5,1,17,0,28.2,2
+E00156,2021,Gujarat,Religious congregation,Government,V-0237,108400.0,129400.0,1.59,1,1,0,1,3.74,2.36,28,1,11,0,35.5,0
+E00157,2025,Uttar Pradesh,Temple festival,Government,V-0159,96500.0,90600.0,7.61,1,1,1,1,1.8,0.55,32,0,3,0,25.6,0
+E00158,2020,Tamil Nadu,Concert/celebrity,Private promoter,V-0391,107900.0,89500.0,1.63,1,1,0,0,1.4,0.79,5,0,8,0,32.8,0
+E00159,2023,West Bengal,Temple festival,Religious trust,V-0171,39300.0,44600.0,2.75,0,0,0,0,3.18,1.24,4,0,3,0,35.7,1
+E00160,2020,West Bengal,Temple festival,Religious trust,V-0006,59500.0,57500.0,2.4,0,0,0,0,2.65,2.38,2,0,3,0,27.3,0
+E00161,2017,Tamil Nadu,Political rally,Political party,V-0105,86300.0,128900.0,0.86,0,0,0,1,3.52,0.53,19,0,3,0,35.9,0
+E00162,2016,Karnataka,Religious congregation,Religious trust,V-0094,69300.0,80200.0,1.08,0,1,0,0,1.27,0.78,6,0,9,0,33.9,0
+E00163,2020,West Bengal,Station festival surge,Government,V-0039,29600.0,25900.0,1.55,1,1,1,1,1.47,1.0,19,1,1,0,33.9,0
+E00164,2024,Tamil Nadu,Sports celebration,Sports body,V-0272,111100.0,90900.0,3.46,0,0,0,0,5.19,0.77,5,0,5,0,25.4,1
+E00165,2018,Maharashtra,Political rally,Political party,V-0380,71100.0,90900.0,0.41,1,1,0,1,1.41,6.84,18,1,6,0,25.9,0
+E00166,2025,Andhra Pradesh,Concert/celebrity,Private promoter,V-0324,55400.0,71400.0,1.8,1,1,0,0,2.78,1.76,7,1,4,0,36.7,0
+E00167,2023,Maharashtra,Station festival surge,Government,V-0365,60500.0,64600.0,6.13,1,1,1,0,0.51,8.26,2,0,4,1,,2
+E00168,2020,Gujarat,Concert/celebrity,Private promoter,V-0147,31200.0,32700.0,1.32,0,1,0,0,1.42,1.78,4,1,5,0,33.4,0
+E00169,2015,Kerala,Religious congregation,Religious trust,V-0229,90200.0,126300.0,2.12,1,1,0,1,5.44,,21,0,10,0,,0
+E00170,2021,Maharashtra,Political rally,Political party,V-0144,45000.0,53600.0,0.07,0,1,0,1,2.07,1.9,20,0,5,0,28.5,0
+E00171,2020,Karnataka,Political rally,Political party,V-0021,46000.0,57800.0,0.7,0,0,0,0,1.02,0.95,6,0,5,1,32.2,0
+E00172,2020,Karnataka,Temple festival,Religious trust,V-0063,31200.0,29300.0,2.65,1,1,0,1,4.49,1.32,20,0,4,0,37.5,0
+E00173,2024,Gujarat,Religious congregation,Religious trust,V-0086,353400.0,,2.22,0,1,0,1,5.25,0.49,17,1,12,0,25.8,0
+E00174,2018,Uttar Pradesh,Political rally,Political party,V-0008,60600.0,,0.91,0,1,0,0,3.61,2.38,2,0,3,0,29.2,0
+E00175,2016,Karnataka,Sports celebration,Sports body,V-0181,108800.0,103300.0,3.44,0,1,0,1,0.85,2.84,28,0,13,0,28.0,0
+E00176,2025,Maharashtra,Political rally,Political party,V-0404,129200.0,121200.0,1.19,0,0,0,0,0.86,,3,0,10,0,24.7,0
+E00177,2017,Punjab,Political rally,Political party,V-0152,58100.0,102500.0,0.33,0,1,0,1,0.95,0.72,29,0,2,0,31.6,0
+E00178,2019,Uttar Pradesh,Temple festival,Religious trust,V-0159,45100.0,36500.0,3.51,0,1,0,1,5.12,1.43,22,0,4,0,40.7,1
+E00179,2021,Maharashtra,Procession,Government,V-0412,26500.0,26500.0,1.62,0,0,0,0,2.1,2.41,4,0,3,1,38.1,0
+E00180,2016,Andhra Pradesh,Procession,Religious trust,V-0273,66100.0,71200.0,4.08,0,1,0,1,2.28,2.03,22,0,4,1,39.4,0
+E00181,2025,Bihar,Sports celebration,Sports body,V-0076,107100.0,134200.0,6.17,1,1,1,0,1.02,1.41,2,1,8,0,39.0,1
+E00182,2025,Bihar,Procession,Government,V-0011,41100.0,48200.0,3.59,1,1,0,1,3.67,0.59,19,1,4,1,36.9,0
+E00183,2023,Uttar Pradesh,Procession,Political party,V-0007,28000.0,27500.0,2.5,0,1,0,1,2.91,4.35,22,1,4,0,30.0,0
+E00184,2025,Karnataka,Political rally,Political party,V-0002,83200.0,67200.0,0.98,0,0,0,0,5.9,,5,0,4,0,31.4,0
+E00185,2024,Bihar,Procession,Religious trust,V-0011,34100.0,29900.0,2.23,0,1,0,0,1.24,3.0,5,1,7,0,29.9,0
+E00186,2020,Delhi,Temple festival,Religious trust,V-0343,19900.0,13600.0,1.31,0,0,0,1,4.28,0.22,21,1,2,0,35.0,0
+E00187,2019,Karnataka,Temple festival,Religious trust,V-0063,37100.0,26200.0,1.85,1,1,0,1,5.34,1.06,28,1,3,0,32.1,0
+E00188,2021,Maharashtra,Political rally,Political party,V-0380,47100.0,70800.0,1.74,1,1,0,1,3.99,7.99,14,1,5,0,29.4,0
+E00189,2024,Gujarat,Concert/celebrity,Private promoter,V-0252,97800.0,90400.0,2.33,0,1,0,0,1.1,1.2,4,1,7,0,36.3,0
+E00190,2019,Bihar,Station festival surge,Government,V-0108,18000.0,18300.0,0.27,0,0,0,1,3.14,2.26,19,0,5,0,36.5,0
+E00191,2021,Delhi,Station festival surge,Government,V-0350,35800.0,58700.0,5.34,1,1,0,1,1.08,0.48,27,0,6,1,25.9,0
+E00192,2025,Kerala,Political rally,Political party,V-0229,87800.0,202100.0,3.0,0,1,0,1,2.28,0.18,25,0,11,0,29.4,3
+E00193,2021,Bihar,Procession,Religious trust,V-0177,23200.0,24900.0,2.02,1,1,0,1,3.02,,20,1,6,0,35.1,0
+E00194,2023,Maharashtra,Temple festival,Religious trust,V-0232,85400.0,79700.0,2.19,0,1,0,1,0.89,,28,0,5,0,38.7,0
+E00195,2020,Tamil Nadu,Procession,Government,V-0010,37300.0,44200.0,2.93,1,1,0,1,6.46,1.14,22,0,5,1,30.4,0
+E00196,2022,Maharashtra,Religious congregation,Government,V-0144,116200.0,,1.36,0,1,0,0,2.11,2.85,4,0,6,0,34.0,0
+E00197,2020,Andhra Pradesh,Sports celebration,Sports body,V-0337,59300.0,89200.0,2.17,1,1,0,1,2.03,2.98,15,0,9,0,39.3,0
+E00198,2023,Tamil Nadu,Temple festival,Religious trust,V-0157,25900.0,35400.0,3.63,0,1,0,0,5.06,2.32,3,1,2,0,,0
+E00199,2017,Uttar Pradesh,Political rally,Political party,V-0373,87300.0,78100.0,1.4,1,1,0,1,4.28,4.47,16,0,4,0,33.1,0
+E00200,2016,Maharashtra,Political rally,Political party,V-0332,193900.0,315200.0,8.99,1,1,0,1,3.57,1.04,18,0,16,0,28.6,3
+E00201,2015,Tamil Nadu,Sports celebration,Sports body,V-0391,119600.0,128500.0,2.17,0,0,0,0,0.65,0.99,5,0,9,0,38.7,0
+E00202,2019,Delhi,Procession,Religious trust,V-0408,7800.0,10000.0,0.17,0,1,0,1,3.3,0.95,26,0,4,0,31.6,0
+E00203,2025,Bihar,Station festival surge,Government,V-0178,104300.0,127000.0,4.47,0,1,0,0,0.88,0.34,4,0,5,0,25.3,0
+E00204,2024,Punjab,Temple festival,Religious trust,V-0044,50700.0,64000.0,5.09,0,1,0,0,2.3,0.08,5,1,3,0,30.7,3
+E00205,2018,Delhi,Temple festival,Religious trust,V-0416,31700.0,43000.0,1.46,0,0,0,1,2.52,0.9,19,1,5,0,39.2,0
+E00206,2017,Karnataka,Concert/celebrity,Private promoter,V-0377,11900.0,14200.0,0.21,0,0,0,0,1.57,1.9,2,1,1,0,35.6,0
+E00207,2020,Kerala,Station festival surge,Government,V-0160,21700.0,21400.0,3.93,0,1,0,0,5.42,0.16,5,1,2,0,36.3,0
+E00208,2017,Uttar Pradesh,Procession,Government,V-0100,66100.0,52400.0,3.3,1,1,1,0,1.55,2.66,3,0,7,0,26.4,0
+E00209,2019,Maharashtra,Procession,Political party,V-0387,25600.0,27900.0,0.99,0,1,0,0,2.56,0.8,11,0,1,0,30.7,0
+E00210,2023,Rajasthan,Religious congregation,Government,V-0267,237600.0,355900.0,5.72,1,1,1,1,1.22,5.47,18,0,13,0,30.5,2
+E00211,2017,Karnataka,Concert/celebrity,Private promoter,V-0050,147600.0,131600.0,4.68,1,1,0,1,0.79,4.64,18,0,4,0,37.6,0
+E00212,2016,Tamil Nadu,Temple festival,Religious trust,V-0211,87600.0,82500.0,8.86,1,1,1,1,1.39,0.25,18,0,8,0,33.2,3
+E00213,2022,Punjab,Political rally,Political party,V-0053,47700.0,66700.0,0.75,0,1,0,0,1.96,5.73,5,0,4,0,35.4,0
+E00214,2022,Andhra Pradesh,Procession,Religious trust,V-0220,16000.0,17100.0,0.29,0,0,0,1,3.56,,22,0,6,0,34.6,0
+E00215,2024,West Bengal,Temple festival,Religious trust,V-0319,36100.0,43000.0,0.7,0,0,0,0,4.93,2.43,4,1,8,0,29.1,0
+E00216,2015,Rajasthan,Political rally,Political party,V-0149,76200.0,70900.0,1.07,0,1,0,0,1.53,0.32,3,0,5,0,31.5,0
+E00217,2016,West Bengal,Political rally,Political party,V-0250,47400.0,72400.0,1.16,0,1,0,1,2.69,2.63,12,0,4,0,33.3,0
+E00218,2025,Maharashtra,Temple festival,Religious trust,V-0161,35000.0,39300.0,3.78,0,0,0,1,3.0,2.46,21,0,0,0,25.4,1
+E00219,2025,Maharashtra,Procession,Religious trust,V-0399,19000.0,24500.0,-0.09,1,1,1,0,1.65,5.28,6,0,4,0,28.3,0
+E00220,2025,Karnataka,Sports celebration,Sports body,V-0181,96700.0,104300.0,1.79,0,1,0,0,1.73,,3,0,8,0,31.1,0
+E00221,2018,Karnataka,Religious congregation,Religious trust,V-0021,188700.0,198800.0,1.03,1,1,0,1,2.38,1.86,22,0,8,0,27.9,0
+E00222,2015,Uttar Pradesh,Temple festival,Government,V-0125,41500.0,30600.0,2.97,1,1,0,1,1.77,1.75,19,0,6,0,38.4,0
+E00223,2021,Maharashtra,Political rally,Political party,V-0119,150100.0,147200.0,4.59,0,0,0,1,0.83,,20,0,8,0,35.3,2
+E00224,2024,Maharashtra,Temple festival,Government,V-0134,27500.0,18900.0,1.29,1,1,1,1,9.25,4.83,30,1,2,0,28.6,0
+E00225,2019,Rajasthan,Political rally,Political party,V-0149,33900.0,57200.0,0.43,0,1,0,1,2.02,3.82,22,0,5,0,38.8,0
+E00226,2020,Bihar,Religious congregation,Religious trust,V-0079,372500.0,295900.0,2.1,1,1,1,1,1.87,3.64,19,1,15,0,30.7,0
+E00227,2015,Kerala,Station festival surge,Government,V-0188,38100.0,59200.0,2.27,1,1,0,1,1.5,5.0,21,0,4,0,33.7,0
+E00228,2023,Uttar Pradesh,Station festival surge,Government,V-0137,9400.0,7900.0,-0.2,1,1,1,0,2.4,2.55,0,1,2,1,39.5,0
+E00229,2015,Kerala,Procession,Government,V-0127,17900.0,20900.0,2.24,1,1,1,0,7.67,1.21,4,0,5,0,39.1,0
+E00230,2023,Rajasthan,Procession,Religious trust,V-0174,26100.0,23300.0,1.35,1,1,1,1,4.97,4.17,17,0,3,0,33.8,0
+E00231,2020,Karnataka,Concert/celebrity,Private promoter,V-0181,56500.0,46600.0,1.55,0,0,0,0,3.33,0.27,5,0,5,0,36.9,0
+E00232,2021,Delhi,Station festival surge,Government,V-0282,32800.0,36200.0,2.04,1,1,1,1,3.89,3.9,29,0,5,0,31.1,0
+E00233,2020,Andhra Pradesh,Political rally,Political party,V-0084,22500.0,,0.27,0,0,0,0,1.64,1.17,2,0,4,0,27.2,0
+E00234,2021,Punjab,Sports celebration,Sports body,V-0320,33700.0,27600.0,1.34,1,1,0,1,4.12,2.06,28,1,2,0,35.9,0
+E00235,2022,Delhi,Station festival surge,Government,V-0129,66900.0,100200.0,2.16,0,0,0,0,2.94,1.51,5,0,5,0,26.6,0
+E00236,2015,Andhra Pradesh,Religious congregation,Religious trust,V-0069,70600.0,91800.0,0.51,1,1,0,1,3.77,11.15,19,0,5,0,29.4,0
+E00237,2024,West Bengal,Religious congregation,Government,V-0128,172000.0,127900.0,3.4,0,0,0,0,0.95,0.67,5,1,6,0,24.5,1
+E00238,2016,Maharashtra,Political rally,Political party,V-0110,46500.0,96000.0,0.44,1,1,1,1,2.82,1.73,30,0,7,0,32.1,0
+E00239,2020,Andhra Pradesh,Concert/celebrity,Private promoter,V-0209,23000.0,37800.0,1.53,1,1,0,1,2.85,5.18,25,0,3,0,37.3,0
+E00240,2017,West Bengal,Temple festival,Government,V-0216,50500.0,56100.0,6.16,1,1,0,1,4.44,0.72,24,0,5,0,30.3,1
+E00241,2021,Maharashtra,Station festival surge,Government,V-0107,49000.0,45800.0,3.74,0,0,0,0,3.25,0.31,6,1,5,0,28.3,1
+E00242,2016,West Bengal,Station festival surge,Government,V-0303,30600.0,35300.0,2.1,1,1,1,1,1.17,0.82,26,0,5,0,31.8,0
+E00243,2016,Rajasthan,Temple festival,Religious trust,V-0204,32600.0,34400.0,5.89,0,1,0,0,3.54,1.17,0,1,6,0,40.5,1
+E00244,2022,Tamil Nadu,Station festival surge,Government,V-0143,108100.0,160200.0,8.14,1,1,0,0,1.66,1.31,5,0,9,0,30.3,3
+E00245,2023,Gujarat,Temple festival,Government,V-0305,22300.0,22900.0,2.2,1,1,1,1,0.69,3.75,33,0,2,0,31.1,0
+E00246,2021,Rajasthan,Religious congregation,Religious trust,V-0187,76500.0,,1.97,0,0,0,0,0.48,2.2,6,0,5,0,37.8,0
+E00247,2018,Kerala,Political rally,Political party,V-0385,44100.0,47900.0,0.5,0,1,0,0,8.26,2.03,3,0,8,0,37.1,0
+E00248,2024,Bihar,Procession,Government,V-0035,23000.0,22000.0,1.21,1,1,1,1,1.57,1.64,20,1,10,0,35.7,0
+E00249,2025,Maharashtra,Temple festival,Religious trust,V-0256,32100.0,49900.0,8.49,1,1,1,1,3.33,4.99,20,0,6,0,32.8,2
+E00250,2017,Kerala,Political rally,Political party,V-0229,60700.0,,1.31,0,1,0,0,2.43,2.08,4,0,7,0,32.3,0
+E00251,2024,Delhi,Station festival surge,Government,V-0407,41100.0,37200.0,2.99,1,1,1,1,0.38,1.09,19,0,3,0,33.2,1
+E00252,2020,Maharashtra,Procession,Religious trust,V-0223,20600.0,22300.0,0.52,0,1,0,0,2.61,0.47,6,0,0,0,30.5,1
+E00253,2024,Uttar Pradesh,Temple festival,Religious trust,V-0125,22500.0,24200.0,0.59,1,1,0,1,0.32,1.98,17,1,4,1,33.2,0
+E00254,2019,Bihar,Temple festival,Government,V-0206,60800.0,67600.0,8.02,0,0,0,0,4.78,0.31,2,0,6,0,37.1,3
+E00255,2019,Uttar Pradesh,Station festival surge,Government,V-0405,30000.0,36900.0,0.47,1,1,1,1,4.42,2.03,27,0,3,1,35.6,0
+E00256,2018,Punjab,Religious congregation,Government,V-0378,174800.0,230200.0,8.83,0,0,0,0,2.01,6.22,3,0,11,1,33.4,3
+E00257,2016,Kerala,Political rally,Political party,V-0131,47700.0,47600.0,2.25,0,0,0,1,1.56,0.79,18,0,3,1,28.7,0
+E00258,2022,Uttar Pradesh,Political rally,Political party,V-0326,137400.0,,7.66,0,1,0,1,3.18,0.63,23,0,11,1,33.9,3
+E00259,2016,West Bengal,Temple festival,Government,V-0192,37100.0,41200.0,2.04,0,1,0,0,6.26,1.37,4,0,3,0,34.8,0
+E00260,2022,Punjab,Procession,Political party,V-0121,20200.0,,4.24,0,1,0,1,9.26,1.44,18,1,0,0,34.1,0
+E00261,2018,Uttar Pradesh,Procession,Religious trust,V-0264,29700.0,28900.0,0.29,0,0,0,0,3.77,1.18,2,0,2,1,39.2,0
+E00262,2015,Uttar Pradesh,Religious congregation,Religious trust,V-0326,276200.0,296500.0,5.95,0,1,0,0,3.38,0.67,4,0,11,0,33.3,2
+E00263,2024,Delhi,Temple festival,Religious trust,V-0343,34400.0,37700.0,2.26,1,1,0,0,2.82,1.4,3,0,3,1,33.8,0
+E00264,2017,Uttar Pradesh,Concert/celebrity,Private promoter,V-0017,31000.0,21500.0,2.42,0,1,0,0,2.15,1.26,3,0,1,0,31.5,0
+E00265,2017,Bihar,Concert/celebrity,Private promoter,V-0322,89200.0,77400.0,0.48,0,1,0,0,2.63,0.66,4,0,4,0,33.3,0
+E00266,2015,Uttar Pradesh,Temple festival,Government,V-0366,23900.0,45400.0,3.07,1,1,1,1,5.28,7.48,24,0,4,1,,0
+E00267,2020,Delhi,Religious congregation,Government,V-0284,120200.0,138800.0,1.35,1,1,0,1,1.53,5.7,19,0,9,0,31.4,0
+E00268,2024,Karnataka,Station festival surge,Government,V-0243,52400.0,68400.0,5.54,0,1,0,1,1.29,1.11,26,0,2,0,37.7,2
+E00269,2015,Rajasthan,Temple festival,Religious trust,V-0073,22500.0,,0.65,1,1,0,0,2.96,,2,0,1,0,,0
+E00270,2017,Bihar,Sports celebration,Sports body,V-0076,93400.0,112400.0,3.56,0,1,0,0,4.52,0.88,3,0,6,0,34.2,0
+E00271,2019,Uttar Pradesh,Political rally,Political party,V-0373,82200.0,79900.0,0.44,0,0,0,0,2.08,0.93,4,1,4,1,35.9,0
+E00272,2015,Bihar,Procession,Religious trust,V-0001,34700.0,20000.0,0.45,1,1,0,1,1.74,2.17,26,0,2,0,33.0,0
+E00273,2023,Uttar Pradesh,Temple festival,Religious trust,V-0083,17700.0,17500.0,1.62,0,0,0,1,1.36,0.78,26,1,2,0,37.1,0
+E00274,2022,Bihar,Temple festival,Government,V-0316,19800.0,18300.0,1.7,1,1,1,1,1.36,4.0,19,0,1,0,38.5,0
+E00275,2024,Bihar,Station festival surge,Government,V-0330,20100.0,22600.0,1.0,0,1,0,0,0.85,0.31,2,0,3,0,40.4,0
+E00276,2019,Rajasthan,Concert/celebrity,Private promoter,V-0301,73800.0,100700.0,2.04,1,1,0,1,3.63,2.16,25,0,11,0,31.1,0
+E00277,2017,Andhra Pradesh,Temple festival,Religious trust,V-0374,25800.0,30700.0,4.15,0,1,0,0,4.03,1.22,5,0,4,0,36.1,0
+E00278,2015,Kerala,Station festival surge,Government,V-0168,25200.0,25500.0,0.64,1,1,1,1,0.87,3.7,24,0,2,0,29.7,0
+E00279,2021,Karnataka,Concert/celebrity,Private promoter,V-0261,45900.0,56200.0,3.12,0,0,0,0,2.48,0.17,5,0,5,0,32.1,0
+E00280,2024,West Bengal,Political rally,Political party,V-0221,40000.0,60500.0,0.92,0,1,0,1,2.0,1.62,21,1,3,0,32.1,0
+E00281,2025,Andhra Pradesh,Religious congregation,Government,V-0162,136400.0,207000.0,5.73,1,1,1,0,1.52,4.1,6,0,11,0,32.8,0
+E00282,2017,West Bengal,Temple festival,Religious trust,V-0085,33100.0,52100.0,6.67,1,1,1,1,2.24,1.07,25,0,4,0,32.3,2
+E00283,2016,Bihar,Station festival surge,Government,V-0330,48300.0,44800.0,3.68,0,0,0,0,2.26,0.42,8,0,1,0,34.4,3
+E00284,2024,Maharashtra,Temple festival,Religious trust,V-0415,81400.0,97900.0,6.28,0,1,0,0,5.91,0.4,2,1,7,0,31.3,1
+E00285,2017,Kerala,Concert/celebrity,Private promoter,V-0213,47200.0,,0.89,1,1,0,1,2.98,2.37,29,0,4,0,33.3,0
+E00286,2022,Uttar Pradesh,Temple festival,Religious trust,V-0049,47000.0,59900.0,3.19,1,1,1,1,5.64,1.27,25,1,4,0,36.3,0
+E00287,2019,Maharashtra,Temple festival,Government,V-0393,43000.0,55500.0,6.61,1,1,1,1,0.98,5.07,23,0,3,1,35.0,2
+E00288,2022,Kerala,Religious congregation,Government,V-0089,168000.0,172200.0,7.94,1,1,0,1,6.7,0.42,30,1,9,0,37.3,1
+E00289,2019,Karnataka,Procession,Religious trust,V-0179,21500.0,17400.0,1.71,0,0,0,0,2.23,1.85,5,1,4,0,38.2,0
+E00290,2024,Maharashtra,Procession,Religious trust,V-0223,98100.0,125200.0,3.69,0,0,0,0,1.88,0.59,4,0,10,0,26.6,1
+E00291,2023,Maharashtra,Temple festival,Government,V-0415,66800.0,,7.17,1,1,1,1,1.63,1.82,19,1,5,0,37.6,1
+E00292,2022,Rajasthan,Temple festival,Religious trust,V-0204,31400.0,22400.0,8.41,0,0,0,1,4.68,0.82,23,0,1,0,31.6,3
+E00293,2019,Uttar Pradesh,Procession,Religious trust,V-0274,9700.0,6300.0,0.05,0,1,0,0,2.25,0.03,4,0,3,0,32.8,0
+E00294,2018,Rajasthan,Concert/celebrity,Private promoter,V-0301,26800.0,26400.0,0.66,1,1,0,1,3.24,2.39,16,0,4,1,34.9,0
+E00295,2025,Rajasthan,Temple festival,Religious trust,V-0204,37600.0,41800.0,4.81,1,1,0,1,250.0,3.88,21,1,4,0,27.8,0
+E00296,2022,Delhi,Station festival surge,Government,V-0280,27100.0,24900.0,0.84,1,1,1,1,2.1,0.17,29,1,1,0,29.9,0
+E00297,2023,Uttar Pradesh,Temple festival,Religious trust,V-0125,36800.0,37500.0,3.94,0,1,0,0,6.03,1.36,3,1,3,0,35.5,1
+E00298,2020,Tamil Nadu,Concert/celebrity,Private promoter,V-0272,65000.0,76500.0,3.32,0,1,0,0,4.51,3.36,10,1,7,0,37.4,0
+E00299,2024,Tamil Nadu,Procession,Religious trust,V-0283,45600.0,59600.0,3.71,0,0,0,0,3.55,2.43,4,0,3,0,28.8,0
+E00300,2019,Uttar Pradesh,Temple festival,Religious trust,V-0083,45400.0,,7.3,0,1,0,0,4.8,3.46,5,0,2,0,29.8,2
+E00301,2015,Uttar Pradesh,Religious congregation,Government,V-0375,68100.0,80800.0,1.32,1,1,1,1,4.47,0.67,23,0,0,0,39.6,0
+E00302,2018,Uttar Pradesh,Concert/celebrity,Private promoter,V-0277,26400.0,31900.0,1.01,0,1,0,0,0.57,1.04,2,1,3,0,40.9,0
+E00303,2017,West Bengal,Concert/celebrity,Private promoter,V-0064,37000.0,50300.0,0.67,1,1,1,1,1.76,4.11,25,0,6,0,43.2,0
+E00304,2021,Maharashtra,Concert/celebrity,Private promoter,V-0154,41200.0,57600.0,2.49,1,1,0,1,4.91,1.05,17,0,4,0,32.7,0
+E00305,2019,Gujarat,Concert/celebrity,Private promoter,V-0088,33400.0,60500.0,3.18,0,1,0,1,1.96,1.37,25,1,7,0,32.2,0
+E00306,2019,West Bengal,Political rally,Political party,V-0225,90400.0,106400.0,3.18,0,1,0,0,4.82,1.6,8,1,5,0,33.1,0
+E00307,2022,Maharashtra,Temple festival,Government,V-0393,73500.0,80300.0,6.43,1,1,0,1,0.54,0.51,18,1,6,0,39.0,1
+E00308,2021,Kerala,Temple festival,Religious trust,V-0037,325400.0,405000.0,9.48,1,1,1,1,2.94,1.03,16,0,20,0,31.2,1
+E00309,2025,Gujarat,Religious congregation,Religious trust,V-0031,211400.0,144600.0,1.1,0,0,0,1,0.72,3.29,22,0,8,1,36.7,1
+E00310,2018,Punjab,Procession,Religious trust,V-0139,22800.0,,1.99,0,0,0,0,4.92,2.4,4,0,3,0,30.2,0
+E00311,2019,Karnataka,Political rally,Political party,V-0094,71500.0,77600.0,1.22,1,1,1,0,3.54,2.63,2,1,6,0,30.0,0
+E00312,2017,Gujarat,Political rally,Political party,V-0018,32500.0,46800.0,0.89,0,1,0,0,2.4,2.05,5,0,1,0,31.5,0
+E00313,2018,Punjab,Religious congregation,Religious trust,V-0378,253600.0,255800.0,7.07,0,1,0,1,7.87,1.34,23,0,10,0,36.9,0
+E00314,2025,Maharashtra,Temple festival,Religious trust,V-0289,27800.0,24100.0,0.98,0,0,0,1,1.16,4.26,17,1,7,0,29.7,0
+E00315,2023,Punjab,Procession,Religious trust,V-0139,29000.0,,0.36,1,1,0,1,3.79,6.48,28,0,3,0,34.6,0
+E00316,2023,Uttar Pradesh,Procession,Political party,V-0208,14100.0,18500.0,2.23,0,1,0,0,4.7,0.7,6,0,2,0,28.6,0
+E00317,2019,Andhra Pradesh,Procession,Religious trust,V-0266,20000.0,19600.0,0.36,0,1,0,0,2.66,4.14,3,0,1,0,26.0,0
+E00318,2025,Bihar,Religious congregation,Government,V-0386,129100.0,126900.0,1.51,0,1,0,0,5.8,2.87,4,1,6,0,38.2,1
+E00319,2025,Tamil Nadu,Concert/celebrity,Private promoter,V-0057,25300.0,23100.0,0.35,1,1,1,1,4.87,0.46,23,0,4,0,27.0,0
+E00320,2017,Karnataka,Procession,Religious trust,V-0179,17200.0,21100.0,0.96,0,1,0,0,2.89,,5,0,5,1,,0
+E00321,2025,Andhra Pradesh,Religious congregation,Government,V-0309,188300.0,136000.0,3.8,1,0,1,1,3.7,1.32,30,0,7,0,33.9,0
+E00322,2023,Bihar,Religious congregation,Government,V-0386,232800.0,,2.62,1,1,0,1,3.14,0.76,21,0,22,0,31.1,0
+E00323,2024,Punjab,Political rally,Political party,V-0308,193800.0,245300.0,7.58,0,0,0,1,0.5,1.9,26,0,6,0,31.9,2
+E00324,2024,Kerala,Religious congregation,Government,V-0376,194200.0,261500.0,3.37,0,0,0,1,3.2,0.85,29,1,17,0,34.4,0
+E00325,2018,Bihar,Concert/celebrity,Private promoter,V-0400,84400.0,81700.0,4.92,1,1,1,1,1.19,2.97,18,0,3,0,31.4,0
+E00326,2025,Uttar Pradesh,Concert/celebrity,Private promoter,V-0287,21200.0,22800.0,0.61,1,1,1,1,0.99,,23,1,5,0,31.6,0
+E00327,2022,Uttar Pradesh,Temple festival,Religious trust,V-0083,35500.0,31400.0,1.14,0,1,0,0,3.76,1.03,4,0,5,0,30.0,0
+E00328,2024,Karnataka,Religious congregation,Religious trust,V-0002,155600.0,167400.0,4.13,0,1,0,1,4.68,2.68,16,1,8,0,25.2,0
+E00329,2020,Maharashtra,Station festival surge,Government,V-0032,26300.0,31700.0,2.83,1,1,0,0,3.93,3.22,1,0,4,1,27.3,0
+E00330,2018,Kerala,Procession,Religious trust,V-0173,12900.0,17900.0,0.76,0,1,0,1,1.78,2.05,26,0,2,0,29.3,0
+E00331,2015,Uttar Pradesh,Political rally,Political party,V-0136,70000.0,133000.0,4.38,0,1,0,0,2.1,0.74,6,0,15,0,,0
+E00332,2025,Maharashtra,Religious congregation,Religious trust,V-0338,88900.0,76100.0,1.13,1,0,0,0,0.91,4.62,5,1,5,0,28.8,0
+E00333,2025,West Bengal,Temple festival,Religious trust,V-0171,63000.0,74100.0,6.75,0,0,0,1,5.77,1.94,24,0,2,1,35.6,2
+E00334,2018,Maharashtra,Temple festival,Religious trust,V-0112,21500.0,19300.0,0.86,0,0,0,0,2.71,1.2,3,1,0,0,35.7,0
+E00335,2020,Kerala,Station festival surge,Government,V-0245,44100.0,60100.0,5.23,1,1,1,1,1.64,1.37,14,0,5,0,31.6,2
+E00336,2024,Maharashtra,Concert/celebrity,Private promoter,V-0166,17400.0,20700.0,0.53,1,1,0,1,3.35,3.22,13,0,3,1,29.5,1
+E00337,2025,Kerala,Political rally,Political party,V-0092,21100.0,19700.0,0.61,0,0,0,0,2.94,0.43,3,0,5,0,33.7,0
+E00338,2021,Andhra Pradesh,Temple festival,Religious trust,V-0374,59600.0,74900.0,8.76,0,1,0,0,0.28,0.56,5,1,5,1,35.0,3
+E00339,2020,Gujarat,Concert/celebrity,Private promoter,V-0066,47900.0,38800.0,0.31,1,1,0,1,0.75,1.94,25,1,5,0,38.6,0
+E00340,2020,Delhi,Religious congregation,Religious trust,V-0193,156100.0,126300.0,0.67,0,1,0,1,3.22,1.67,17,1,3,0,30.4,0
+E00341,2019,Uttar Pradesh,Procession,Religious trust,V-0180,14900.0,22400.0,0.66,1,1,1,0,3.6,1.25,4,0,3,1,37.3,0
+E00342,2017,Andhra Pradesh,Procession,Religious trust,V-0097,82600.0,72200.0,3.33,1,1,1,1,1.7,3.64,28,1,7,0,35.4,0
+E00343,2018,Kerala,Political rally,Political party,V-0092,68800.0,119200.0,0.96,1,1,0,1,2.15,2.81,11,1,7,0,35.7,0
+E00344,2020,Kerala,Temple festival,Religious trust,V-0037,45700.0,67300.0,4.0,0,0,0,0,1.74,0.67,1,1,2,1,36.0,0
+E00345,2015,Andhra Pradesh,Procession,Political party,V-0220,23600.0,15900.0,0.12,1,1,0,1,3.7,3.93,35,0,3,0,32.5,0
+E00346,2025,Maharashtra,Station festival surge,Government,V-0032,28300.0,44600.0,3.69,1,1,0,0,2.63,5.25,4,0,4,0,26.1,0
+E00347,2016,Karnataka,Procession,Political party,V-0235,41100.0,49300.0,2.18,0,1,0,1,1.33,0.17,18,0,7,0,34.6,0
+E00348,2015,Kerala,Procession,Religious trust,V-0127,9700.0,11900.0,0.92,1,1,1,0,1.8,2.42,1,0,1,0,34.2,0
+E00349,2023,Tamil Nadu,Procession,Government,V-0383,24900.0,32300.0,5.57,1,1,1,0,1.28,3.55,5,1,2,0,29.0,0
+E00350,2023,Bihar,Sports celebration,Sports body,V-0076,33200.0,47100.0,0.32,1,1,0,0,2.84,2.88,3,0,6,0,30.6,0
+E00351,2016,Andhra Pradesh,Procession,Religious trust,V-0273,19500.0,31800.0,0.92,0,1,0,1,1.74,3.23,21,0,3,0,42.3,0
+E00352,2022,Andhra Pradesh,Procession,Religious trust,V-0220,47600.0,42800.0,0.96,0,1,0,1,3.93,0.79,23,1,3,0,37.4,0
+E00353,2017,West Bengal,Temple festival,Religious trust,V-0279,23100.0,24100.0,1.12,0,1,0,0,1.07,0.9,5,1,1,1,37.1,0
+E00354,2018,Uttar Pradesh,Temple festival,Religious trust,V-0125,20700.0,22100.0,0.9,1,1,1,1,3.42,0.11,20,1,5,1,33.4,0
+E00355,2015,Rajasthan,Temple festival,Religious trust,V-0198,41500.0,48400.0,5.74,1,1,0,0,2.51,0.72,5,0,4,0,35.5,0
+E00356,2016,West Bengal,Sports celebration,Sports body,V-0329,47100.0,58000.0,2.29,1,1,1,1,6.77,0.97,19,0,1,1,29.2,1
+E00357,2020,Tamil Nadu,Sports celebration,Sports body,V-0055,138000.0,229300.0,9.07,0,1,0,0,2.18,0.41,1,1,6,1,34.5,3
+E00358,2017,Delhi,Political rally,Political party,V-0199,99000.0,,2.97,0,1,0,0,1.45,1.4,4,0,9,0,28.9,1
+E00359,2022,Punjab,Religious congregation,Government,V-0299,300600.0,349800.0,4.41,1,1,1,1,2.34,3.58,24,1,19,0,32.2,0
+E00360,2017,West Bengal,Procession,Government,V-0306,21300.0,30900.0,1.06,1,1,1,1,3.33,2.97,19,0,6,1,32.7,0
+E00361,2024,West Bengal,Procession,Political party,V-0306,17900.0,,1.26,0,0,0,0,0.72,1.01,3,1,5,0,34.3,0
+E00362,2018,Uttar Pradesh,Procession,Political party,V-0180,44400.0,57300.0,2.12,0,1,0,0,2.37,1.7,3,0,0,1,25.9,0
+E00363,2021,West Bengal,Political rally,Political party,V-0128,136000.0,187500.0,5.24,0,0,0,0,2.23,1.96,4,1,13,0,24.4,1
+E00364,2020,Maharashtra,Religious congregation,Government,V-0338,112000.0,155900.0,0.78,1,1,1,1,1.89,5.22,18,0,8,0,33.5,0
+E00365,2017,Maharashtra,Temple festival,Religious trust,V-0232,72900.0,76900.0,5.43,0,1,0,0,0.29,0.83,7,0,5,0,,2
+E00366,2023,West Bengal,Temple festival,Religious trust,V-0026,17100.0,12200.0,0.08,0,1,0,0,4.26,5.27,2,0,2,0,33.4,0
+E00367,2023,Rajasthan,Political rally,Political party,V-0099,52500.0,61600.0,0.45,1,1,0,0,1.01,1.43,4,1,9,0,31.3,0
+E00368,2023,Bihar,Station festival surge,Government,V-0270,35800.0,31400.0,1.47,1,1,0,0,5.44,1.01,3,0,3,0,35.0,0
+E00369,2019,West Bengal,Sports celebration,Sports body,V-0389,151400.0,242200.0,8.2,1,1,0,1,1.95,0.63,17,0,17,0,37.0,0
+E00370,2020,Tamil Nadu,Temple festival,Religious trust,V-0074,22800.0,15300.0,1.59,0,0,0,0,2.81,1.24,5,1,4,0,30.2,0
+E00371,2020,Gujarat,Procession,Government,V-0233,22300.0,24600.0,1.32,1,1,0,1,4.41,1.26,17,0,6,0,31.4,0
+E00372,2019,Maharashtra,Political rally,Political party,V-0158,59300.0,97300.0,1.74,1,1,1,1,1.62,2.02,24,0,5,0,28.0,0
+E00373,2024,Andhra Pradesh,Procession,Religious trust,V-0403,93300.0,126000.0,7.44,1,1,0,1,5.6,1.91,18,1,7,0,34.2,0
+E00374,2020,Maharashtra,Station festival surge,Government,V-0365,83500.0,139800.0,9.48,0,1,0,1,2.78,1.15,20,1,6,0,37.6,3
+E00375,2018,Karnataka,Station festival surge,Government,V-0243,61800.0,65000.0,4.5,1,1,1,1,2.6,0.96,27,1,4,0,37.7,0
+E00376,2021,Punjab,Procession,Religious trust,V-0175,14100.0,13900.0,0.93,1,1,0,1,6.61,3.36,25,1,4,0,38.3,0
+E00377,2024,Bihar,Procession,Religious trust,V-0080,43400.0,46500.0,1.83,0,1,0,0,2.07,2.34,6,0,6,0,37.2,0
+E00378,2019,Uttar Pradesh,Procession,Religious trust,V-0418,70500.0,61000.0,3.43,0,0,0,1,6.63,3.41,22,0,2,0,34.2,0
+E00379,2018,Karnataka,Concert/celebrity,Private promoter,V-0201,59500.0,69900.0,0.19,1,1,1,1,3.78,1.61,23,0,6,0,28.8,0
+E00380,2019,Uttar Pradesh,Political rally,Political party,V-0215,78100.0,128700.0,1.03,0,0,0,0,1.36,1.33,4,0,3,0,33.4,0
+E00381,2022,Kerala,Temple festival,Religious trust,V-0022,18200.0,19600.0,1.19,1,1,0,1,0.94,2.55,15,1,4,0,25.7,0
+E00382,2023,Gujarat,Concert/celebrity,Private promoter,V-0088,23300.0,38500.0,1.86,0,0,0,1,2.05,2.12,25,0,4,0,23.8,0
+E00383,2015,Maharashtra,Concert/celebrity,Private promoter,V-0154,13700.0,,1.78,0,0,0,0,2.9,0.59,6,0,2,0,26.5,0
+E00384,2025,West Bengal,Temple festival,Religious trust,V-0323,56400.0,65200.0,6.57,1,1,0,0,2.13,0.49,4,0,4,0,36.2,2
+E00385,2024,Kerala,Station festival surge,Government,V-0160,17700.0,12900.0,0.44,1,1,1,1,0.96,2.82,21,0,2,0,32.7,0
+E00386,2025,Punjab,Political rally,Political party,V-0240,59800.0,60600.0,0.84,1,1,0,1,1.41,1.0,17,1,2,0,37.2,0
+E00387,2016,West Bengal,Political rally,Political party,V-0401,42000.0,54700.0,0.53,1,1,0,1,7.11,3.58,14,0,6,0,35.8,0
+E00388,2023,West Bengal,Concert/celebrity,Private promoter,V-0249,37900.0,43200.0,0.32,1,1,1,1,4.93,2.08,21,1,1,0,33.6,0
+E00389,2021,Andhra Pradesh,Religious congregation,Government,V-0359,132600.0,142300.0,3.36,1,1,1,1,2.67,0.81,11,1,7,0,29.8,0
+E00390,2019,Punjab,Procession,Political party,V-0175,45900.0,45400.0,0.9,0,1,0,0,1.29,0.55,7,0,1,0,28.4,0
+E00391,2018,Rajasthan,Temple festival,Religious trust,V-0073,117400.0,181300.0,5.47,1,1,0,1,4.85,3.53,23,0,10,1,31.8,3
+E00392,2025,Uttar Pradesh,Sports celebration,Sports body,V-0406,43700.0,80600.0,2.44,1,1,0,1,3.79,0.75,21,1,5,0,35.1,0
+E00393,2018,West Bengal,Sports celebration,Sports body,V-0126,57400.0,83900.0,2.9,1,1,0,1,1.68,0.94,13,0,8,0,39.5,0
+E00394,2019,Punjab,Religious congregation,Government,V-0378,374800.0,387600.0,8.62,1,1,0,1,2.13,2.34,23,0,15,0,25.9,3
+E00395,2024,Bihar,Religious congregation,Government,V-0079,73200.0,86000.0,1.41,1,1,1,1,2.77,10.5,22,0,4,0,43.0,0
+E00396,2024,Andhra Pradesh,Political rally,Political party,V-0236,50000.0,66300.0,1.46,1,1,0,1,4.99,2.7,22,1,8,0,30.9,0
+E00397,2015,Andhra Pradesh,Procession,Religious trust,V-0135,15700.0,16600.0,0.89,0,1,0,0,2.12,1.12,4,0,1,1,28.0,0
+E00398,2015,Punjab,Religious congregation,Government,V-0053,186400.0,182600.0,2.55,1,1,0,1,2.57,4.1,25,0,15,0,37.8,0
+E00399,2023,Karnataka,Temple festival,Religious trust,V-0300,18900.0,27900.0,1.58,1,1,0,1,8.4,7.43,19,0,5,0,33.1,0
+E00400,2023,Gujarat,Concert/celebrity,Private promoter,V-0066,25800.0,33900.0,1.02,0,1,0,0,0.88,2.51,4,0,8,1,31.4,0
+E00401,2017,Uttar Pradesh,Station festival surge,Government,V-0137,25400.0,32000.0,1.64,1,1,0,1,4.58,1.66,25,1,4,1,38.2,0
+E00402,2022,Delhi,Political rally,Political party,V-0190,108700.0,135700.0,1.04,0,0,0,0,0.58,1.86,2,1,7,0,36.5,0
+E00403,2025,Rajasthan,Concert/celebrity,Private promoter,V-0392,62800.0,55500.0,2.35,1,1,0,0,1.17,1.33,3,0,5,1,28.2,0
+E00404,2015,Delhi,Procession,Religious trust,V-0082,64600.0,68900.0,6.59,0,1,0,0,1.25,0.73,3,0,3,0,30.1,3
+E00405,2020,Kerala,Sports celebration,Government,V-0148,85300.0,86400.0,3.84,1,1,0,1,4.82,,11,0,6,0,28.9,0
+E00406,2019,Punjab,Political rally,Political party,V-0185,64600.0,93900.0,1.16,0,0,0,0,1.61,1.22,1,0,9,1,29.2,0
+E00407,2016,Karnataka,Sports celebration,Sports body,V-0201,103300.0,137400.0,1.13,1,1,1,1,7.6,0.61,22,0,10,0,32.8,0
+E00408,2020,Punjab,Temple festival,Religious trust,V-0247,23700.0,20200.0,2.7,0,0,0,0,6.66,0.78,7,1,3,0,27.7,0
+E00409,2015,Tamil Nadu,Station festival surge,Government,V-0058,43000.0,54300.0,4.06,1,1,0,1,3.27,3.01,18,0,6,0,31.2,0
+E00410,2023,Rajasthan,Procession,Religious trust,V-0071,26400.0,25600.0,0.43,0,1,0,0,1.74,1.8,3,1,5,1,35.2,0
+E00411,2020,Maharashtra,Procession,Political party,V-0151,67100.0,58600.0,3.26,1,1,1,0,2.27,1.29,2,0,2,0,27.4,0
+E00412,2019,Tamil Nadu,Procession,Government,V-0360,18600.0,13100.0,1.65,1,1,1,1,2.17,2.48,17,0,3,0,36.4,0
+E00413,2015,Andhra Pradesh,Procession,Religious trust,V-0103,22300.0,27200.0,0.68,1,1,1,1,2.93,1.14,22,0,2,0,37.5,0
+E00414,2018,Karnataka,Sports celebration,Government,V-0181,53000.0,62600.0,4.3,0,0,0,0,1.39,0.91,7,0,4,0,35.4,1
+E00415,2018,Tamil Nadu,Station festival surge,Government,V-0058,40400.0,56100.0,2.86,0,1,0,0,3.97,2.16,3,0,3,0,36.6,0
+E00416,2015,Punjab,Procession,Religious trust,V-0121,52700.0,31700.0,6.58,0,0,0,0,4.91,1.43,5,0,7,0,35.1,2
+E00417,2023,Karnataka,Procession,Political party,V-0078,20700.0,26400.0,0.79,1,1,1,1,4.74,6.58,29,1,4,0,29.1,0
+E00418,2015,Uttar Pradesh,Station festival surge,Government,V-0230,80800.0,97900.0,3.65,1,1,1,1,3.72,6.86,17,0,5,0,38.5,1
+E00419,2018,Uttar Pradesh,Temple festival,Religious trust,V-0025,34100.0,,4.47,1,1,1,1,3.02,,16,0,2,0,30.6,1
+E00420,2021,Punjab,Sports celebration,Government,V-0320,69000.0,84900.0,2.1,1,1,1,1,0.53,3.43,23,1,7,0,35.8,0
+E00421,2017,Punjab,Sports celebration,Sports body,V-0320,77200.0,170200.0,7.3,0,1,0,1,1.8,0.64,20,0,13,0,26.1,2
+E00422,2025,Gujarat,Religious congregation,Government,V-0237,278800.0,224200.0,4.15,1,1,1,1,4.19,3.04,26,1,11,0,33.7,0
+E00423,2017,Maharashtra,Religious congregation,Government,V-0332,127600.0,140000.0,5.79,1,1,0,1,1.92,,26,0,4,0,35.2,0
+E00424,2022,Gujarat,Religious congregation,Religious trust,V-0018,457500.0,581700.0,4.65,1,1,1,1,9.64,2.56,38,1,37,0,34.6,0
+E00425,2017,Rajasthan,Procession,Religious trust,V-0170,40000.0,28400.0,3.12,1,1,1,0,2.39,3.39,3,0,4,0,33.8,0
+E00426,2025,Andhra Pradesh,Political rally,Political party,V-0419,53800.0,84800.0,0.72,0,0,0,0,2.97,0.22,3,0,6,0,38.3,0
+E00427,2019,Rajasthan,Religious congregation,Religious trust,V-0051,76500.0,92700.0,1.17,0,0,0,0,9.09,,3,1,5,0,38.6,0
+E00428,2017,Bihar,Procession,Religious trust,V-0102,46400.0,43100.0,1.93,0,0,0,1,3.58,0.08,27,0,6,0,30.8,0
+E00429,2016,Bihar,Religious congregation,Government,V-0016,104700.0,152700.0,0.98,1,1,0,0,1.32,4.46,4,0,12,0,38.9,0
+E00430,2023,Delhi,Temple festival,Religious trust,V-0343,17200.0,17000.0,1.34,0,0,0,0,2.85,0.44,3,0,2,0,33.1,0
+E00431,2023,Tamil Nadu,Concert/celebrity,Private promoter,V-0391,50100.0,50400.0,1.75,1,1,1,1,1.32,2.23,32,0,4,0,30.2,0
+E00432,2017,West Bengal,Concert/celebrity,Private promoter,V-0340,39700.0,30700.0,2.1,1,1,1,1,0.35,4.18,23,0,8,0,29.1,0
+E00433,2017,Bihar,Station festival surge,Government,V-0363,43600.0,,3.04,0,1,0,0,1.75,0.54,4,0,3,1,32.3,0
+E00434,2023,Andhra Pradesh,Religious congregation,Religious trust,V-0309,509000.0,661800.0,6.81,0,1,0,1,2.76,1.3,22,0,36,0,33.9,2
+E00435,2021,Bihar,Procession,Government,V-0177,52600.0,57500.0,5.77,0,1,0,0,0.32,0.72,5,0,5,0,,2
+E00436,2021,Kerala,Procession,Government,V-0127,15200.0,,1.13,1,1,0,1,0.7,10.37,27,0,4,0,34.6,0
+E00437,2017,Maharashtra,Religious congregation,Government,V-0019,184600.0,164900.0,2.52,0,1,0,0,0.89,1.06,4,0,11,0,37.6,0
+E00438,2019,Rajasthan,Temple festival,Government,V-0122,64400.0,65900.0,2.24,0,0,0,1,1.85,0.05,16,0,3,0,36.3,0
+E00439,2019,Tamil Nadu,Procession,Government,V-0095,35100.0,39500.0,2.31,1,1,1,0,2.02,3.2,9,0,6,0,26.1,0
+E00440,2023,Tamil Nadu,Political rally,Political party,V-0105,114100.0,183300.0,2.33,0,1,0,0,3.8,0.19,3,1,11,0,37.9,0
+E00441,2022,Andhra Pradesh,Political rally,Political party,V-0295,25000.0,18300.0,0.79,0,1,0,0,7.89,0.36,4,1,2,0,37.3,0
+E00442,2016,West Bengal,Procession,Religious trust,V-0351,52300.0,52100.0,1.5,1,1,1,1,4.46,0.03,18,0,3,0,34.7,0
+E00443,2022,Kerala,Procession,Government,V-0173,16300.0,20800.0,0.75,1,1,1,0,5.11,3.53,8,1,3,0,23.2,0
+E00444,2015,West Bengal,Political rally,Political party,V-0116,49100.0,121100.0,2.39,1,1,0,0,4.29,,3,0,10,0,31.1,0
+E00445,2016,Bihar,Political rally,Political party,V-0197,35400.0,42100.0,1.49,0,0,0,0,0.77,0.5,5,0,1,0,30.7,0
+E00446,2017,Kerala,Religious congregation,Government,V-0262,103800.0,144700.0,2.71,1,0,0,1,1.04,2.8,14,0,7,0,32.1,0
+E00447,2016,Gujarat,Religious congregation,Government,V-0183,195100.0,284200.0,1.95,1,1,1,1,2.69,7.52,30,0,10,0,28.9,0
+E00448,2024,Delhi,Procession,Government,V-0408,10400.0,15700.0,0.85,1,1,1,1,2.18,2.37,17,0,4,0,33.5,0
+E00449,2023,Punjab,Political rally,Political party,V-0023,22800.0,38100.0,0.47,0,1,0,0,3.88,0.52,6,1,6,0,37.0,0
+E00450,2017,Uttar Pradesh,Political rally,Political party,V-0215,87000.0,202600.0,1.26,0,0,0,0,2.39,0.88,1,0,5,0,,0
+E00451,2024,Tamil Nadu,Religious congregation,Government,V-0093,92200.0,129200.0,1.37,1,1,1,1,3.99,1.55,22,0,7,0,,0
+E00452,2018,Tamil Nadu,Religious congregation,Government,V-0200,74400.0,92000.0,0.79,0,1,0,1,2.77,3.06,24,0,5,0,37.5,0
+E00453,2021,Rajasthan,Procession,Religious trust,V-0174,19600.0,24000.0,1.93,0,0,0,0,2.76,2.28,5,0,1,0,35.2,0
+E00454,2018,Punjab,Religious congregation,Religious trust,V-0155,313300.0,351700.0,3.39,1,1,0,1,1.64,1.39,18,0,14,0,34.3,0
+E00455,2015,Karnataka,Concert/celebrity,Private promoter,V-0050,65900.0,80300.0,4.51,1,1,0,1,1.78,0.52,24,0,11,0,42.0,1
+E00456,2025,Uttar Pradesh,Religious congregation,Religious trust,V-0246,80600.0,86000.0,1.63,1,1,1,1,1.77,3.96,23,0,5,0,31.1,0
+E00457,2015,Rajasthan,Sports celebration,Sports body,V-0020,145100.0,297200.0,7.01,0,0,0,1,0.55,1.52,28,0,21,0,32.7,2
+E00458,2015,Andhra Pradesh,Procession,Government,V-0135,28300.0,31500.0,1.93,1,1,1,1,7.59,2.08,23,0,2,0,25.7,0
+E00459,2019,Uttar Pradesh,Station festival surge,Government,V-0278,40100.0,,5.02,1,1,1,1,3.32,1.55,30,0,4,1,30.9,1
+E00460,2022,West Bengal,Temple festival,Government,V-0026,57900.0,61400.0,4.44,1,1,0,1,2.4,2.86,26,1,4,1,38.0,0
+E00461,2021,Kerala,Religious congregation,Government,V-0092,144800.0,110000.0,1.66,1,1,1,1,6.16,,19,1,4,0,32.5,0
+E00462,2023,West Bengal,Religious congregation,Government,V-0116,72300.0,82700.0,6.87,0,0,0,0,1.52,0.46,3,0,8,0,32.4,2
+E00463,2019,Rajasthan,Religious congregation,Government,V-0099,155100.0,128000.0,2.13,0,1,0,1,0.56,1.17,13,0,7,0,35.9,0
+E00464,2024,Rajasthan,Religious congregation,Religious trust,V-0099,127900.0,151000.0,0.56,0,1,0,1,1.88,1.96,33,0,13,0,27.3,0
+E00465,2024,Uttar Pradesh,Concert/celebrity,Private promoter,V-0406,22600.0,24200.0,0.98,0,1,0,1,4.05,0.62,19,1,4,1,29.7,0
+E00466,2025,Gujarat,Religious congregation,Government,V-0237,205700.0,126400.0,4.07,1,1,0,1,5.13,5.5,25,1,9,0,39.2,0
+E00467,2019,Bihar,Concert/celebrity,Private promoter,V-0263,58900.0,62100.0,4.98,1,1,0,1,3.25,1.39,23,0,6,0,29.6,0
+E00468,2022,Bihar,Concert/celebrity,Private promoter,V-0400,22400.0,,1.58,1,1,1,1,2.89,2.61,25,0,1,1,31.1,0
+E00469,2025,Rajasthan,Political rally,Political party,V-0267,131100.0,206600.0,6.28,0,1,0,0,1.65,0.94,4,0,12,0,30.3,1
+E00470,2024,Uttar Pradesh,Temple festival,Government,V-0259,20000.0,25800.0,2.01,0,1,0,1,2.41,,7,0,3,0,39.8,0
+E00471,2020,Andhra Pradesh,Procession,Religious trust,V-0266,41900.0,37500.0,0.52,1,1,1,1,1.1,0.62,29,0,3,0,26.9,0
+E00472,2015,Kerala,Religious congregation,Government,V-0059,220800.0,,3.28,0,1,0,0,2.11,2.64,2,0,9,0,23.4,0
+E00473,2022,Kerala,Religious congregation,Government,V-0089,66100.0,99500.0,3.48,1,1,1,0,3.29,2.72,6,0,4,0,28.1,0
+E00474,2022,West Bengal,Political rally,Political party,V-0345,31700.0,,0.27,0,0,0,0,1.5,2.54,3,0,4,0,28.0,0
+E00475,2017,Punjab,Political rally,Political party,V-0185,56800.0,65100.0,0.39,0,0,0,1,1.97,5.57,15,0,3,0,30.2,0
+E00476,2019,Uttar Pradesh,Concert/celebrity,Private promoter,V-0277,37200.0,54600.0,2.76,0,0,0,0,3.68,1.12,2,1,4,0,37.5,0
+E00477,2016,Kerala,Station festival surge,Government,V-0202,25700.0,27400.0,1.68,0,0,0,0,0.45,0.65,4,0,5,1,31.0,0
+E00478,2018,Maharashtra,Procession,Political party,V-0399,12800.0,10500.0,0.08,0,0,0,0,1.2,2.23,2,0,1,0,36.8,0
+E00479,2022,Rajasthan,Procession,Religious trust,V-0170,53700.0,56900.0,8.15,1,1,0,1,2.92,1.65,19,1,4,0,33.9,1
+E00480,2021,Uttar Pradesh,Political rally,Political party,V-0136,118500.0,148200.0,4.92,1,1,0,0,6.77,5.25,6,1,10,0,42.2,0
+E00481,2015,Kerala,Political rally,Political party,V-0385,18000.0,16800.0,0.14,0,0,0,0,2.12,0.25,2,0,2,0,36.0,0
+E00482,2019,Bihar,Station festival surge,Government,V-0156,47600.0,30500.0,2.0,1,1,0,1,3.11,1.16,18,1,2,0,29.7,0
+E00483,2016,Gujarat,Concert/celebrity,Private promoter,V-0147,93100.0,116300.0,2.26,1,1,0,1,5.63,3.78,10,0,7,0,38.8,0
+E00484,2025,Gujarat,Concert/celebrity,Private promoter,V-0014,31900.0,37000.0,1.51,1,1,1,0,3.12,1.32,4,0,6,0,33.0,0
+E00485,2020,Gujarat,Temple festival,Religious trust,V-0045,27800.0,56500.0,2.01,0,1,0,0,2.8,1.28,6,0,2,0,37.8,1
+E00486,2015,Gujarat,Political rally,Political party,V-0086,114700.0,188300.0,1.95,0,1,0,0,2.97,1.83,4,0,7,0,38.4,0
+E00487,2018,Rajasthan,Concert/celebrity,Private promoter,V-0020,44700.0,47600.0,1.98,0,0,0,1,2.0,1.02,24,0,5,0,33.4,0
+E00488,2019,Punjab,Religious congregation,Government,V-0155,34200.0,24600.0,-0.03,1,1,0,1,0.68,1.74,25,0,3,1,43.4,0
+E00489,2016,Karnataka,Procession,Religious trust,V-0235,58400.0,72700.0,3.13,1,1,0,1,1.03,4.38,17,0,5,0,29.5,0
+E00490,2020,Maharashtra,Temple festival,Religious trust,V-0004,11500.0,10200.0,0.84,0,1,0,0,1.32,0.61,6,1,3,0,,0
+E00491,2024,Kerala,Procession,Political party,V-0390,51300.0,48800.0,3.08,0,1,0,1,4.56,1.93,21,1,1,0,35.4,0
+E00492,2018,Bihar,Sports celebration,Government,V-0322,62000.0,85000.0,0.67,1,1,0,1,3.33,1.11,22,0,6,0,37.8,0
+E00493,2018,Punjab,Religious congregation,Religious trust,V-0053,74000.0,59800.0,0.22,0,0,0,0,2.42,0.12,2,0,2,0,37.2,0
+E00494,2017,Uttar Pradesh,Concert/celebrity,Private promoter,V-0041,26200.0,49400.0,2.35,0,1,0,0,0.87,0.84,5,0,3,0,26.5,0
+E00495,2019,Delhi,Religious congregation,Religious trust,V-0284,94500.0,85800.0,1.2,0,1,0,0,2.92,4.14,2,1,10,0,,0
+E00496,2015,Karnataka,Concert/celebrity,Private promoter,V-0201,85200.0,89000.0,0.74,0,1,0,1,7.05,0.11,21,0,3,0,35.1,0
+E00497,2015,West Bengal,Concert/celebrity,Private promoter,V-0196,13600.0,19100.0,0.37,0,0,0,1,4.41,2.29,20,0,2,0,31.7,0
+E00498,2025,Karnataka,Political rally,Political party,V-0307,83800.0,150400.0,1.02,1,1,1,0,4.45,0.5,4,0,7,0,35.1,0
+E00499,2020,Andhra Pradesh,Political rally,Political party,V-0162,21900.0,27100.0,0.45,1,1,0,0,1.24,,2,0,3,0,36.8,0
+E00500,2018,Maharashtra,Procession,Government,V-0412,51400.0,63400.0,3.88,1,1,1,1,3.61,2.92,18,0,5,0,36.3,0
+E00501,2022,Rajasthan,Temple festival,Religious trust,V-0073,60900.0,63200.0,1.77,0,1,0,1,2.02,1.12,28,0,1,0,32.1,0
+E00502,2015,Maharashtra,Temple festival,Religious trust,V-0219,41300.0,,2.4,0,1,0,0,0.94,1.7,4,0,4,0,27.3,1
+E00503,2022,Punjab,Political rally,Political party,V-0308,164900.0,216700.0,5.57,0,1,0,0,1.64,1.2,3,1,12,0,33.1,1
+E00504,2015,Tamil Nadu,Temple festival,Religious trust,V-0258,22200.0,15700.0,1.37,1,1,0,0,6.28,4.48,8,0,4,0,34.8,0
+E00505,2020,Andhra Pradesh,Religious congregation,Religious trust,V-0069,161700.0,155200.0,2.08,0,0,0,1,2.84,0.91,28,0,5,0,35.5,0
+E00506,2015,Kerala,Political rally,Political party,V-0376,46500.0,64100.0,1.97,1,1,1,1,0.72,0.77,23,0,5,0,34.7,0
+E00507,2023,Tamil Nadu,Station festival surge,Government,V-0143,51000.0,50000.0,2.97,0,1,0,0,5.16,0.55,1,0,4,0,32.0,0
+E00508,2025,Karnataka,Political rally,Political party,V-0367,86500.0,112700.0,2.21,1,1,0,1,1.29,2.91,22,0,8,0,25.2,0
+E00509,2024,Tamil Nadu,Procession,Religious trust,V-0383,68600.0,69700.0,9.43,0,1,0,0,4.25,,1,1,3,0,34.8,3
+E00510,2019,Maharashtra,Temple festival,Religious trust,V-0219,41200.0,48800.0,2.47,1,1,0,1,2.73,2.17,23,0,4,0,34.7,0
+E00511,2018,Bihar,Procession,Religious trust,V-0381,35200.0,34300.0,0.69,0,0,0,1,4.94,0.76,22,0,5,1,29.8,0
+E00512,2025,Delhi,Station festival surge,Government,V-0350,49000.0,44300.0,4.22,1,1,0,1,3.18,0.2,17,1,4,0,33.8,0
+E00513,2016,Rajasthan,Temple festival,Religious trust,V-0204,56000.0,77600.0,8.14,0,1,0,0,4.1,0.25,5,0,5,0,34.0,2
+E00514,2025,West Bengal,Temple festival,Government,V-0192,38400.0,40600.0,1.77,1,1,0,1,3.14,8.89,26,0,5,0,32.0,0
+E00515,2022,Uttar Pradesh,Procession,Religious trust,V-0180,38900.0,34400.0,3.14,0,1,0,0,2.3,0.25,2,1,4,1,31.0,0
+E00516,2018,Bihar,Concert/celebrity,Private promoter,V-0076,26200.0,20700.0,0.75,0,0,0,0,2.33,1.27,4,0,1,0,27.6,1
+E00517,2020,Maharashtra,Religious congregation,Religious trust,V-0110,177500.0,177000.0,1.32,0,0,0,0,3.94,0.78,3,0,10,0,41.9,0
+E00518,2020,Maharashtra,Temple festival,Religious trust,V-0256,17800.0,17400.0,3.14,1,1,1,1,2.08,1.65,21,0,1,0,31.0,0
+E00519,2023,Maharashtra,Temple festival,Religious trust,V-0232,22100.0,21500.0,2.37,1,1,0,1,4.72,1.39,19,1,4,0,36.3,0
+E00520,2016,Maharashtra,Sports celebration,Government,V-0056,155600.0,173000.0,8.2,1,1,0,1,2.81,3.81,20,0,8,0,34.2,1
+E00521,2022,Karnataka,Temple festival,Religious trust,V-0298,186200.0,126800.0,7.75,1,1,0,1,0.87,2.8,16,0,8,0,37.9,2
+E00522,2023,Maharashtra,Political rally,Political party,V-0404,50400.0,50900.0,1.2,0,0,0,0,2.19,0.63,5,0,8,1,33.5,0
+E00523,2019,Uttar Pradesh,Temple festival,Religious trust,V-0025,53000.0,66600.0,3.61,0,1,0,0,2.78,2.82,5,0,5,1,,1
+E00524,2017,Delhi,Political rally,Political party,V-0070,160200.0,276600.0,2.91,0,1,0,1,3.39,1.66,25,0,12,0,40.0,0
+E00525,2016,Delhi,Procession,Political party,V-0296,34100.0,32300.0,1.05,0,1,0,0,1.05,0.14,3,0,5,0,22.1,0
+E00526,2022,Punjab,Political rally,Political party,V-0299,23400.0,43900.0,1.29,0,1,0,0,5.11,3.74,1,0,4,0,33.5,0
+E00527,2024,Delhi,Procession,Religious trust,V-0369,39100.0,23800.0,1.35,0,0,0,1,1.89,1.83,18,1,4,0,28.4,0
+E00528,2018,Tamil Nadu,Political rally,Political party,V-0106,122700.0,190200.0,1.8,0,1,0,0,3.73,1.74,4,1,8,0,30.0,0
+E00529,2018,Uttar Pradesh,Political rally,Political party,V-0257,93400.0,119000.0,0.85,0,1,0,0,1.45,4.21,6,1,6,0,34.1,0
+E00530,2025,Rajasthan,Political rally,Political party,V-0149,85700.0,122100.0,1.85,0,1,0,0,3.59,0.09,10,0,4,0,29.7,0
+E00531,2017,Maharashtra,Political rally,Political party,V-0019,38000.0,43600.0,1.92,0,1,0,1,1.59,0.78,18,0,1,0,30.1,0
+E00532,2021,Punjab,Temple festival,Government,V-0286,21200.0,14100.0,-0.0,0,1,0,1,4.93,3.71,26,1,3,0,38.4,0
+E00533,2018,Andhra Pradesh,Temple festival,Religious trust,V-0029,10900.0,13100.0,2.21,1,1,1,1,0.68,2.41,24,0,0,0,31.4,0
+E00534,2017,Punjab,Procession,Government,V-0121,51900.0,45000.0,1.47,1,1,1,0,3.04,2.48,6,0,4,0,31.9,0
+E00535,2022,Punjab,Religious congregation,Religious trust,V-0185,180200.0,138600.0,1.68,1,1,1,1,1.25,3.09,21,0,10,0,38.9,0
+E00536,2025,Karnataka,Procession,Religious trust,V-0078,8600.0,12500.0,0.3,1,1,1,1,1.45,0.31,21,0,5,0,32.7,0
+E00537,2016,Kerala,Station festival surge,Government,V-0047,23400.0,17300.0,1.18,0,0,0,1,2.96,1.98,29,0,3,0,33.5,0
+E00538,2024,West Bengal,Temple festival,Religious trust,V-0171,53900.0,42400.0,2.14,1,1,1,1,1.29,2.81,29,1,4,0,32.9,0
+E00539,2022,Punjab,Temple festival,Religious trust,V-0286,30400.0,31400.0,0.63,1,0,1,1,1.71,3.2,28,0,1,0,36.1,0
+E00540,2020,West Bengal,Political rally,Political party,V-0116,69400.0,118300.0,2.52,0,0,0,0,2.66,3.92,6,1,8,0,34.2,0
+E00541,2021,Maharashtra,Temple festival,Religious trust,V-0134,24200.0,,1.83,0,1,0,1,2.79,1.76,16,0,7,0,29.8,0
+E00542,2016,Uttar Pradesh,Religious congregation,Government,V-0065,196700.0,130200.0,0.84,0,1,0,0,3.2,1.37,7,0,5,0,33.9,1
+E00543,2018,Maharashtra,Religious congregation,Government,V-0186,81600.0,92200.0,3.68,1,1,1,1,3.16,0.55,19,1,10,0,30.9,0
+E00544,2021,Karnataka,Political rally,Political party,V-0367,45200.0,76500.0,2.07,1,1,0,1,3.78,2.33,22,1,5,0,33.0,0
+E00545,2021,Bihar,Religious congregation,Government,V-0197,156900.0,138300.0,4.13,1,1,0,0,2.79,1.25,3,1,10,0,32.4,0
+E00546,2021,Punjab,Procession,Political party,V-0388,50700.0,68800.0,3.23,0,0,0,1,1.36,3.15,20,0,4,0,27.4,0
+E00547,2017,Kerala,Concert/celebrity,Private promoter,V-0148,35400.0,45500.0,1.79,0,1,0,0,2.66,,0,0,2,0,31.2,3
+E00548,2023,Gujarat,Temple festival,Religious trust,V-0305,36700.0,,3.37,0,0,0,0,1.61,0.39,4,1,5,0,35.2,1
+E00549,2019,Punjab,Religious congregation,Religious trust,V-0023,390600.0,239500.0,8.67,1,1,0,1,2.79,1.06,19,0,4,1,23.0,3
+E00550,2019,Kerala,Procession,Government,V-0390,21500.0,23500.0,1.13,1,1,1,1,2.53,1.78,18,0,1,0,29.2,0
+E00551,2019,Maharashtra,Religious congregation,Religious trust,V-0132,207400.0,188100.0,0.65,1,1,1,1,1.83,1.69,17,0,13,0,29.5,0
+E00552,2023,Rajasthan,Procession,Government,V-0174,21900.0,25200.0,1.07,1,1,0,1,3.07,2.69,17,0,4,0,32.2,0
+E00553,2025,Gujarat,Sports celebration,Sports body,V-0147,68700.0,85700.0,5.9,1,1,1,1,2.56,6.71,36,0,4,1,31.9,1
+E00554,2015,Karnataka,Temple festival,Government,V-0298,41000.0,,0.89,1,1,1,1,1.19,1.42,30,0,3,0,32.3,0
+E00555,2016,Uttar Pradesh,Religious congregation,Government,V-0065,130100.0,168400.0,3.06,1,1,1,1,5.28,1.78,14,0,13,0,28.9,0
+E00556,2021,Gujarat,Political rally,Political party,V-0018,57600.0,63600.0,1.04,0,1,0,1,8.16,1.06,20,0,5,1,37.9,0
+E00557,2024,West Bengal,Concert/celebrity,Private promoter,V-0064,37700.0,48800.0,1.81,1,1,0,0,1.13,0.02,2,0,7,0,29.8,0
+E00558,2021,West Bengal,Religious congregation,Religious trust,V-0116,62300.0,48100.0,0.91,1,1,1,1,1.27,2.69,19,0,4,0,,0
+E00559,2020,Rajasthan,Concert/celebrity,Private promoter,V-0027,28100.0,47600.0,0.88,1,1,0,1,5.02,6.53,29,0,6,0,36.3,0
+E00560,2015,Rajasthan,Political rally,Political party,V-0099,50100.0,56000.0,0.86,0,1,0,0,1.46,1.74,5,0,3,0,34.0,0
+E00561,2015,Uttar Pradesh,Political rally,Political party,V-0228,54500.0,98300.0,0.58,1,1,1,1,3.07,2.93,24,1,13,0,33.6,0
+E00562,2019,Maharashtra,Station festival surge,Government,V-0365,31900.0,39200.0,3.12,0,0,0,1,1.73,3.55,16,1,6,0,30.0,0
+E00563,2025,Gujarat,Temple festival,Religious trust,V-0310,33200.0,27900.0,0.57,0,1,0,1,2.44,3.97,21,0,5,0,40.0,0
+E00564,2023,Punjab,Station festival surge,Government,V-0169,25800.0,37200.0,0.94,1,1,0,1,0.67,1.44,22,0,4,0,34.6,0
+E00565,2025,Rajasthan,Sports celebration,Sports body,V-0392,54500.0,55400.0,2.22,0,0,0,0,0.83,2.09,4,1,8,0,40.1,1
+E00566,2024,Uttar Pradesh,Temple festival,Religious trust,V-0125,21000.0,,4.83,0,1,0,0,2.57,0.56,2,1,3,0,23.5,2
+E00567,2022,Tamil Nadu,Station festival surge,Government,V-0176,45100.0,35700.0,1.42,1,1,1,1,1.12,3.31,19,0,1,0,37.3,0
+E00568,2024,Maharashtra,Sports celebration,Government,V-0414,119800.0,148300.0,7.54,1,1,0,1,0.96,1.84,19,0,9,0,36.1,2
+E00569,2023,West Bengal,Religious congregation,Government,V-0250,176400.0,173000.0,1.89,1,1,1,1,1.82,0.64,24,0,9,1,30.1,0
+E00570,2020,Maharashtra,Procession,Government,V-0151,32700.0,41400.0,7.77,1,1,0,1,2.29,,27,1,1,1,27.7,3
+E00571,2021,Rajasthan,Temple festival,Religious trust,V-0073,15100.0,16500.0,0.97,1,1,0,1,1.38,0.98,28,0,3,0,37.4,0
+E00572,2024,Bihar,Concert/celebrity,Private promoter,V-0322,15400.0,22400.0,0.21,1,1,0,1,0.87,2.9,18,0,1,0,32.9,0
+E00573,2021,Tamil Nadu,Political rally,Political party,V-0194,51500.0,,0.36,0,1,0,0,2.54,3.37,5,0,2,0,28.5,0
+E00574,2017,Bihar,Sports celebration,Government,V-0076,121000.0,200000.0,4.2,1,1,1,1,1.01,0.92,24,0,14,0,26.4,0
+E00575,2019,Andhra Pradesh,Temple festival,Religious trust,V-0231,82000.0,108100.0,9.3,0,1,0,1,3.15,1.54,20,0,7,0,24.9,2
+E00576,2017,Tamil Nadu,Religious congregation,Government,V-0105,96200.0,94300.0,1.36,1,1,0,1,1.05,3.46,15,1,8,0,32.8,0
+E00577,2025,Karnataka,Political rally,Political party,V-0210,30700.0,57500.0,0.8,0,1,0,0,3.22,0.63,7,1,3,0,25.9,0
+E00578,2015,Delhi,Station festival surge,Government,V-0350,31700.0,45000.0,5.35,0,1,0,0,5.75,0.99,5,0,3,0,29.7,0
+E00579,2022,Maharashtra,Temple festival,Religious trust,V-0087,64000.0,62000.0,7.91,0,0,0,1,4.24,3.01,26,1,5,0,28.9,2
+E00580,2024,Delhi,Political rally,Political party,V-0190,45000.0,50700.0,0.38,0,1,0,0,0.81,0.41,3,1,7,0,33.9,0
+E00581,2021,Maharashtra,Political rally,Political party,V-0332,73100.0,79000.0,2.12,0,0,0,0,0.83,0.58,7,0,3,0,29.7,2
+E00582,2025,Karnataka,Temple festival,Religious trust,V-0300,43300.0,55200.0,4.43,1,1,1,0,2.54,0.21,6,0,1,0,36.4,1
+E00583,2020,Tamil Nadu,Concert/celebrity,Private promoter,V-0391,59200.0,62700.0,2.65,1,1,0,0,3.14,4.21,4,0,7,0,29.5,0
+E00584,2020,Uttar Pradesh,Temple festival,Religious trust,V-0353,25200.0,42600.0,1.56,0,0,0,1,4.29,6.93,19,1,5,0,30.3,1
+E00585,2018,Maharashtra,Temple festival,Religious trust,V-0219,54500.0,46900.0,2.1,1,1,1,1,2.8,0.24,29,1,4,0,30.3,0
+E00586,2019,Karnataka,Religious congregation,Government,V-0344,72400.0,66800.0,0.8,1,1,0,1,2.23,0.25,25,0,3,0,40.7,0
+E00587,2022,Kerala,Sports celebration,Sports body,V-0148,92400.0,132000.0,3.18,1,1,0,0,1.58,0.5,2,1,4,0,35.1,0
+E00588,2017,Rajasthan,Procession,Religious trust,V-0182,19200.0,16100.0,2.2,0,1,0,1,0.39,3.7,15,1,3,0,,0
+E00589,2021,Karnataka,Sports celebration,Government,V-0201,40400.0,52900.0,0.22,1,1,0,1,3.12,0.69,20,1,1,0,33.9,0
+E00590,2023,Kerala,Sports celebration,Sports body,V-0382,53900.0,60600.0,1.18,0,1,0,0,3.26,1.79,5,0,4,0,32.4,0
+E00591,2016,Gujarat,Station festival surge,Government,V-0371,17300.0,19700.0,0.54,1,1,0,1,1.06,0.91,25,0,7,0,31.9,0
+E00592,2023,Kerala,Political rally,Political party,V-0334,110900.0,137800.0,2.52,0,0,0,1,1.24,0.2,19,0,11,0,36.5,0
+E00593,2017,Rajasthan,Concert/celebrity,Private promoter,V-0054,25800.0,24900.0,0.38,0,1,0,1,1.73,0.94,30,1,3,0,31.9,0
+E00594,2016,Punjab,Political rally,Political party,V-0152,30000.0,49200.0,0.59,1,1,0,1,1.53,8.59,21,0,0,0,31.6,0
+E00595,2021,Gujarat,Political rally,Political party,V-0237,62300.0,111100.0,1.62,0,1,0,0,6.13,1.39,5,0,6,0,41.6,0
+E00596,2015,Bihar,Political rally,Political party,V-0297,59400.0,87600.0,0.32,0,1,0,1,4.04,0.31,19,0,6,0,34.8,0
+E00597,2016,Uttar Pradesh,Sports celebration,Sports body,V-0167,194500.0,254500.0,3.89,1,1,1,0,0.75,0.28,7,0,12,1,27.2,0
+E00598,2016,Rajasthan,Procession,Government,V-0071,52400.0,,2.02,1,1,0,1,3.22,1.99,29,0,7,0,36.5,0
+E00599,2025,Maharashtra,Sports celebration,Government,V-0317,45700.0,,0.94,1,1,0,1,3.12,3.55,23,1,4,1,32.9,0
+E00600,2023,Rajasthan,Political rally,Political party,V-0145,40200.0,57100.0,2.19,0,0,0,0,3.69,1.32,5,0,3,0,26.3,0
+E00601,2023,Kerala,Temple festival,Religious trust,V-0275,63800.0,71800.0,6.59,0,1,0,0,5.0,1.02,4,0,3,0,35.1,3
+E00602,2022,Uttar Pradesh,Political rally,Political party,V-0136,87700.0,80600.0,1.77,1,1,0,1,2.91,1.33,24,0,3,0,32.6,0
+E00603,2025,Gujarat,Procession,Political party,V-0233,33800.0,52500.0,1.58,0,1,0,0,1.72,5.73,3,1,3,0,40.1,0
+E00604,2016,Gujarat,Concert/celebrity,Private promoter,V-0147,53700.0,45500.0,0.72,0,0,0,0,1.72,0.87,5,0,3,0,29.1,0
+E00605,2022,Kerala,Station festival surge,Government,V-0354,40300.0,44400.0,2.43,1,1,0,0,2.57,1.74,3,0,0,0,33.8,0
+E00606,2020,Maharashtra,Concert/celebrity,Private promoter,V-0166,88100.0,123500.0,3.2,0,1,0,1,4.24,3.18,25,0,8,0,37.2,0
+E00607,2024,Maharashtra,Concert/celebrity,Private promoter,V-0154,28900.0,24800.0,0.93,0,1,0,0,4.4,0.21,9,0,4,0,28.2,0
+E00608,2023,Karnataka,Station festival surge,Government,V-0364,43600.0,,3.54,0,1,0,0,1.57,2.26,2,1,4,0,31.9,0
+E00609,2021,Karnataka,Political rally,Political party,V-0307,37900.0,37600.0,0.19,1,1,0,1,5.9,5.41,17,0,6,0,35.2,0
+E00610,2017,Rajasthan,Temple festival,Religious trust,V-0073,12300.0,17300.0,1.18,0,1,0,1,3.08,1.78,22,0,3,0,32.6,0
+E00611,2018,Rajasthan,Procession,Political party,V-0072,94000.0,,1.86,0,0,0,0,2.01,0.97,4,1,4,1,30.0,1
+E00612,2020,Uttar Pradesh,Concert/celebrity,Private promoter,V-0287,29500.0,,0.86,1,1,0,1,0.48,2.15,22,0,2,0,38.1,0
+E00613,2016,West Bengal,Political rally,Political party,V-0242,80700.0,138400.0,3.46,0,1,0,1,0.72,0.25,18,0,6,0,35.9,0
+E00614,2015,West Bengal,Concert/celebrity,Private promoter,V-0126,41600.0,,1.81,0,0,0,1,1.56,0.23,19,0,2,0,29.5,0
+E00615,2018,Bihar,Political rally,Political party,V-0016,102300.0,110500.0,1.23,1,1,0,1,1.6,3.91,27,0,9,0,32.3,0
+E00616,2016,Kerala,Concert/celebrity,Private promoter,V-0115,83000.0,73300.0,1.44,1,1,0,1,2.01,0.91,30,1,4,0,23.0,0
+E00617,2025,Uttar Pradesh,Station festival surge,Government,V-0137,50600.0,82000.0,8.9,1,1,0,1,3.97,1.28,23,1,5,0,37.3,2
+E00618,2016,West Bengal,Station festival surge,Government,V-0303,21400.0,17800.0,2.35,0,0,0,1,3.21,0.31,23,0,2,1,30.9,0
+E00619,2019,West Bengal,Procession,Religious trust,V-0153,56100.0,,6.54,1,1,1,1,5.13,0.89,24,0,5,0,35.0,0
+E00620,2025,West Bengal,Sports celebration,Sports body,V-0249,58300.0,65600.0,1.9,1,1,1,1,1.37,3.62,24,1,5,0,33.4,0
+E00621,2024,Kerala,Procession,Government,V-0191,38900.0,33100.0,2.77,1,1,0,1,2.24,0.84,32,0,2,0,31.4,0
+E00622,2019,Punjab,Temple festival,Religious trust,V-0044,47400.0,66800.0,4.83,1,1,1,0,1.57,2.31,4,0,6,0,29.5,0
+E00623,2018,Andhra Pradesh,Sports celebration,Sports body,V-0348,65900.0,77500.0,3.14,0,1,0,0,2.0,1.0,5,0,8,0,33.4,0
+E00624,2018,Delhi,Political rally,Political party,V-0284,28800.0,32900.0,0.14,0,1,0,1,1.68,3.96,13,0,2,0,35.8,0
+E00625,2015,Maharashtra,Temple festival,Religious trust,V-0219,18600.0,21400.0,4.88,1,1,1,1,1.24,2.06,21,0,1,0,25.9,0
+E00626,2015,Tamil Nadu,Station festival surge,Government,V-0090,40300.0,41300.0,2.47,0,1,0,1,2.43,3.17,30,0,4,0,30.8,0
+E00627,2023,Gujarat,Concert/celebrity,Private promoter,V-0088,83500.0,82600.0,6.05,0,0,0,0,1.26,0.3,4,0,8,0,42.0,2
+E00628,2022,Gujarat,Concert/celebrity,Private promoter,V-0252,20200.0,23400.0,0.62,0,1,0,1,0.57,1.45,8,1,4,0,37.2,0
+E00629,2018,Uttar Pradesh,Sports celebration,Sports body,V-0277,54700.0,61200.0,2.93,0,1,0,1,2.8,0.08,30,0,2,0,30.5,0
+E00630,2018,Delhi,Station festival surge,Government,V-0280,17600.0,17800.0,1.26,1,1,0,1,1.15,0.7,22,0,1,0,37.5,0
+E00631,2025,Uttar Pradesh,Procession,Religious trust,V-0264,48700.0,83800.0,1.76,1,1,1,1,7.24,0.89,26,0,5,0,33.8,0
+E00632,2023,Punjab,Political rally,Political party,V-0023,59900.0,66300.0,1.99,0,0,0,0,1.7,2.62,2,0,5,0,33.7,0
+E00633,2025,Karnataka,Station festival surge,Government,V-0314,41700.0,45300.0,1.55,1,0,1,1,2.43,0.71,23,0,3,0,34.6,0
+E00634,2016,Karnataka,Political rally,Political party,V-0379,69700.0,97900.0,0.32,0,0,0,1,5.63,1.12,21,0,7,0,31.6,1
+E00635,2018,Punjab,Religious congregation,Religious trust,V-0378,127800.0,162000.0,4.04,0,1,0,0,0.31,0.93,1,0,6,0,38.9,0
+E00636,2019,Karnataka,Religious congregation,Religious trust,V-0342,127700.0,117800.0,4.02,0,0,0,0,4.25,0.09,6,0,6,0,29.5,1
+E00637,2016,Maharashtra,Concert/celebrity,Private promoter,V-0414,27000.0,18800.0,0.31,1,1,1,1,4.8,4.44,23,0,2,0,38.5,0
+E00638,2019,Maharashtra,Temple festival,Religious trust,V-0415,54200.0,61900.0,6.25,1,1,0,1,1.9,1.38,23,0,5,0,28.5,0
+E00639,2021,West Bengal,Temple festival,Government,V-0085,111700.0,110300.0,6.56,1,1,0,1,1.57,0.16,25,0,6,0,32.1,1
+E00640,2016,Rajasthan,Procession,Political party,V-0072,70100.0,64700.0,0.77,0,0,0,0,3.28,0.32,3,0,6,1,36.4,0
+E00641,2015,Maharashtra,Political rally,Political party,V-0119,84700.0,,2.2,0,1,0,1,2.67,0.74,10,0,6,0,26.9,0
+E00642,2024,Gujarat,Political rally,Political party,V-0018,78200.0,99500.0,0.57,0,1,0,0,2.47,0.52,3,0,8,0,25.1,2
+E00643,2021,Maharashtra,Religious congregation,Religious trust,V-0357,262300.0,263600.0,2.25,1,1,1,1,3.79,2.06,25,0,17,0,32.4,1
+E00644,2017,Rajasthan,Religious congregation,Religious trust,V-0099,80400.0,54100.0,0.79,0,0,0,1,6.8,0.17,25,0,5,0,35.6,0
+E00645,2021,Andhra Pradesh,Station festival surge,Government,V-0146,48700.0,45000.0,4.12,1,1,1,1,3.43,1.46,18,1,3,0,34.4,0
+E00646,2015,West Bengal,Procession,Political party,V-0351,24500.0,21700.0,0.66,0,0,0,0,2.2,0.75,2,0,2,0,31.5,0
+E00647,2024,Rajasthan,Procession,Religious trust,V-0182,39500.0,39900.0,3.82,0,1,0,0,1.26,0.87,4,0,4,0,32.9,0
+E00648,2019,Tamil Nadu,Procession,Religious trust,V-0010,24400.0,22800.0,2.57,0,0,0,0,6.17,1.18,3,0,5,0,33.7,0
+E00649,2015,Karnataka,Religious congregation,Government,V-0094,104800.0,94500.0,1.34,1,1,1,1,2.69,2.41,23,0,3,0,28.2,0
+E00650,2019,Andhra Pradesh,Political rally,Political party,V-0359,97800.0,114000.0,1.58,0,1,0,0,2.3,3.44,1,0,8,0,26.2,0
+E00651,2017,Punjab,Procession,Government,V-0117,15100.0,11400.0,0.82,1,1,1,1,3.92,1.82,13,0,1,0,32.9,0
+E00652,2020,Andhra Pradesh,Temple festival,Religious trust,V-0029,14100.0,17900.0,0.93,1,1,1,1,2.45,0.6,28,0,2,0,31.2,0
+E00653,2021,West Bengal,Temple festival,Religious trust,V-0192,21400.0,,3.37,1,1,0,1,2.19,6.06,19,0,5,0,30.1,0
+E00654,2022,Delhi,Procession,Government,V-0408,40400.0,44900.0,0.61,0,1,0,1,1.16,1.78,23,0,0,0,31.5,1
+E00655,2023,Rajasthan,Procession,Government,V-0071,39800.0,46400.0,1.23,1,1,1,1,2.23,0.41,33,1,6,0,36.4,0
+E00656,2024,Uttar Pradesh,Concert/celebrity,Private promoter,V-0396,26600.0,32900.0,0.62,1,1,0,0,3.69,0.76,6,0,2,0,33.7,0
+E00657,2016,Gujarat,Temple festival,Religious trust,V-0045,67900.0,76900.0,3.6,1,1,1,1,0.93,2.51,19,0,0,0,38.2,0
+E00658,2022,West Bengal,Religious congregation,Religious trust,V-0401,310500.0,,2.4,1,1,1,1,6.9,3.64,31,1,15,0,35.0,0
+E00659,2023,Maharashtra,Temple festival,Religious trust,V-0393,49800.0,46600.0,6.07,0,0,0,0,3.83,0.15,2,0,3,0,30.1,0
+E00660,2025,Uttar Pradesh,Sports celebration,Sports body,V-0277,86800.0,90000.0,2.33,1,1,1,1,4.41,8.92,20,0,8,0,37.4,0
+E00661,2025,Punjab,Religious congregation,Government,V-0240,146500.0,102000.0,1.96,1,0,1,0,8.6,5.09,2,0,9,0,35.5,0
+E00662,2018,Uttar Pradesh,Procession,Government,V-0241,49100.0,33500.0,1.72,1,1,1,1,3.27,1.8,17,0,0,0,36.3,0
+E00663,2022,Delhi,Temple festival,Religious trust,V-0347,26600.0,,2.27,1,1,0,1,5.19,5.32,28,1,1,0,34.1,0
+E00664,2024,Karnataka,Religious congregation,Religious trust,V-0222,232600.0,384100.0,3.22,1,1,1,1,2.39,1.36,30,0,18,0,31.2,0
+E00665,2021,Karnataka,Concert/celebrity,Private promoter,V-0377,22000.0,,0.3,1,1,1,1,2.2,3.41,20,1,4,0,36.1,0
+E00666,2023,Karnataka,Political rally,Political party,V-0367,48900.0,48000.0,0.41,0,0,0,1,2.1,1.74,16,1,6,0,36.9,0
+E00667,2019,Maharashtra,Concert/celebrity,Private promoter,V-0339,24100.0,30700.0,1.42,1,1,0,0,1.53,6.97,7,0,3,0,30.6,0
+E00668,2016,Kerala,Temple festival,Religious trust,V-0022,71400.0,67500.0,7.13,0,1,0,0,1.26,2.99,7,0,5,1,34.4,2
+E00669,2024,Uttar Pradesh,Station festival surge,Government,V-0137,38000.0,36300.0,1.71,1,1,0,1,3.14,2.44,25,0,5,0,32.1,0
+E00670,2017,Bihar,Procession,Political party,V-0011,8800.0,,0.34,0,0,0,0,3.02,0.14,6,0,3,0,33.6,0
+E00671,2024,Gujarat,Concert/celebrity,Private promoter,V-0147,34200.0,26200.0,0.58,0,1,0,1,2.08,0.76,21,1,3,0,34.6,1
+E00672,2016,Maharashtra,Political rally,Political party,V-0119,34600.0,38900.0,1.68,0,1,0,1,4.16,1.6,19,0,3,1,31.8,0
+E00673,2025,Andhra Pradesh,Political rally,Political party,V-0043,46900.0,64800.0,0.9,0,0,0,0,5.21,2.3,4,1,4,0,29.7,0
+E00674,2017,Andhra Pradesh,Temple festival,Religious trust,V-0374,29600.0,30400.0,7.36,0,0,0,0,2.57,2.37,7,0,4,0,30.6,3
+E00675,2018,Delhi,Political rally,Political party,V-0341,22200.0,44300.0,0.69,0,0,0,0,4.82,1.93,5,0,4,0,38.0,0
+E00676,2016,Delhi,Procession,Religious trust,V-0120,38100.0,41400.0,1.31,1,1,1,0,0.97,1.2,2,1,6,0,27.5,0
+E00677,2021,Gujarat,Procession,Religious trust,V-0233,25000.0,29500.0,1.14,0,0,0,1,1.51,1.47,24,1,2,0,30.8,0
+E00678,2025,Maharashtra,Religious congregation,Government,V-0380,201800.0,220500.0,5.96,1,1,1,0,3.75,2.51,2,0,15,0,35.7,0
+E00679,2017,Tamil Nadu,Procession,Religious trust,V-0283,107100.0,127600.0,6.07,0,1,0,0,2.22,0.42,4,0,6,0,29.9,0
+E00680,2022,Uttar Pradesh,Sports celebration,Sports body,V-0041,59700.0,55900.0,2.09,1,1,1,1,4.56,3.32,30,1,6,0,29.5,0
+E00681,2018,Maharashtra,Concert/celebrity,Private promoter,V-0254,25900.0,27000.0,1.53,1,1,1,0,2.44,0.91,4,0,6,0,41.2,0
+E00682,2024,Maharashtra,Procession,Religious trust,V-0205,40200.0,42200.0,1.84,0,0,0,0,3.64,2.52,1,0,1,1,31.8,2
+E00683,2019,Bihar,Temple festival,Religious trust,V-0325,27400.0,18200.0,2.85,0,1,0,0,0.37,2.67,3,0,3,0,33.6,0
+E00684,2015,West Bengal,Temple festival,Religious trust,V-0171,24300.0,14600.0,0.81,1,1,1,1,7.25,1.56,18,0,4,0,31.3,0
+E00685,2025,Andhra Pradesh,Temple festival,Religious trust,V-0231,15700.0,13300.0,2.48,0,0,0,1,6.6,2.88,31,1,1,0,31.8,0
+E00686,2025,Punjab,Political rally,Political party,V-0152,34000.0,38300.0,0.6,1,1,1,1,3.55,0.67,25,1,4,0,34.8,0
+E00687,2016,West Bengal,Temple festival,Religious trust,V-0026,21100.0,21300.0,4.08,1,1,0,0,1.64,3.01,2,0,4,0,25.4,0
+E00688,2018,Tamil Nadu,Procession,Political party,V-0283,18300.0,,0.67,0,1,0,0,1.13,1.96,2,0,6,0,27.4,0
+E00689,2018,Gujarat,Concert/celebrity,Private promoter,V-0088,45800.0,54800.0,2.98,1,1,0,1,1.34,4.0,18,0,0,0,32.2,0
+E00690,2015,Maharashtra,Station festival surge,Government,V-0107,42200.0,79600.0,2.39,1,1,0,1,1.0,2.03,22,0,4,0,32.1,0
+E00691,2022,Delhi,Political rally,Political party,V-0341,68500.0,93000.0,0.75,1,1,1,1,1.18,3.06,27,1,3,0,,0
+E00692,2018,Rajasthan,Sports celebration,Sports body,V-0027,46800.0,72200.0,2.39,1,1,0,1,5.05,1.72,29,0,4,0,36.9,0
+E00693,2016,Bihar,Temple festival,Religious trust,V-0290,19700.0,14400.0,0.72,0,1,0,0,2.27,4.95,3,0,1,0,28.4,0
+E00694,2023,Uttar Pradesh,Political rally,Political party,V-0008,54400.0,58900.0,2.21,0,1,0,0,2.55,2.24,4,1,7,0,43.3,0
+E00695,2018,West Bengal,Temple festival,Religious trust,V-0216,14700.0,11500.0,0.71,0,1,0,1,4.34,0.79,25,0,3,0,26.9,0
+E00696,2023,Bihar,Concert/celebrity,Private promoter,V-0400,22800.0,42900.0,2.0,1,1,0,1,1.35,0.36,24,0,4,0,36.3,0
+E00697,2019,Karnataka,Political rally,Political party,V-0367,14600.0,11100.0,0.52,0,1,0,0,5.48,1.22,6,1,0,0,33.7,0
+E00698,2022,Uttar Pradesh,Procession,Political party,V-0150,27900.0,39500.0,1.42,0,0,0,0,1.15,2.8,4,1,4,0,37.0,0
+E00699,2015,Delhi,Political rally,Political party,V-0284,77300.0,59900.0,0.6,0,0,0,1,3.5,1.1,25,0,4,0,,0
+E00700,2019,Kerala,Procession,Political party,V-0191,89800.0,112300.0,4.52,0,1,0,0,7.25,3.04,5,0,3,0,35.3,0
+E00701,2020,Tamil Nadu,Temple festival,Religious trust,V-0046,55800.0,,5.72,1,1,1,1,4.45,4.04,18,0,6,0,29.5,0
+E00702,2021,Bihar,Sports celebration,Sports body,V-0263,99500.0,141100.0,5.39,0,0,0,0,0.89,1.07,2,0,14,0,36.5,1
+E00703,2023,Punjab,Religious congregation,Government,V-0378,158800.0,166000.0,3.81,1,1,1,1,1.74,1.16,27,0,11,0,29.4,0
+E00704,2019,Bihar,Procession,Government,V-0102,9700.0,,0.58,1,1,1,1,5.19,,21,0,1,0,30.5,0
+E00705,2016,Uttar Pradesh,Concert/celebrity,Private promoter,V-0287,36200.0,32100.0,0.85,1,1,1,1,4.99,1.82,20,0,2,0,34.9,0
+E00706,2021,Karnataka,Political rally,Political party,V-0349,26000.0,,0.18,0,0,0,0,6.65,3.54,2,1,1,0,36.2,0
+E00707,2022,Rajasthan,Concert/celebrity,Private promoter,V-0133,34000.0,28700.0,0.43,1,1,0,1,4.86,1.55,22,0,2,0,32.5,0
+E00708,2019,Punjab,Sports celebration,Government,V-0294,114800.0,150000.0,4.2,1,1,1,1,3.86,,24,0,10,1,29.7,0
+E00709,2023,Gujarat,Procession,Government,V-0124,41400.0,35600.0,0.69,1,1,0,1,4.96,4.22,17,0,2,1,34.7,0
+E00710,2022,West Bengal,Religious congregation,Religious trust,V-0116,265400.0,232800.0,5.9,0,1,0,1,1.97,4.64,20,0,10,1,31.6,3
+E00711,2015,Rajasthan,Temple festival,Government,V-0198,31700.0,,2.04,0,0,0,1,3.66,2.17,16,0,4,0,25.4,1
+E00712,2018,Rajasthan,Religious congregation,Religious trust,V-0051,77000.0,108100.0,0.98,0,1,0,1,4.2,1.95,24,0,4,0,35.1,0
+E00713,2017,Rajasthan,Political rally,Political party,V-0099,42900.0,58600.0,0.65,0,1,0,0,3.7,2.04,9,0,1,0,31.3,0
+E00714,2018,Delhi,Procession,Religious trust,V-0408,19300.0,22400.0,0.58,0,1,0,1,0.29,2.11,36,1,2,0,30.4,0
+E00715,2015,Uttar Pradesh,Procession,Religious trust,V-0264,70300.0,77600.0,1.69,1,1,0,1,3.11,2.38,17,0,6,0,25.0,0
+E00716,2025,Maharashtra,Temple festival,Religious trust,V-0134,31000.0,28600.0,1.13,0,1,0,0,1.58,1.02,7,0,5,0,27.8,0
+E00717,2020,Maharashtra,Temple festival,Religious trust,V-0393,53900.0,55200.0,3.28,1,1,0,1,2.7,6.14,32,1,2,0,31.0,0
+E00718,2017,Tamil Nadu,Concert/celebrity,Private promoter,V-0055,15600.0,,1.03,0,1,0,0,2.01,,4,1,4,0,35.1,0
+E00719,2024,Uttar Pradesh,Concert/celebrity,Private promoter,V-0164,85100.0,49300.0,1.13,1,1,0,1,1.52,7.06,21,0,5,0,36.0,0
+E00720,2024,Andhra Pradesh,Temple festival,Religious trust,V-0231,30300.0,36700.0,1.96,0,0,0,0,5.98,0.25,7,1,4,0,27.3,0
+E00721,2017,Kerala,Concert/celebrity,Private promoter,V-0315,14100.0,18700.0,0.48,1,0,0,1,9.54,2.53,21,0,1,0,28.4,0
+E00722,2016,West Bengal,Political rally,Political party,V-0225,79600.0,114200.0,2.13,0,1,0,1,1.9,2.41,21,0,5,0,34.3,0
+E00723,2021,Kerala,Political rally,Political party,V-0376,145100.0,151500.0,1.33,0,1,0,1,2.27,2.17,21,0,7,0,34.1,0
+E00724,2018,Andhra Pradesh,Political rally,Political party,V-0236,19600.0,18300.0,0.73,1,1,0,1,2.92,1.88,25,0,3,1,25.6,0
+E00725,2018,Uttar Pradesh,Sports celebration,Sports body,V-0017,467400.0,483500.0,9.63,1,1,1,1,3.97,2.87,25,0,25,0,36.3,3
+E00726,2024,Maharashtra,Concert/celebrity,Private promoter,V-0254,39400.0,49000.0,0.96,1,1,1,1,1.4,2.74,26,0,2,1,32.4,0
+E00727,2023,Karnataka,Religious congregation,Government,V-0002,169700.0,243900.0,6.38,1,1,0,1,1.91,2.39,19,1,14,0,36.4,1
+E00728,2016,Rajasthan,Concert/celebrity,Private promoter,V-0020,34800.0,31500.0,0.86,1,1,1,1,4.82,,29,0,1,0,,0
+E00729,2020,Tamil Nadu,Temple festival,Government,V-0157,10800.0,22700.0,1.52,1,1,0,0,0.71,2.47,5,0,0,0,26.4,0
+E00730,2016,Punjab,Religious congregation,Religious trust,V-0033,572300.0,939000.0,8.71,0,0,0,0,1.91,2.95,3,0,47,0,33.8,3
+E00731,2016,Bihar,Procession,Government,V-0177,19900.0,18300.0,0.83,1,1,1,1,2.69,,18,0,5,0,29.9,0
+E00732,2019,Delhi,Religious congregation,Religious trust,V-0193,201200.0,191200.0,1.47,0,0,0,0,0.17,1.86,2,0,6,0,38.5,0
+E00733,2017,Rajasthan,Concert/celebrity,Private promoter,V-0020,99800.0,65200.0,2.47,0,1,0,1,1.69,0.25,28,0,3,0,,0
+E00734,2021,Gujarat,Sports celebration,Government,V-0014,107300.0,161800.0,6.09,1,1,0,1,2.29,6.04,19,0,4,0,23.6,0
+E00735,2025,Uttar Pradesh,Concert/celebrity,Private promoter,V-0164,82900.0,92100.0,2.44,0,1,0,1,5.65,0.59,15,1,3,1,30.7,1
+E00736,2016,Punjab,Religious congregation,Government,V-0033,350600.0,378000.0,6.28,0,1,0,1,1.22,1.93,22,0,16,1,34.1,1
+E00737,2024,Punjab,Temple festival,Religious trust,V-0044,46200.0,51400.0,1.88,0,1,0,0,3.42,1.8,7,1,2,0,27.5,0
+E00738,2022,Uttar Pradesh,Procession,Government,V-0264,31100.0,59700.0,0.37,0,0,0,0,7.13,2.69,4,0,4,0,27.1,0
+E00739,2015,Maharashtra,Temple festival,Religious trust,V-0232,26300.0,26600.0,1.29,0,1,0,1,3.7,1.82,25,0,0,0,30.5,0
+E00740,2020,Maharashtra,Procession,Religious trust,V-0205,56700.0,47200.0,2.7,0,1,0,0,0.86,1.04,0,0,0,0,32.9,0
+E00741,2016,Maharashtra,Political rally,Political party,V-0119,81200.0,128300.0,4.17,0,1,0,1,1.04,0.7,22,0,6,0,29.3,0
+E00742,2024,Gujarat,Concert/celebrity,Private promoter,V-0252,48000.0,,0.42,1,1,0,1,2.06,0.6,31,0,9,0,35.9,1
+E00743,2020,Karnataka,Religious congregation,Religious trust,V-0021,228100.0,218200.0,2.24,0,0,0,0,1.2,3.17,8,0,10,0,29.1,0
+E00744,2018,Uttar Pradesh,Station festival surge,Government,V-0096,120100.0,197700.0,8.63,1,1,0,1,2.5,1.78,34,1,16,0,35.0,2
+E00745,2015,Bihar,Procession,Religious trust,V-0080,21000.0,21500.0,1.53,0,1,0,0,0.62,0.27,3,0,6,1,29.6,0
+E00746,2018,West Bengal,Procession,Religious trust,V-0034,66500.0,92900.0,2.37,1,1,0,1,4.4,1.69,22,0,3,0,31.3,0
+E00747,2024,Kerala,Religious congregation,Religious trust,V-0385,196000.0,301400.0,3.05,0,0,0,1,1.35,0.99,24,0,14,0,31.2,1
+E00748,2025,Andhra Pradesh,Procession,Government,V-0273,28700.0,23400.0,1.84,1,1,0,1,3.87,4.53,18,0,3,0,32.3,0
+E00749,2021,Rajasthan,Political rally,Political party,V-0145,63900.0,,0.74,0,0,0,0,1.39,0.44,4,0,6,0,31.8,0
+E00750,2019,Uttar Pradesh,Political rally,Political party,V-0228,85300.0,86900.0,0.8,0,1,0,1,2.29,0.05,16,0,7,0,34.3,0
+E00751,2017,Maharashtra,Temple festival,Government,V-0346,30900.0,27900.0,1.68,1,1,1,1,1.94,9.04,20,0,4,0,32.8,0
+E00752,2021,Maharashtra,Political rally,Political party,V-0338,30100.0,38900.0,0.31,1,1,0,1,5.0,2.75,22,1,4,0,29.6,0
+E00753,2019,Tamil Nadu,Station festival surge,Government,V-0090,51600.0,52400.0,4.32,1,1,1,0,6.77,2.79,2,0,4,0,28.1,0
+E00754,2021,Uttar Pradesh,Concert/celebrity,Private promoter,V-0017,21600.0,30400.0,3.19,0,0,0,0,0.19,0.98,4,1,2,0,31.9,0
+E00755,2025,Delhi,Station festival surge,Government,V-0276,114300.0,99900.0,4.37,1,0,0,1,2.75,9.31,27,0,4,0,31.3,1
+E00756,2018,Tamil Nadu,Temple festival,Religious trust,V-0211,60300.0,68900.0,6.01,0,1,0,0,3.54,1.84,1,1,7,0,32.8,1
+E00757,2025,Tamil Nadu,Concert/celebrity,Private promoter,V-0272,38800.0,45500.0,2.12,1,0,0,1,2.02,1.59,13,0,7,1,32.5,0
+E00758,2016,Tamil Nadu,Temple festival,Religious trust,V-0413,21700.0,25900.0,0.87,1,1,0,1,1.47,3.82,17,0,4,0,29.2,0
+E00759,2024,Rajasthan,Procession,Religious trust,V-0170,10800.0,14100.0,2.8,1,1,0,0,2.0,1.76,2,0,4,0,40.4,0
+E00760,2019,Kerala,Procession,Religious trust,V-0214,52300.0,63200.0,3.61,0,0,0,0,1.7,1.61,3,0,10,0,35.1,1
+E00761,2019,Karnataka,Religious congregation,Government,V-0342,174700.0,140800.0,5.88,0,1,0,0,1.48,0.81,4,0,13,0,35.9,2
+E00762,2022,Rajasthan,Religious congregation,Government,V-0149,217000.0,233700.0,3.2,1,1,1,0,2.0,5.93,2,0,12,0,,0
+E00763,2019,West Bengal,Religious congregation,Government,V-0128,88500.0,112600.0,4.24,1,1,0,1,4.83,3.82,31,0,7,0,30.8,0
+E00764,2024,Tamil Nadu,Political rally,Political party,V-0200,44000.0,,0.6,0,0,0,1,3.92,1.13,23,0,2,0,,0
+E00765,2021,Maharashtra,Temple festival,Religious trust,V-0134,55400.0,47900.0,1.84,1,1,1,1,2.49,3.21,24,1,5,0,31.5,0
+E00766,2018,Karnataka,Procession,Political party,V-0078,35300.0,36600.0,2.23,1,1,0,0,4.15,1.77,4,0,4,0,34.6,0
+E00767,2019,Punjab,Political rally,Political party,V-0184,100100.0,102100.0,1.02,0,0,0,0,3.03,1.47,2,0,9,0,34.9,0
+E00768,2023,Bihar,Temple festival,Religious trust,V-0316,49900.0,39200.0,1.95,0,0,0,1,1.39,0.3,19,0,3,0,36.8,0
+E00769,2016,Uttar Pradesh,Concert/celebrity,Private promoter,V-0164,38400.0,36600.0,0.67,1,1,1,1,180.0,3.06,18,1,2,0,39.6,0
+E00770,2024,Punjab,Procession,Government,V-0117,38000.0,61500.0,1.37,1,1,0,1,2.19,4.54,16,1,2,0,32.2,0
+E00771,2019,Uttar Pradesh,Procession,Religious trust,V-0418,37300.0,44600.0,1.35,0,1,0,0,4.58,3.38,2,0,6,1,34.1,0
+E00772,2015,Rajasthan,Procession,Religious trust,V-0174,33000.0,31800.0,1.66,1,1,1,1,0.48,3.98,21,1,0,0,37.4,0
+E00773,2019,Karnataka,Political rally,Political party,V-0307,25800.0,24100.0,0.26,0,1,0,0,2.02,0.36,2,0,0,0,29.7,0
+E00774,2021,Rajasthan,Procession,Government,V-0071,86700.0,72800.0,5.41,0,0,0,0,1.38,0.53,4,0,9,0,31.5,1
+E00775,2016,Kerala,Procession,Government,V-0191,33800.0,33300.0,1.18,1,1,1,0,1.38,5.1,2,0,4,0,37.6,0
+E00776,2022,Rajasthan,Sports celebration,Sports body,V-0238,165700.0,210700.0,4.82,1,1,1,1,5.55,2.93,18,0,12,0,27.8,0
+E00777,2020,Bihar,Political rally,Political party,V-0411,59400.0,79400.0,1.2,0,1,0,0,7.98,0.76,5,0,3,0,28.4,0
+E00778,2021,West Bengal,Political rally,Political party,V-0401,146100.0,137500.0,2.55,0,0,0,1,3.63,0.58,34,0,4,0,37.7,0
+E00779,2022,Bihar,Temple festival,Religious trust,V-0316,18000.0,19300.0,2.25,0,1,0,1,1.24,0.16,20,0,2,0,29.0,0
+E00780,2015,Kerala,Procession,Government,V-0191,61100.0,59400.0,4.45,0,1,0,0,3.06,0.89,4,0,3,1,37.7,2
+E00781,2022,Kerala,Station festival surge,Government,V-0047,40500.0,52700.0,1.94,0,0,0,1,2.85,0.7,27,0,6,0,32.7,0
+E00782,2024,Kerala,Political rally,Political party,V-0376,47800.0,66100.0,1.65,1,1,1,1,3.06,7.73,24,0,2,1,27.3,0
+E00783,2020,Rajasthan,Concert/celebrity,Private promoter,V-0392,28100.0,23100.0,0.44,0,0,0,0,3.08,0.46,7,0,4,0,41.4,0
+E00784,2024,Gujarat,Temple festival,Government,V-0140,40500.0,47300.0,5.58,1,1,0,1,0.42,4.96,26,0,3,0,,0
+E00785,2024,Uttar Pradesh,Political rally,Political party,V-0048,16100.0,23400.0,0.22,1,1,1,1,0.45,0.56,30,1,3,0,34.0,0
+E00786,2015,Uttar Pradesh,Political rally,Political party,V-0373,50400.0,106300.0,0.68,1,1,1,1,2.42,3.24,19,0,5,0,42.6,0
+E00787,2018,Uttar Pradesh,Procession,Religious trust,V-0264,20100.0,22600.0,0.16,1,1,0,1,4.04,3.24,23,0,2,0,29.7,0
+E00788,2025,Karnataka,Religious congregation,Religious trust,V-0307,123100.0,156100.0,0.82,0,1,0,1,1.41,2.74,22,1,9,0,34.0,0
+E00789,2016,Bihar,Temple festival,Religious trust,V-0206,15400.0,15700.0,5.08,1,1,0,1,0.78,2.07,25,0,1,0,33.6,0
+E00790,2016,Andhra Pradesh,Procession,Political party,V-0403,37900.0,53700.0,2.32,0,1,0,1,0.87,3.14,16,0,3,0,39.3,0
+E00791,2018,Karnataka,Religious congregation,Government,V-0379,443600.0,777700.0,5.53,1,0,0,0,1.12,0.69,10,1,27,0,30.5,0
+E00792,2017,Rajasthan,Concert/celebrity,Private promoter,V-0392,59000.0,66500.0,1.18,0,0,0,0,1.01,1.08,2,1,4,0,39.5,0
+E00793,2017,Karnataka,Station festival surge,Government,V-0314,79400.0,,4.01,1,1,0,1,4.39,8.13,18,1,8,0,28.6,0
+E00794,2020,Delhi,Religious congregation,Government,V-0358,118600.0,141800.0,2.63,1,1,0,1,1.42,1.44,28,0,6,1,28.6,0
+E00795,2025,Gujarat,Religious congregation,Religious trust,V-0183,70700.0,122300.0,1.34,0,1,0,1,3.7,2.04,20,0,15,0,36.0,0
+E00796,2022,Gujarat,Sports celebration,Sports body,V-0066,51200.0,52200.0,1.11,0,1,0,0,1.25,3.45,3,1,3,0,32.4,0
+E00797,2021,Gujarat,Sports celebration,Sports body,V-0252,87300.0,106800.0,3.77,1,1,0,1,1.0,1.96,17,0,6,0,41.4,1
+E00798,2015,Gujarat,Political rally,Political party,V-0086,40000.0,58000.0,0.39,0,1,0,1,4.14,0.81,27,0,5,0,29.8,0
+E00799,2020,West Bengal,Sports celebration,Sports body,V-0196,79500.0,90100.0,2.05,1,1,0,1,2.92,0.14,25,1,9,0,31.4,0
+E00800,2021,Uttar Pradesh,Temple festival,Religious trust,V-0159,41300.0,42600.0,3.07,0,0,0,0,1.61,5.14,2,1,0,0,37.1,0
+E00801,2016,Punjab,Political rally,Political party,V-0185,120400.0,125100.0,1.14,0,1,0,1,10.05,,19,0,2,0,29.2,0
+E00802,2017,West Bengal,Political rally,Political party,V-0250,60100.0,151800.0,3.27,0,1,0,0,1.78,1.74,3,0,10,1,31.7,0
+E00803,2023,Rajasthan,Sports celebration,Sports body,V-0392,111700.0,186100.0,6.15,0,1,0,0,5.37,1.4,3,0,6,0,33.6,1
+E00804,2015,West Bengal,Procession,Government,V-0101,28400.0,32800.0,1.2,1,1,0,1,1.1,1.19,24,0,2,0,34.9,0
+E00805,2017,Rajasthan,Concert/celebrity,Private promoter,V-0238,30300.0,26400.0,0.24,1,0,1,1,6.4,,22,1,4,0,31.0,0
+E00806,2017,Maharashtra,Political rally,Political party,V-0253,31900.0,,0.43,0,1,0,0,1.57,0.89,8,1,3,0,36.8,0
+E00807,2016,Delhi,Religious congregation,Government,V-0190,132500.0,153000.0,1.27,0,1,0,1,4.84,1.48,21,0,6,0,28.3,0
+E00808,2015,Punjab,Temple festival,Religious trust,V-0286,63000.0,44800.0,0.74,1,1,1,1,3.37,1.47,23,0,0,0,27.6,0
+E00809,2025,Uttar Pradesh,Political rally,Political party,V-0142,70500.0,71500.0,1.2,0,1,0,0,1.74,0.39,5,1,1,0,36.9,0
+E00810,2016,Punjab,Religious congregation,Government,V-0299,118300.0,153200.0,1.47,0,0,0,1,2.33,3.51,29,0,6,0,34.3,0
+E00811,2018,Karnataka,Political rally,Political party,V-0002,50000.0,67500.0,2.25,0,0,0,0,3.33,0.2,2,0,2,0,27.5,0
+E00812,2021,Gujarat,Temple festival,Government,V-0417,92800.0,112400.0,6.87,0,0,0,0,1.6,0.88,4,0,6,0,32.5,3
+E00813,2016,Maharashtra,Sports celebration,Government,V-0166,84600.0,180000.0,3.12,0,0,0,0,5.16,2.66,3,0,5,0,37.9,0
+E00814,2019,Uttar Pradesh,Concert/celebrity,Private promoter,V-0277,19900.0,26200.0,0.81,1,1,1,1,1.7,,22,0,1,0,33.0,0
+E00815,2022,Uttar Pradesh,Concert/celebrity,Private promoter,V-0406,30900.0,,0.66,0,1,0,0,1.44,1.01,5,0,1,0,25.8,0
+E00816,2019,West Bengal,Political rally,Political party,V-0345,80800.0,77200.0,0.91,1,1,1,1,2.24,4.81,25,0,6,0,38.8,0
+E00817,2016,Karnataka,Concert/celebrity,Private promoter,V-0050,25800.0,35800.0,2.09,1,1,0,1,1.85,1.29,17,0,3,0,37.0,0
+E00818,2015,Andhra Pradesh,Procession,Government,V-0103,22800.0,26300.0,0.98,0,1,0,0,0.64,2.54,6,0,5,0,35.1,0
+E00819,2024,Delhi,Temple festival,Religious trust,V-0343,34400.0,45200.0,5.34,0,1,0,0,2.25,1.69,6,1,2,0,37.1,1
+E00820,2023,Andhra Pradesh,Religious congregation,Government,V-0084,145600.0,100900.0,0.77,1,1,1,1,1.05,6.02,19,1,4,0,33.4,0
+E00821,2020,Maharashtra,Temple festival,Religious trust,V-0289,53900.0,56700.0,2.31,1,1,1,1,1.21,4.61,32,1,5,0,31.8,0
+E00822,2024,Uttar Pradesh,Procession,Political party,V-0264,37200.0,40600.0,-0.12,0,0,0,0,1.66,0.18,4,0,4,0,30.9,0
+E00823,2015,Tamil Nadu,Concert/celebrity,Private promoter,V-0272,35000.0,29400.0,0.8,1,1,0,0,7.0,,2,0,2,0,28.0,0
+E00824,2023,Punjab,Temple festival,Religious trust,V-0044,32000.0,33700.0,4.23,0,0,0,1,1.2,3.38,20,0,6,0,32.7,0
+E00825,2018,Uttar Pradesh,Political rally,Political party,V-0065,103100.0,214000.0,5.62,0,1,0,0,0.78,0.88,4,1,7,0,,2
+E00826,2015,Gujarat,Sports celebration,Government,V-0066,85800.0,116400.0,3.02,0,1,0,1,1.42,0.44,23,0,9,0,,0
+E00827,2020,Uttar Pradesh,Temple festival,Religious trust,V-0025,24600.0,20200.0,2.6,1,1,1,1,0.92,3.38,21,1,3,0,34.3,0
+E00828,2023,Punjab,Religious congregation,Religious trust,V-0378,51800.0,59700.0,0.75,0,1,0,0,6.68,2.09,3,1,2,0,30.9,0
+E00829,2016,Karnataka,Political rally,Political party,V-0222,33700.0,62600.0,1.29,1,1,1,0,1.12,2.28,0,0,4,0,31.3,0
+E00830,2022,Kerala,Procession,Religious trust,V-0361,46600.0,48700.0,3.51,1,1,1,1,5.03,0.25,23,0,6,1,34.0,0
+E00831,2016,Maharashtra,Procession,Political party,V-0223,14200.0,22800.0,0.18,1,1,0,1,0.31,1.54,35,0,2,1,32.4,0
+E00832,2017,Andhra Pradesh,Temple festival,Government,V-0260,29400.0,34500.0,2.59,1,1,0,0,1.21,2.9,4,1,1,0,32.5,0
+E00833,2016,Andhra Pradesh,Procession,Political party,V-0220,56000.0,40800.0,0.86,1,1,1,1,1.9,3.08,27,0,1,0,35.1,0
+E00834,2023,Maharashtra,Temple festival,Religious trust,V-0112,49800.0,70800.0,2.29,0,1,0,0,0.88,0.95,4,0,3,0,38.0,0
+E00835,2019,Maharashtra,Sports celebration,Sports body,V-0056,51800.0,74600.0,3.43,0,1,0,1,0.26,0.34,25,0,6,0,36.7,0
+E00836,2025,Karnataka,Political rally,Political party,V-0367,50700.0,53600.0,0.41,0,1,0,0,0.94,0.24,2,0,3,1,38.0,2
+E00837,2021,Gujarat,Political rally,Political party,V-0018,198200.0,250500.0,4.25,0,0,0,0,3.0,1.83,4,1,12,0,38.8,1
+E00838,2019,Rajasthan,Temple festival,Religious trust,V-0122,32100.0,25600.0,1.52,1,1,0,0,4.95,0.48,3,0,2,0,27.6,0
+E00839,2025,Uttar Pradesh,Sports celebration,Sports body,V-0164,90200.0,151200.0,5.11,0,0,0,1,2.31,3.08,23,1,7,0,32.1,0
+E00840,2023,Tamil Nadu,Temple festival,Government,V-0074,43000.0,74300.0,7.16,1,1,0,1,3.0,1.24,25,0,4,0,32.1,1
+E00841,2019,Maharashtra,Political rally,Political party,V-0062,31000.0,28100.0,0.38,0,0,0,0,1.4,0.28,2,0,3,0,33.0,0
+E00842,2021,Punjab,Religious congregation,Government,V-0155,96300.0,83100.0,0.5,1,1,0,1,3.48,3.05,24,0,7,0,33.6,0
+E00843,2017,West Bengal,Sports celebration,Sports body,V-0329,125200.0,122800.0,2.87,1,1,0,0,0.9,0.4,6,0,10,0,34.5,0
+E00844,2023,Delhi,Procession,Religious trust,V-0296,16600.0,15800.0,0.59,0,1,0,0,0.98,2.37,7,1,2,0,35.7,0
+E00845,2017,Uttar Pradesh,Station festival surge,Government,V-0278,39300.0,36500.0,2.44,1,1,0,1,1.73,0.73,21,1,0,0,33.0,0
+E00846,2021,Andhra Pradesh,Political rally,Political party,V-0359,106200.0,125900.0,0.97,0,0,0,0,1.12,1.28,8,1,11,1,33.4,1
+E00847,2024,Gujarat,Temple festival,Religious trust,V-0091,23300.0,22100.0,1.34,1,1,0,1,1.69,0.13,20,1,4,0,33.1,0
+E00848,2024,Rajasthan,Procession,Religious trust,V-0170,41500.0,35900.0,4.31,1,1,0,0,4.86,0.25,5,0,0,0,31.3,0
+E00849,2025,Karnataka,Religious congregation,Religious trust,V-0002,54400.0,56700.0,1.69,1,1,1,1,5.07,5.63,23,1,3,0,30.8,0
+E00850,2025,Tamil Nadu,Procession,Political party,V-0010,26300.0,21500.0,1.77,0,0,0,0,9.41,0.47,2,1,3,0,39.0,0
+E00851,2017,Maharashtra,Temple festival,Religious trust,V-0232,25800.0,36500.0,1.02,0,0,0,0,1.53,0.65,5,1,4,0,28.0,0
+E00852,2021,Andhra Pradesh,Political rally,Political party,V-0043,45100.0,,0.48,1,1,1,1,2.87,0.56,25,0,8,0,32.2,0
+E00853,2020,Gujarat,Temple festival,Religious trust,V-0040,32500.0,25500.0,1.16,0,1,0,1,2.15,2.52,36,0,1,0,26.0,0
+E00854,2021,Karnataka,Temple festival,Religious trust,V-0104,63000.0,48900.0,7.95,0,0,0,0,0.59,0.04,4,1,0,0,31.9,3
+E00855,2020,Maharashtra,Sports celebration,Sports body,V-0317,14600.0,18900.0,-0.03,0,1,0,0,3.78,2.1,4,0,3,0,31.5,0
+E00856,2020,Maharashtra,Political rally,Political party,V-0098,47000.0,72700.0,1.18,0,0,0,0,5.69,2.16,0,1,4,0,30.3,0
+E00857,2024,Kerala,Religious congregation,Religious trust,V-0059,102700.0,68900.0,0.76,0,1,0,0,1.05,2.31,3,1,7,1,38.4,0
+E00858,2020,Tamil Nadu,Procession,Government,V-0271,21600.0,27500.0,1.01,1,1,0,1,4.16,3.79,26,0,2,0,31.3,0
+E00859,2023,Tamil Nadu,Religious congregation,Religious trust,V-0200,310700.0,355000.0,4.22,0,1,0,0,1.64,1.2,5,0,16,0,33.9,2
+E00860,2019,Maharashtra,Sports celebration,Sports body,V-0352,47200.0,48200.0,2.86,0,0,0,1,4.41,2.13,20,0,5,0,39.9,0
+E00861,2019,Maharashtra,Station festival surge,Government,V-0292,106300.0,105200.0,3.2,0,0,0,0,6.46,,2,0,4,0,33.6,0
+E00862,2016,Uttar Pradesh,Political rally,Political party,V-0375,113300.0,135700.0,2.26,0,1,0,1,2.92,0.99,20,0,11,0,32.1,0
+E00863,2017,Tamil Nadu,Temple festival,Religious trust,V-0211,32300.0,,3.96,0,0,0,1,2.83,0.15,14,0,6,0,38.3,0
+E00864,2019,Maharashtra,Procession,Religious trust,V-0205,58100.0,43100.0,3.29,0,0,0,0,1.4,1.25,5,0,5,0,29.4,0
+E00865,2015,Maharashtra,Political rally,Political party,V-0404,102600.0,,1.14,0,1,0,1,2.36,1.77,23,0,3,0,30.0,0
+E00866,2019,Uttar Pradesh,Religious congregation,Religious trust,V-0257,295800.0,183000.0,1.77,0,1,0,0,0.73,0.12,4,0,11,0,35.7,0
+E00867,2020,West Bengal,Temple festival,Religious trust,V-0319,42100.0,47800.0,2.72,1,1,0,1,1.84,12.17,15,0,7,1,26.4,0
+E00868,2022,West Bengal,Temple festival,Government,V-0192,18900.0,23700.0,3.2,1,1,0,0,5.13,6.29,6,0,4,0,40.3,0
+E00869,2017,Gujarat,Sports celebration,Sports body,V-0066,98300.0,117300.0,2.06,0,1,0,1,0.78,1.96,26,0,9,0,38.7,0
+E00870,2015,Uttar Pradesh,Concert/celebrity,Private promoter,V-0396,52700.0,77100.0,0.81,1,1,1,0,4.01,3.84,4,0,8,0,30.7,0
+E00871,2021,Maharashtra,Religious congregation,Government,V-0098,160800.0,194400.0,2.84,1,1,0,0,2.54,1.15,7,1,13,0,36.1,0
+E00872,2018,Delhi,Procession,Religious trust,V-0120,33100.0,54900.0,1.78,0,0,0,0,0.73,4.41,4,0,6,0,26.7,0
+E00873,2020,Uttar Pradesh,Procession,Government,V-0208,17600.0,24100.0,3.43,0,0,0,1,0.95,0.91,19,1,5,0,33.4,0
+E00874,2016,Uttar Pradesh,Concert/celebrity,Private promoter,V-0167,24700.0,36600.0,2.74,1,1,0,1,3.42,3.65,28,1,3,0,33.5,0
+E00875,2017,West Bengal,Concert/celebrity,Private promoter,V-0196,19700.0,13100.0,0.25,1,1,1,1,1.97,3.33,30,0,5,0,34.2,0
+E00876,2021,Tamil Nadu,Concert/celebrity,Private promoter,V-0272,41000.0,42400.0,1.56,1,1,0,1,1.71,2.88,19,0,6,0,,0
+E00877,2019,Bihar,Station festival surge,Government,V-0108,37600.0,67100.0,3.69,1,1,0,0,2.37,4.06,5,0,2,0,33.5,0
+E00878,2022,Karnataka,Concert/celebrity,Private promoter,V-0261,47700.0,79800.0,1.19,1,1,1,1,2.47,1.57,16,1,9,0,38.7,0
+E00879,2023,Bihar,Procession,Religious trust,V-0001,35600.0,26000.0,0.57,1,1,0,1,1.88,2.69,22,0,3,1,35.0,0
+E00880,2025,Kerala,Procession,Religious trust,V-0173,25200.0,33700.0,0.75,0,1,0,1,0.81,,32,0,2,0,34.3,0
+E00881,2024,Uttar Pradesh,Procession,Religious trust,V-0007,15600.0,15900.0,3.73,1,1,1,1,2.81,0.42,27,0,3,0,29.5,0
+E00882,2022,West Bengal,Religious congregation,Government,V-0128,232100.0,177700.0,2.8,1,0,0,0,2.33,0.34,6,1,8,0,35.2,0
+E00883,2016,Maharashtra,Concert/celebrity,Private promoter,V-0254,187000.0,224100.0,7.96,1,1,0,1,2.18,2.45,17,0,12,0,25.5,1
+E00884,2016,Andhra Pradesh,Political rally,Political party,V-0419,22200.0,,0.18,0,1,0,0,3.4,0.85,6,0,2,0,25.8,0
+E00885,2021,Tamil Nadu,Concert/celebrity,Private promoter,V-0272,31300.0,19100.0,1.38,0,1,0,1,1.78,0.96,26,1,3,0,28.4,0
+E00886,2019,Uttar Pradesh,Procession,Political party,V-0255,57100.0,64900.0,2.3,0,1,0,0,5.19,1.39,3,0,3,0,28.1,0
+E00887,2015,Rajasthan,Sports celebration,Government,V-0027,71100.0,102700.0,4.36,1,1,1,0,2.74,4.91,2,0,6,0,32.9,0
+E00888,2024,Kerala,Religious congregation,Government,V-0376,160000.0,153500.0,2.68,1,1,1,1,1.41,3.18,17,1,8,0,35.6,0
+E00889,2021,Bihar,Religious congregation,Government,V-0293,66800.0,39500.0,0.65,1,1,0,1,0.81,2.07,19,0,5,0,37.0,0
+E00890,2017,Uttar Pradesh,Political rally,Political party,V-0257,44000.0,70600.0,1.71,0,1,0,0,0.6,1.04,3,0,6,1,35.1,1
+E00891,2015,West Bengal,Temple festival,Religious trust,V-0319,15100.0,15600.0,0.41,0,1,0,0,310.0,3.45,3,0,2,0,35.9,0
+E00892,2022,Uttar Pradesh,Political rally,Political party,V-0123,34200.0,43000.0,0.68,0,0,0,0,2.13,1.11,4,0,1,0,34.0,0
+E00893,2018,Rajasthan,Station festival surge,Government,V-0335,44300.0,47500.0,1.79,1,1,1,1,4.67,1.71,27,1,5,1,39.1,0
+E00894,2022,Uttar Pradesh,Political rally,Political party,V-0356,38500.0,46800.0,1.06,0,0,0,0,5.43,2.76,5,0,3,0,33.1,0
+E00895,2024,Karnataka,Concert/celebrity,Private promoter,V-0015,93400.0,81800.0,1.27,1,1,0,0,2.78,3.12,2,0,2,0,36.2,0
+E00896,2020,Maharashtra,Sports celebration,Sports body,V-0317,114000.0,158400.0,0.93,0,1,0,0,1.75,2.42,3,1,8,0,30.5,0
+E00897,2025,Maharashtra,Station festival surge,Government,V-0365,80100.0,82500.0,7.07,1,1,0,1,3.39,2.91,23,0,2,0,27.9,2
+E00898,2017,Karnataka,Religious congregation,Religious trust,V-0342,157500.0,158300.0,3.69,0,0,0,0,0.92,0.47,6,0,11,0,27.6,0
+E00899,2024,Uttar Pradesh,Concert/celebrity,Private promoter,V-0248,32200.0,24900.0,0.54,1,1,1,1,2.66,3.9,31,0,3,0,32.7,0
+E00900,2022,Karnataka,Station festival surge,Government,V-0212,44100.0,53900.0,2.98,1,1,1,1,2.21,1.71,20,0,4,0,38.5,0
+E00901,2018,Tamil Nadu,Concert/celebrity,Private promoter,V-0057,94600.0,96800.0,4.5,1,1,0,0,2.69,6.12,5,1,9,0,28.7,1
+E00902,2025,Uttar Pradesh,Temple festival,Religious trust,V-0049,77300.0,69800.0,2.37,0,0,0,1,3.9,1.94,17,1,5,1,26.7,0
+E00903,2025,Bihar,Concert/celebrity,Private promoter,V-0322,36600.0,52800.0,0.75,1,1,0,1,3.55,9.38,27,0,4,0,30.4,0
+E00904,2018,Kerala,Procession,Political party,V-0114,12800.0,12400.0,0.67,0,1,0,1,2.11,1.1,18,1,2,0,28.3,0
+E00905,2024,West Bengal,Procession,Political party,V-0034,45600.0,56700.0,48.11,0,1,0,1,2.0,,25,1,6,0,35.2,0
+E00906,2017,Andhra Pradesh,Religious congregation,Government,V-0359,148900.0,118600.0,2.51,0,0,0,1,1.8,0.71,19,0,6,1,26.6,0
+E00907,2020,Uttar Pradesh,Temple festival,Religious trust,V-0083,30800.0,31900.0,3.02,0,1,0,1,1.64,4.3,24,0,4,0,30.9,0
+E00908,2024,Uttar Pradesh,Political rally,Political party,V-0228,55900.0,97400.0,0.64,0,1,0,0,1.88,2.46,5,0,6,0,28.5,0
+E00909,2020,Karnataka,Political rally,Political party,V-0222,30600.0,44800.0,0.27,0,0,0,0,1.5,1.4,2,0,1,0,34.6,0
+E00910,2017,Maharashtra,Concert/celebrity,Private promoter,V-0254,28000.0,37400.0,0.86,1,1,0,1,1.65,0.92,17,0,6,0,36.9,0
+E00911,2025,Tamil Nadu,Political rally,Political party,V-0028,32400.0,38100.0,1.18,0,0,0,1,3.7,0.99,22,0,3,0,31.8,0
+E00912,2018,Maharashtra,Sports celebration,Sports body,V-0218,36700.0,35200.0,0.37,0,0,0,1,3.03,0.28,26,0,7,0,35.0,0
+E00913,2024,Karnataka,Religious congregation,Government,V-0094,66600.0,67200.0,2.28,1,1,0,1,3.7,5.02,28,0,7,0,29.5,0
+E00914,2024,Karnataka,Concert/celebrity,Private promoter,V-0050,32400.0,36500.0,0.75,1,1,1,1,7.34,6.75,14,0,5,0,29.3,0
+E00915,2015,Maharashtra,Station festival surge,Government,V-0224,93300.0,138800.0,6.55,1,1,0,1,4.18,10.08,27,0,8,0,32.9,0
+E00916,2024,West Bengal,Station festival surge,Government,V-0039,33200.0,,3.51,0,0,0,0,1.5,4.31,1,0,2,0,32.4,0
+E00917,2025,Tamil Nadu,Political rally,Political party,V-0106,35300.0,66400.0,0.5,0,0,0,0,2.58,0.87,6,0,6,0,31.2,0
+E00918,2018,Rajasthan,Procession,Religious trust,V-0072,25300.0,,1.03,1,1,1,1,3.03,0.58,17,1,6,0,30.9,0
+E00919,2024,Maharashtra,Temple festival,Religious trust,V-0415,9800.0,12100.0,0.82,0,1,0,1,3.0,0.56,17,0,3,1,26.7,0
+E00920,2016,West Bengal,Temple festival,Government,V-0319,70500.0,72000.0,0.68,1,1,0,1,2.07,6.35,24,0,4,0,23.8,0
+E00921,2015,Uttar Pradesh,Station festival surge,Government,V-0288,92100.0,94100.0,6.69,1,1,0,1,2.32,4.25,29,1,4,1,21.7,0
+E00922,2018,Uttar Pradesh,Temple festival,Religious trust,V-0313,75900.0,88500.0,4.12,0,0,0,1,1.74,0.86,26,0,4,1,32.8,0
+E00923,2019,Uttar Pradesh,Procession,Religious trust,V-0251,29300.0,28000.0,1.7,0,1,0,0,1.63,4.13,5,1,0,0,30.7,0
+E00924,2023,Delhi,Temple festival,Religious trust,V-0416,17000.0,14900.0,0.29,1,1,1,1,1.12,1.53,27,1,5,0,37.0,0
+E00925,2025,Bihar,Religious congregation,Religious trust,V-0016,545900.0,,8.47,1,1,1,0,3.47,6.8,5,1,28,1,29.9,1
+E00926,2024,Maharashtra,Religious congregation,Religious trust,V-0357,91700.0,107200.0,1.09,1,1,0,1,2.2,1.77,22,0,9,0,36.4,0
+E00927,2016,Maharashtra,Political rally,Political party,V-0338,128200.0,232500.0,1.14,1,1,1,1,6.99,0.07,24,0,11,0,36.4,0
+E00928,2024,Uttar Pradesh,Procession,Religious trust,V-0274,59000.0,61400.0,2.43,0,0,0,0,1.34,1.4,5,1,6,1,38.4,0
+E00929,2020,Andhra Pradesh,Religious congregation,Religious trust,V-0043,64200.0,82600.0,1.03,0,1,0,0,1.33,1.58,4,1,6,0,35.9,0
+E00930,2015,Delhi,Station festival surge,Government,V-0384,29500.0,31800.0,2.37,1,1,1,1,2.25,2.54,30,0,4,0,28.2,0
+E00931,2025,Maharashtra,Concert/celebrity,Private promoter,V-0254,45200.0,55900.0,2.2,0,0,0,1,1.56,1.63,22,1,7,1,33.8,0
+E00932,2023,Maharashtra,Political rally,Political party,V-0062,87500.0,134800.0,1.88,1,1,0,0,1.1,5.49,4,0,13,0,29.5,0
+E00933,2020,Maharashtra,Concert/celebrity,Private promoter,V-0195,20200.0,23000.0,0.94,1,0,0,1,3.36,5.89,26,1,4,0,35.3,0
+E00934,2021,Kerala,Religious congregation,Government,V-0334,88900.0,127000.0,3.44,1,1,0,0,2.25,3.05,8,0,7,0,37.5,0
+E00935,2024,West Bengal,Station festival surge,Government,V-0005,33900.0,33400.0,4.34,0,1,0,0,1.7,1.21,8,0,3,0,32.6,1
+E00936,2017,Uttar Pradesh,Religious congregation,Government,V-0302,403300.0,,8.42,1,1,0,1,4.53,1.33,19,0,28,0,30.6,2
+E00937,2016,Rajasthan,Temple festival,Government,V-0198,40500.0,101700.0,8.79,1,1,0,1,3.29,0.68,13,0,5,0,28.3,3
+E00938,2015,Tamil Nadu,Political rally,Political party,V-0028,37700.0,60800.0,6.2,1,1,1,1,1.96,3.48,25,1,5,0,37.6,0
+E00939,2020,Delhi,Political rally,Political party,V-0193,108500.0,150800.0,1.64,0,1,0,0,1.67,2.7,1,0,3,1,33.8,0
+E00940,2025,Kerala,Station festival surge,Government,V-0047,29200.0,29000.0,1.76,1,1,0,1,2.45,4.53,29,1,0,1,37.6,0
+E00941,2021,Rajasthan,Procession,Political party,V-0071,28600.0,34900.0,1.22,0,0,0,1,0.57,1.34,26,0,6,0,39.7,0
+E00942,2025,West Bengal,Procession,Political party,V-0306,45200.0,,3.63,1,1,1,1,1.07,5.19,24,1,9,0,30.0,0
+E00943,2022,Kerala,Political rally,Political party,V-0229,39800.0,33300.0,0.19,1,1,1,1,2.53,,19,1,4,0,34.5,0
+E00944,2025,West Bengal,Sports celebration,Sports body,V-0249,64600.0,73800.0,1.71,1,1,0,0,1.39,2.89,7,0,9,0,32.4,0
+E00945,2018,Bihar,Religious congregation,Religious trust,V-0281,207100.0,189800.0,5.55,0,1,0,1,1.21,2.47,19,1,12,0,,0
+E00946,2018,West Bengal,Religious congregation,Government,V-0116,207100.0,278100.0,2.58,0,1,0,1,7.56,0.68,16,1,17,0,36.0,0
+E00947,2016,West Bengal,Temple festival,Government,V-0319,32600.0,31200.0,1.2,1,1,1,1,3.13,0.76,29,0,6,0,35.1,0
+E00948,2020,Delhi,Procession,Government,V-0408,19400.0,21000.0,0.55,1,1,1,1,5.25,4.73,14,0,2,0,38.0,0
+E00949,2017,Maharashtra,Procession,Political party,V-0387,14700.0,26900.0,1.4,0,0,0,0,0.98,2.53,4,0,4,0,22.8,1
+E00950,2021,Karnataka,Political rally,Political party,V-0021,58700.0,67300.0,1.25,1,1,0,1,1.66,,19,0,8,0,26.5,0
+E00951,2015,Punjab,Political rally,Political party,V-0152,89600.0,75500.0,0.25,0,0,0,0,2.38,2.07,4,0,5,0,34.2,0
+E00952,2020,Maharashtra,Concert/celebrity,Private promoter,V-0254,20600.0,15800.0,1.34,0,0,0,0,1.68,0.34,4,1,3,0,38.9,0
+E00953,2015,Punjab,Temple festival,Religious trust,V-0312,53600.0,47700.0,2.82,0,1,0,0,1.15,3.17,1,0,0,0,30.2,3
+E00954,2022,Uttar Pradesh,Political rally,Political party,V-0373,207000.0,318800.0,3.28,1,1,1,1,2.08,0.66,20,0,8,0,23.7,0
+E00955,2024,West Bengal,Political rally,Political party,V-0128,117200.0,266100.0,4.86,0,0,0,0,2.73,1.25,4,0,16,0,33.6,0
+E00956,2024,Bihar,Procession,Government,V-0177,38100.0,33000.0,2.72,1,1,1,0,4.8,9.83,3,1,4,0,34.3,0
+E00957,2021,Uttar Pradesh,Concert/celebrity,Private promoter,V-0277,23000.0,27700.0,1.03,1,1,0,0,1.85,0.77,3,0,4,0,29.4,0
+E00958,2017,Kerala,Procession,Government,V-0191,17500.0,17100.0,2.33,0,0,0,1,4.53,1.36,17,0,7,0,31.6,0
+E00959,2017,Kerala,Temple festival,Religious trust,V-0037,55000.0,56000.0,7.17,0,0,0,0,4.97,2.38,2,0,7,0,33.8,2
+E00960,2016,Bihar,Concert/celebrity,Private promoter,V-0322,26400.0,32400.0,0.39,1,1,0,1,2.18,3.72,22,0,3,0,36.2,0
+E00961,2017,Kerala,Concert/celebrity,Private promoter,V-0148,87700.0,113000.0,6.37,1,1,1,1,2.15,2.85,23,1,6,0,35.1,0
+E00962,2025,Punjab,Religious congregation,Religious trust,V-0155,119000.0,159400.0,1.21,1,1,1,1,2.76,1.1,20,0,7,0,37.8,0
+E00963,2021,Rajasthan,Procession,Religious trust,V-0182,31300.0,49100.0,3.91,0,1,0,0,5.31,0.78,2,1,7,0,33.2,2
+E00964,2019,Uttar Pradesh,Political rally,Political party,V-0048,68600.0,,0.55,0,1,0,1,1.06,2.59,27,0,4,0,35.6,0
+E00965,2019,West Bengal,Religious congregation,Religious trust,V-0242,306600.0,330800.0,5.91,0,1,0,1,1.49,1.52,27,0,22,1,41.2,3
+E00966,2017,Bihar,Political rally,Political party,V-0386,60500.0,135600.0,1.45,0,0,0,1,6.43,1.89,28,0,3,0,34.3,0
+E00967,2019,West Bengal,Procession,Religious trust,V-0153,36600.0,36300.0,2.54,0,0,0,1,2.51,0.26,20,0,4,0,31.0,0
+E00968,2025,Kerala,Political rally,Political party,V-0334,67400.0,117900.0,2.42,0,1,0,0,6.38,2.19,3,0,5,0,,0
+E00969,2025,Rajasthan,Procession,Government,V-0170,60500.0,69700.0,6.06,1,1,1,1,2.66,0.66,28,0,3,0,30.6,1
+E00970,2022,Uttar Pradesh,Temple festival,Religious trust,V-0083,36200.0,33900.0,3.38,0,1,0,0,0.47,2.79,2,0,6,0,26.7,2
+E00971,2022,Karnataka,Religious congregation,Religious trust,V-0379,216000.0,291900.0,2.17,1,1,0,1,2.71,,17,0,23,1,43.2,0
+E00972,2015,Karnataka,Temple festival,Religious trust,V-0300,21100.0,24800.0,2.03,1,1,0,0,2.63,1.97,4,0,2,0,37.2,0
+E00973,2018,Kerala,Sports celebration,Government,V-0148,126600.0,141600.0,6.81,1,1,0,1,0.87,2.2,18,0,6,0,32.7,0
+E00974,2016,Andhra Pradesh,Political rally,Political party,V-0162,43400.0,,1.77,0,0,0,0,1.07,2.98,6,0,5,0,27.7,1
+E00975,2017,Andhra Pradesh,Temple festival,Religious trust,V-0231,50200.0,,6.49,0,0,0,1,2.37,2.12,32,1,1,0,30.8,0
+E00976,2015,Uttar Pradesh,Procession,Religious trust,V-0007,17400.0,15900.0,0.63,1,1,1,1,5.02,2.76,19,0,3,0,31.0,0
+E00977,2022,Andhra Pradesh,Procession,Political party,V-0103,54900.0,57700.0,2.41,1,1,0,0,2.71,0.77,2,1,10,1,38.0,0
+E00978,2017,Karnataka,Concert/celebrity,Private promoter,V-0377,105700.0,,0.68,0,1,0,1,1.76,0.8,24,0,0,0,37.7,0
+E00979,2016,Andhra Pradesh,Concert/celebrity,Private promoter,V-0348,28600.0,23000.0,0.88,1,1,0,1,5.13,0.65,21,0,3,0,23.8,0
+E00980,2017,Tamil Nadu,Religious congregation,Religious trust,V-0106,185400.0,159400.0,1.93,1,1,1,1,2.53,3.05,22,0,9,0,31.3,0
+E00981,2017,Maharashtra,Temple festival,Religious trust,V-0134,33600.0,50100.0,1.68,0,1,0,0,5.23,,4,0,8,0,34.7,0
+E00982,2018,Andhra Pradesh,Station festival surge,Government,V-0239,54700.0,48700.0,1.81,1,1,1,1,2.19,3.18,26,0,4,0,30.7,0
+E00983,2023,Punjab,Procession,Government,V-0175,32500.0,31500.0,0.54,1,1,0,1,2.51,9.01,15,0,1,0,30.3,0
+E00984,2024,Kerala,Temple festival,Religious trust,V-0037,31800.0,38900.0,2.01,0,0,0,0,2.61,0.63,2,0,4,0,28.8,0
+E00985,2021,West Bengal,Temple festival,Religious trust,V-0171,26900.0,32400.0,1.51,0,0,0,0,8.08,1.98,0,0,4,0,31.4,0
+E00986,2018,Uttar Pradesh,Procession,Government,V-0241,22900.0,,1.43,1,1,0,1,4.09,1.7,25,0,6,0,39.4,0
+E00987,2024,Uttar Pradesh,Temple festival,Religious trust,V-0159,27900.0,33200.0,1.19,0,1,0,0,2.67,4.99,5,1,2,1,36.3,0
+E00988,2024,Andhra Pradesh,Temple festival,Religious trust,V-0231,35800.0,52400.0,4.84,0,0,0,0,2.56,0.66,7,1,5,0,35.7,0
+E00989,2018,Kerala,Procession,Religious trust,V-0127,49100.0,52100.0,6.32,0,1,0,0,2.75,0.29,1,0,7,0,31.3,0
+E00990,2023,Gujarat,Temple festival,Religious trust,V-0140,60600.0,82800.0,8.71,0,1,0,0,2.3,1.09,5,0,8,0,28.7,3
+E00991,2019,Gujarat,Religious congregation,Government,V-0018,224800.0,249700.0,4.97,1,1,0,1,2.35,,22,1,13,0,31.1,0
+E00992,2020,Kerala,Sports celebration,Sports body,V-0315,75400.0,94400.0,1.25,1,1,1,1,2.56,3.56,19,0,4,0,32.9,0
+E00993,2022,Bihar,Concert/celebrity,Private promoter,V-0076,22600.0,27600.0,1.08,1,1,0,1,1.4,1.5,21,0,2,0,26.0,0
+E00994,2020,Andhra Pradesh,Temple festival,Religious trust,V-0374,22900.0,25400.0,2.77,0,0,0,0,5.63,0.65,1,0,3,0,29.6,0
+E00995,2016,Karnataka,Political rally,Political party,V-0210,35700.0,56200.0,1.51,0,1,0,1,0.91,2.13,29,0,4,0,33.8,0
+E00996,2022,Andhra Pradesh,Concert/celebrity,Private promoter,V-0324,39300.0,39000.0,0.54,0,1,0,0,1.61,,1,0,3,0,37.7,0
+E00997,2017,Tamil Nadu,Procession,Religious trust,V-0271,24300.0,20900.0,0.82,1,1,1,1,1.8,2.97,17,1,1,0,21.8,0
+E00998,2016,Maharashtra,Temple festival,Religious trust,V-0087,21800.0,18300.0,3.48,1,1,0,1,2.8,1.73,22,0,3,0,32.1,0
+E00999,2017,West Bengal,Temple festival,Religious trust,V-0165,50400.0,58500.0,3.71,0,0,0,0,1.21,2.38,7,1,3,0,40.6,0
+E01000,2023,Uttar Pradesh,Procession,Government,V-0180,22400.0,33500.0,1.03,1,1,0,1,0.88,2.29,21,0,1,0,29.5,0
+E01001,2017,Andhra Pradesh,Religious congregation,Government,V-0043,120100.0,106600.0,0.93,0,0,0,0,3.79,0.67,6,0,4,0,33.0,0
+E01002,2016,Delhi,Political rally,Political party,V-0190,47600.0,54300.0,0.17,1,1,1,1,3.33,1.56,24,0,4,0,35.8,0
+E01003,2024,Uttar Pradesh,Political rally,Political party,V-0375,44100.0,43600.0,0.56,0,0,0,0,3.22,0.32,2,1,6,0,28.6,0
+E01004,2019,Maharashtra,Station festival surge,Government,V-0365,14000.0,16200.0,1.77,0,1,0,1,6.84,4.1,17,0,0,0,29.7,0
+E01005,2022,Uttar Pradesh,Temple festival,Religious trust,V-0313,47900.0,54200.0,3.76,0,0,0,1,2.36,0.99,23,0,2,0,38.2,2
+E01006,2018,Maharashtra,Temple festival,Religious trust,V-0393,47000.0,64600.0,6.15,1,1,0,1,5.64,5.52,19,0,3,0,33.5,1
+E01007,2024,Kerala,Procession,Religious trust,V-0214,44700.0,25300.0,1.8,0,1,0,1,4.1,2.14,31,0,2,0,35.2,0
+E01008,2024,Uttar Pradesh,Temple festival,Religious trust,V-0313,16300.0,23100.0,1.34,0,1,0,0,2.35,0.65,4,1,4,0,28.0,0
+E01009,2020,Tamil Nadu,Temple festival,Religious trust,V-0258,24100.0,24600.0,5.97,1,1,0,1,1.68,0.99,25,0,3,0,42.0,0
+E01010,2017,Uttar Pradesh,Concert/celebrity,Private promoter,V-0017,46500.0,40700.0,1.91,1,1,1,0,3.57,4.22,6,0,2,1,31.0,0
+E01011,2016,Punjab,Political rally,Political party,V-0155,103700.0,92500.0,0.62,0,1,0,0,1.05,1.58,7,0,9,0,34.0,0
+E01012,2019,Tamil Nadu,Political rally,Political party,V-0372,68900.0,125800.0,2.99,0,1,0,0,1.02,3.29,8,0,6,0,28.5,0
+E01013,2024,Kerala,Political rally,Political party,V-0376,128500.0,186500.0,6.03,0,1,0,1,5.58,0.99,14,1,9,0,29.8,0
+E01014,2022,Andhra Pradesh,Temple festival,Religious trust,V-0029,28300.0,30400.0,0.99,0,1,0,0,6.29,1.01,4,0,2,0,24.7,0
+E01015,2020,Karnataka,Procession,Political party,V-0235,43200.0,,5.52,1,1,1,1,1.43,2.59,18,0,6,0,35.6,0
+E01016,2022,Maharashtra,Political rally,Political party,V-0110,88900.0,140100.0,1.3,0,1,0,1,2.03,1.08,23,1,13,0,34.4,0
+E01017,2017,Delhi,Procession,Religious trust,V-0082,26700.0,15800.0,1.66,0,1,0,0,1.34,0.87,10,0,0,0,31.8,0
+E01018,2019,Tamil Nadu,Temple festival,Religious trust,V-0046,37100.0,44400.0,3.39,1,1,1,0,2.5,4.45,4,0,8,0,,0
+E01019,2024,Bihar,Station festival surge,Government,V-0178,49300.0,33700.0,2.52,1,1,0,1,0.23,7.0,26,1,1,0,37.7,0
+E01020,2024,Maharashtra,Religious congregation,Religious trust,V-0132,124000.0,160500.0,1.43,0,1,0,0,0.38,0.57,5,0,9,1,40.1,1
+E01021,2023,Bihar,Political rally,Political party,V-0293,43400.0,48100.0,0.4,1,1,0,0,1.23,2.92,3,0,2,0,30.4,0
+E01022,2025,Andhra Pradesh,Temple festival,Religious trust,V-0374,13700.0,,1.88,0,0,0,1,6.05,2.13,27,0,4,0,34.6,0
+E01023,2024,Maharashtra,Temple festival,Religious trust,V-0161,30600.0,,2.59,0,1,0,0,2.88,0.52,1,0,3,0,31.4,0
+E01024,2018,Maharashtra,Concert/celebrity,Private promoter,V-0339,55400.0,73000.0,2.35,1,1,1,1,1.47,3.92,26,0,7,0,28.5,0
+E01025,2020,Bihar,Political rally,Political party,V-0411,37200.0,35400.0,0.59,0,1,0,1,3.05,0.15,17,0,8,0,33.3,0
+E01026,2022,Bihar,Procession,Religious trust,V-0035,45000.0,52200.0,2.53,0,1,0,1,1.69,0.45,25,0,6,0,30.0,0
+E01027,2018,Kerala,Sports celebration,Sports body,V-0315,51900.0,128400.0,1.93,0,1,0,0,0.95,0.69,4,0,6,0,30.6,0
+E01028,2025,Andhra Pradesh,Concert/celebrity,Private promoter,V-0030,25600.0,25100.0,-0.21,1,1,0,1,5.18,3.52,20,1,3,0,30.2,0
+E01029,2019,Bihar,Procession,Religious trust,V-0381,69800.0,109800.0,4.58,0,0,0,1,1.51,1.32,28,0,4,1,38.1,2
+E01030,2022,Karnataka,Political rally,Political party,V-0222,60600.0,,0.86,0,1,0,1,3.77,1.66,21,0,2,0,25.8,0
+E01031,2022,Uttar Pradesh,Concert/celebrity,Private promoter,V-0396,46700.0,48400.0,1.08,0,0,0,0,1.4,0.24,5,1,3,0,37.0,0
+E01032,2015,Uttar Pradesh,Procession,Religious trust,V-0180,72700.0,96000.0,6.39,0,0,0,0,0.95,1.02,2,0,4,0,25.0,0
+E01033,2023,Uttar Pradesh,Temple festival,Religious trust,V-0025,24900.0,,4.56,0,1,0,0,1.37,1.14,5,0,1,0,30.2,0
+E01034,2024,Maharashtra,Political rally,Political party,V-0062,67800.0,73100.0,1.32,0,0,0,1,2.04,2.89,21,0,8,0,33.4,0
+E01035,2015,Andhra Pradesh,Temple festival,Religious trust,V-0260,43200.0,35300.0,1.96,0,1,0,0,1.01,1.34,4,0,2,0,33.7,0
+E01036,2018,Uttar Pradesh,Political rally,Political party,V-0302,83500.0,143800.0,0.94,0,0,0,1,1.81,0.74,16,0,13,1,35.8,0
+E01037,2015,Karnataka,Political rally,Political party,V-0379,15600.0,15900.0,0.23,0,1,0,1,2.2,0.64,22,0,2,0,35.1,0
+E01038,2021,Uttar Pradesh,Concert/celebrity,Private promoter,V-0277,80800.0,102700.0,3.04,0,1,0,0,4.88,0.23,3,0,10,0,,0
+E01039,2021,Andhra Pradesh,Procession,Political party,V-0273,41100.0,,3.91,0,0,0,1,7.31,0.4,24,1,6,0,33.5,1
+E01040,2025,Maharashtra,Political rally,Political party,V-0404,24500.0,51000.0,1.07,0,0,0,1,1.68,1.09,21,1,5,0,27.7,0
+E01041,2019,West Bengal,Religious congregation,Government,V-0345,81000.0,66500.0,0.67,0,1,0,0,1.69,0.64,4,0,2,0,,0
+E01042,2015,Delhi,Procession,Political party,V-0120,29200.0,44200.0,1.38,1,1,0,1,2.84,2.26,19,0,0,0,33.1,0
+E01043,2021,Karnataka,Concert/celebrity,Private promoter,V-0201,41500.0,37700.0,0.79,1,1,0,1,2.61,7.34,35,1,4,0,32.9,0
+E01044,2023,West Bengal,Procession,Religious trust,V-0034,43700.0,43800.0,0.86,0,1,0,0,1.44,0.85,4,0,1,0,30.6,0
+E01045,2019,West Bengal,Procession,Political party,V-0034,18300.0,17600.0,0.28,1,1,0,1,2.67,1.25,22,0,1,1,32.0,0
+E01046,2018,Karnataka,Religious congregation,Religious trust,V-0342,70400.0,55100.0,1.35,0,0,0,0,9.76,2.33,3,1,5,0,31.1,0
+E01047,2015,Gujarat,Religious congregation,Government,V-0018,242900.0,318100.0,4.84,1,1,0,0,1.89,,4,0,20,0,28.4,0
+E01048,2017,Punjab,Political rally,Political party,V-0152,133100.0,,1.19,0,0,0,0,4.76,1.0,2,0,15,0,28.8,0
+E01049,2021,Gujarat,Temple festival,Religious trust,V-0417,55700.0,81900.0,6.82,0,0,0,0,1.68,0.95,8,0,6,0,35.9,3
+E01050,2020,Uttar Pradesh,Religious congregation,Religious trust,V-0065,231400.0,197800.0,5.66,1,1,1,1,3.68,2.84,27,1,7,0,38.2,0
+E01051,2021,West Bengal,Temple festival,Religious trust,V-0319,11500.0,11400.0,-0.01,0,1,0,1,2.51,0.78,23,0,2,0,30.8,0
+E01052,2015,Delhi,Religious congregation,Religious trust,V-0341,126000.0,140500.0,0.52,1,1,0,1,2.9,2.57,17,0,7,0,31.5,0
+E01053,2020,Bihar,Procession,Government,V-0001,14800.0,19100.0,1.03,1,1,0,1,2.59,1.97,20,0,4,0,28.3,0
+E01054,2024,Maharashtra,Concert/celebrity,Private promoter,V-0195,50100.0,46400.0,2.29,1,1,1,0,1.93,4.48,3,0,5,0,33.5,0
+E01055,2015,Maharashtra,Religious congregation,Government,V-0253,281200.0,400700.0,5.15,1,1,1,0,5.29,,2,1,23,0,41.2,1
+E01056,2021,Uttar Pradesh,Temple festival,Government,V-0125,63600.0,75000.0,7.52,1,1,0,0,3.62,3.51,4,0,2,0,32.1,2
+E01057,2018,Rajasthan,Station festival surge,Government,V-0335,34000.0,44200.0,0.84,1,1,0,1,5.26,1.0,21,1,3,0,27.7,0
+E01058,2024,Uttar Pradesh,Sports celebration,Sports body,V-0406,133300.0,210200.0,6.07,1,1,0,1,2.41,1.43,18,1,8,0,,0
+E01059,2021,Karnataka,Political rally,Political party,V-0002,42000.0,60700.0,1.69,0,0,0,0,3.8,2.17,4,0,5,0,30.9,0
+E01060,2022,Rajasthan,Procession,Government,V-0072,40100.0,38900.0,0.37,1,1,1,1,2.64,2.25,21,0,3,1,30.6,0
+E01061,2025,Karnataka,Temple festival,Religious trust,V-0300,57500.0,66500.0,3.53,0,1,0,0,1.98,0.82,4,1,6,0,34.8,0
+E01062,2019,Karnataka,Procession,Religious trust,V-0179,13800.0,15600.0,0.81,0,1,0,1,2.75,0.48,22,0,2,0,28.2,0
+E01063,2024,Uttar Pradesh,Religious congregation,Government,V-0123,303700.0,293000.0,3.43,1,0,0,1,2.62,0.14,17,1,17,0,31.4,0
+E01064,2019,Maharashtra,Sports celebration,Sports body,V-0218,34200.0,,0.74,0,1,0,0,2.06,1.68,4,0,7,0,35.3,0
+E01065,2015,Kerala,Political rally,Political party,V-0376,70300.0,133300.0,2.16,0,1,0,1,3.81,2.25,18,0,9,0,33.0,0
+E01066,2020,Andhra Pradesh,Procession,Religious trust,V-0273,57800.0,93700.0,2.38,1,1,0,1,1.66,,29,1,7,0,37.3,0
+E01067,2024,Rajasthan,Temple festival,Religious trust,V-0198,31400.0,47800.0,4.92,0,1,0,1,2.16,2.16,17,1,5,1,29.8,1
+E01068,2019,Kerala,Religious congregation,Government,V-0131,179100.0,167500.0,2.72,1,1,1,1,3.21,4.54,27,1,10,0,31.4,0
+E01069,2022,West Bengal,Concert/celebrity,Private promoter,V-0196,63600.0,67800.0,1.1,1,1,1,1,2.72,7.41,28,0,5,0,39.0,0
+E01070,2022,West Bengal,Temple festival,Religious trust,V-0395,18000.0,14900.0,2.81,0,1,0,0,1.25,0.63,0,1,2,0,32.0,0
+E01071,2025,Maharashtra,Concert/celebrity,Private promoter,V-0154,32000.0,43100.0,5.09,1,1,1,1,6.28,1.44,26,0,5,0,29.3,0
+E01072,2016,Gujarat,Temple festival,Religious trust,V-0075,108000.0,103700.0,6.05,1,1,1,1,0.96,7.67,25,0,6,0,30.0,0
+E01073,2015,Punjab,Religious congregation,Religious trust,V-0172,107200.0,140500.0,1.11,0,0,0,0,5.35,1.44,2,0,3,0,35.1,0
+E01074,2023,Tamil Nadu,Station festival surge,Government,V-0067,160200.0,178700.0,7.92,0,0,0,1,0.48,4.05,27,1,12,0,36.8,3
+E01075,2015,Maharashtra,Temple festival,Religious trust,V-0393,21100.0,29400.0,2.16,1,1,0,1,0.88,2.28,26,0,5,0,39.8,0
+E01076,2016,Delhi,Station festival surge,Government,V-0234,38200.0,33800.0,1.93,1,1,1,1,1.49,0.97,16,0,6,0,28.6,0
+E01077,2019,Andhra Pradesh,Political rally,Political party,V-0309,94700.0,117200.0,2.51,1,1,1,1,4.21,1.45,22,0,5,0,35.2,0
+E01078,2020,Bihar,Temple festival,Religious trust,V-0206,84100.0,94700.0,9.41,1,1,0,1,5.5,0.59,25,0,6,0,37.2,3
+E01079,2021,Karnataka,Procession,Political party,V-0179,20800.0,15000.0,1.41,1,1,0,1,3.01,3.93,19,0,5,0,34.9,0
+E01080,2022,Karnataka,Religious congregation,Religious trust,V-0210,200800.0,195200.0,3.6,1,1,1,1,0.87,1.93,26,1,9,0,33.1,0
+E01081,2015,Maharashtra,Procession,Government,V-0151,18400.0,30900.0,1.62,1,1,1,1,3.22,12.21,15,0,4,0,32.5,0
+E01082,2018,Gujarat,Temple festival,Religious trust,V-0045,22300.0,32300.0,5.16,0,1,0,0,0.25,0.12,4,0,8,1,26.4,2
+E01083,2018,Tamil Nadu,Temple festival,Religious trust,V-0074,17800.0,19100.0,1.05,1,1,0,1,4.88,2.69,19,0,2,0,31.0,0
+E01084,2024,Punjab,Religious congregation,Government,V-0152,138900.0,135700.0,0.84,0,1,0,0,2.85,1.12,3,1,11,0,27.7,0
+E01085,2020,Gujarat,Religious congregation,Religious trust,V-0031,264700.0,308000.0,5.44,1,1,0,1,0.52,2.75,21,0,14,0,28.6,0
+E01086,2016,Maharashtra,Religious congregation,Religious trust,V-0132,176900.0,227100.0,3.14,0,0,0,1,1.56,0.64,25,0,11,0,37.2,0
+E01087,2017,Kerala,Station festival surge,Government,V-0047,29500.0,,2.26,1,0,1,1,2.33,1.51,23,0,3,0,42.7,0
+E01088,2016,Kerala,Political rally,Political party,V-0089,37000.0,48800.0,0.83,1,1,1,1,4.9,4.63,15,0,7,0,25.7,0
+E01089,2015,Kerala,Station festival surge,Government,V-0188,62600.0,78500.0,2.46,0,1,0,0,4.08,1.86,3,0,11,0,26.5,0
+E01090,2021,Karnataka,Temple festival,Government,V-0298,15000.0,11700.0,0.5,0,1,0,1,0.3,0.22,26,0,6,0,27.3,0
+E01091,2022,Andhra Pradesh,Procession,Religious trust,V-0403,36900.0,47400.0,1.1,0,1,0,1,1.66,3.31,19,0,4,0,40.4,0
+E01092,2017,Maharashtra,Sports celebration,Sports body,V-0056,76500.0,82400.0,5.31,0,1,0,1,1.34,3.22,14,0,7,0,31.3,0
+E01093,2022,West Bengal,Political rally,Political party,V-0221,83000.0,138300.0,2.1,0,1,0,0,0.76,1.74,2,1,11,0,34.2,1
+E01094,2021,Bihar,Procession,Religious trust,V-0001,35700.0,31100.0,1.34,0,0,0,0,5.61,2.74,2,0,1,0,23.2,0
+E01095,2023,Kerala,Procession,Religious trust,V-0390,24600.0,18400.0,1.09,1,1,0,1,1.46,1.33,24,1,4,0,36.2,0
+E01096,2016,Andhra Pradesh,Political rally,Political party,V-0189,181400.0,280300.0,2.48,0,1,0,0,4.46,3.21,5,0,15,0,38.8,0
+E01097,2016,Andhra Pradesh,Concert/celebrity,Private promoter,V-0324,94000.0,105000.0,1.57,1,1,1,0,0.83,2.52,5,0,5,0,26.0,0
+E01098,2019,West Bengal,Religious congregation,Government,V-0225,267300.0,276600.0,4.19,1,1,1,1,5.21,0.46,21,0,17,0,34.1,0
+E01099,2023,Kerala,Station festival surge,Government,V-0168,107500.0,100000.0,6.05,1,1,1,1,3.93,3.15,21,1,4,0,29.4,0
+E01100,2016,West Bengal,Sports celebration,Sports body,V-0329,45900.0,41500.0,1.06,0,0,0,1,0.84,2.63,27,0,5,0,37.8,0
+E01101,2025,West Bengal,Political rally,Political party,V-0242,57000.0,79800.0,1.87,0,0,0,0,1.83,0.52,4,1,3,0,33.7,0
+E01102,2022,Tamil Nadu,Temple festival,Government,V-0157,75400.0,57000.0,4.8,1,1,0,1,1.44,0.77,23,1,3,0,34.8,0
+E01103,2021,Gujarat,Sports celebration,Sports body,V-0014,84800.0,127200.0,2.25,1,1,1,1,4.21,8.18,25,0,3,0,29.9,0
+E01104,2016,Rajasthan,Political rally,Political party,V-0099,131300.0,131800.0,1.35,0,0,0,1,1.66,2.45,23,0,5,0,36.8,0
+E01105,2016,West Bengal,Religious congregation,Government,V-0128,103600.0,93600.0,1.25,1,1,0,1,10.05,2.45,23,1,5,0,31.2,0
+E01106,2017,Maharashtra,Political rally,Political party,V-0132,17800.0,43200.0,0.6,0,1,0,0,1.75,,2,0,7,0,35.9,0
+E01107,2016,Tamil Nadu,Political rally,Political party,V-0106,27500.0,42500.0,0.54,0,1,0,1,1.67,0.53,22,0,5,0,27.4,0
+E01108,2019,Karnataka,Sports celebration,Sports body,V-0181,23000.0,37300.0,1.25,1,1,0,1,3.19,,20,1,2,1,33.2,0
+E01109,2020,Karnataka,Temple festival,Religious trust,V-0300,41200.0,31000.0,1.35,0,0,0,1,1.08,0.99,21,0,1,1,30.8,0
+E01110,2015,West Bengal,Concert/celebrity,Private promoter,V-0196,83200.0,95500.0,2.43,1,1,0,0,1.89,0.27,5,0,4,0,30.6,0
+E01111,2015,Punjab,Temple festival,Religious trust,V-0044,36600.0,31900.0,3.87,0,1,0,0,0.56,,7,1,1,0,,0
+E01112,2018,Gujarat,Temple festival,Government,V-0417,53600.0,57300.0,4.41,0,1,0,0,0.59,0.94,6,0,7,0,30.6,1
+E01113,2019,Uttar Pradesh,Procession,Religious trust,V-0264,40400.0,61600.0,1.71,1,1,0,1,3.45,1.95,24,1,2,0,36.9,0
+E01114,2019,Maharashtra,Political rally,Political party,V-0019,124800.0,102900.0,2.72,0,1,0,0,1.75,2.28,3,0,3,0,34.6,0
+E01115,2021,Delhi,Political rally,Political party,V-0199,37300.0,56700.0,0.11,0,0,0,0,1.31,,2,0,5,0,31.8,0
+E01116,2021,Delhi,Temple festival,Religious trust,V-0343,46200.0,40700.0,4.86,1,1,1,1,3.3,1.29,14,0,4,0,32.7,0
+E01117,2022,Uttar Pradesh,Station festival surge,Government,V-0405,67900.0,71700.0,3.64,1,1,1,1,4.32,2.04,22,1,3,0,23.6,0
+E01118,2025,Punjab,Religious congregation,Government,V-0240,169100.0,258200.0,2.4,1,1,1,1,2.5,6.61,16,1,12,0,35.8,0
+E01119,2020,Kerala,Political rally,Political party,V-0059,37500.0,,0.54,1,1,1,1,3.0,,21,1,5,0,34.8,0
+E01120,2021,Andhra Pradesh,Political rally,Political party,V-0295,52600.0,61000.0,0.64,0,0,0,0,3.89,0.1,4,0,8,0,35.2,0
+E01121,2020,Punjab,Concert/celebrity,Private promoter,V-0294,51600.0,56500.0,0.32,1,1,1,1,1.45,0.41,30,0,2,0,34.1,0
+E01122,2019,Tamil Nadu,Temple festival,Religious trust,V-0413,42600.0,37800.0,1.63,0,1,0,0,6.42,0.66,4,0,3,0,36.7,0
+E01123,2016,Delhi,Temple festival,Government,V-0416,65700.0,51200.0,3.74,0,0,0,0,3.98,0.16,8,0,6,0,31.4,0
+E01124,2023,Rajasthan,Temple festival,Religious trust,V-0198,16800.0,23900.0,4.31,0,0,0,1,3.77,2.23,22,1,3,0,32.5,0
+E01125,2018,Punjab,Political rally,Political party,V-0378,41200.0,67400.0,1.06,0,0,0,0,2.54,,5,0,1,1,27.8,0
+E01126,2023,Gujarat,Temple festival,Religious trust,V-0305,244300.0,,9.38,0,0,0,1,4.72,1.0,30,0,17,0,36.0,2
+E01127,2015,Bihar,Station festival surge,Government,V-0178,31800.0,57100.0,2.41,0,1,0,0,1.19,0.88,5,0,5,0,34.1,0
+E01128,2021,Maharashtra,Concert/celebrity,Private promoter,V-0352,30200.0,30800.0,4.12,0,0,0,0,2.23,0.47,4,1,4,0,36.2,0
+E01129,2020,Kerala,Sports celebration,Government,V-0217,123900.0,157100.0,8.31,1,1,0,1,0.95,2.32,24,0,7,0,38.7,1
+E01130,2025,Tamil Nadu,Religious congregation,Religious trust,V-0372,283000.0,,4.62,0,0,0,0,2.64,3.5,3,1,18,0,28.8,0
+E01131,2018,Tamil Nadu,Sports celebration,Sports body,V-0272,20800.0,29200.0,2.59,0,1,0,1,4.87,1.22,20,1,3,0,28.9,0
+E01132,2024,West Bengal,Concert/celebrity,Private promoter,V-0126,45100.0,57900.0,3.11,0,0,0,0,2.05,0.48,3,1,4,0,39.0,0
+E01133,2020,Maharashtra,Temple festival,Government,V-0219,126400.0,195000.0,8.77,0,0,0,0,0.88,1.14,4,0,9,0,30.5,3
+E01134,2025,Punjab,Procession,Political party,V-0388,23100.0,29900.0,0.36,0,1,0,1,5.97,2.15,19,0,4,1,36.5,0
+E01135,2019,Bihar,Station festival surge,Government,V-0013,69400.0,77800.0,1.13,0,0,0,0,1.03,2.23,8,0,5,0,32.6,0
+E01136,2022,Uttar Pradesh,Procession,Political party,V-0274,12000.0,13300.0,0.41,0,1,0,1,2.71,0.95,21,1,0,0,35.2,0
+E01137,2025,Bihar,Religious congregation,Government,V-0281,101700.0,104200.0,2.07,1,1,1,1,1.12,1.44,19,0,7,0,35.7,0
+E01138,2025,West Bengal,Station festival surge,Government,V-0303,59400.0,55400.0,2.28,0,1,0,0,2.0,2.47,8,1,3,0,33.2,0
+E01139,2021,Rajasthan,Sports celebration,Sports body,V-0238,99900.0,105300.0,3.89,0,1,0,0,5.6,0.24,3,0,6,0,28.2,0
+E01140,2024,Delhi,Station festival surge,Government,V-0280,29600.0,43300.0,2.93,1,1,0,0,0.35,2.54,4,1,2,1,31.2,0
+E01141,2018,Uttar Pradesh,Political rally,Political party,V-0136,52300.0,,0.82,1,1,0,0,2.83,0.13,3,0,5,0,42.7,0
+E01142,2021,Rajasthan,Concert/celebrity,Private promoter,V-0027,44200.0,49600.0,1.38,1,1,1,1,6.7,,28,1,4,0,32.1,0
+E01143,2024,Karnataka,Religious congregation,Religious trust,V-0210,202200.0,325900.0,4.48,0,0,0,1,1.94,0.71,23,1,20,0,34.9,2
+E01144,2022,Kerala,Procession,Political party,V-0191,40300.0,65700.0,2.07,0,1,0,0,1.29,1.68,3,1,5,0,33.4,0
+E01145,2025,Tamil Nadu,Station festival surge,Government,V-0058,21000.0,41800.0,2.68,1,1,0,1,2.48,8.29,19,0,2,0,35.4,0
+E01146,2022,Punjab,Concert/celebrity,Private promoter,V-0294,76800.0,,1.63,1,1,0,0,3.03,3.07,1,1,12,0,32.2,0
+E01147,2015,Punjab,Temple festival,Religious trust,V-0286,20300.0,25600.0,0.31,0,1,0,0,1.79,,3,0,1,0,29.3,0
+E01148,2024,Tamil Nadu,Procession,Religious trust,V-0271,32000.0,40200.0,1.05,0,0,0,1,1.75,0.3,25,0,3,0,40.4,0
+E01149,2022,Karnataka,Procession,Religious trust,V-0179,43900.0,62600.0,6.29,0,1,0,1,4.04,1.16,19,1,2,0,33.9,0
+E01150,2016,Karnataka,Sports celebration,Sports body,V-0201,73700.0,73800.0,1.68,1,1,1,0,2.02,1.42,4,0,3,0,,0
+E01151,2015,Karnataka,Political rally,Political party,V-0021,96400.0,94900.0,2.38,0,0,0,1,0.99,0.66,20,0,5,0,34.2,0
+E01152,2020,West Bengal,Station festival surge,Government,V-0052,16300.0,20200.0,1.78,1,1,0,1,2.12,1.88,30,1,1,0,32.4,0
+E01153,2018,Kerala,Procession,Religious trust,V-0214,22400.0,28400.0,1.45,0,1,0,1,2.22,1.13,14,0,3,0,30.5,0
+E01154,2016,Bihar,Procession,Political party,V-0011,28600.0,32300.0,3.48,0,1,0,0,3.64,1.25,1,0,2,0,32.0,0
+E01155,2025,Maharashtra,Political rally,Political party,V-0186,107500.0,105500.0,1.17,0,1,0,1,3.24,0.34,18,0,6,0,36.3,0
+E01156,2019,Uttar Pradesh,Religious congregation,Government,V-0257,324000.0,527300.0,8.46,0,0,0,0,1.34,1.41,3,1,30,0,27.7,0
+E01157,2025,West Bengal,Religious congregation,Religious trust,V-0265,118100.0,107100.0,0.48,0,0,0,1,1.93,0.41,14,0,8,0,29.2,0
+E01158,2020,Bihar,Political rally,Political party,V-0411,57000.0,73500.0,2.06,1,1,1,1,0.46,6.53,26,0,5,0,31.7,0
+E01159,2021,West Bengal,Religious congregation,Religious trust,V-0128,95300.0,85000.0,2.17,0,1,0,0,3.37,1.83,7,0,9,0,34.2,0
+E01160,2015,Bihar,Sports celebration,Government,V-0322,75000.0,120100.0,3.41,1,1,1,1,0.72,3.8,15,0,9,0,31.9,0
+E01161,2025,Maharashtra,Temple festival,Religious trust,V-0087,31300.0,38900.0,2.94,1,1,0,1,4.45,4.34,17,1,2,0,36.7,0
+E01162,2021,West Bengal,Procession,Political party,V-0306,29700.0,32700.0,0.9,1,1,1,0,1.08,0.27,1,1,9,0,32.7,0
+E01163,2023,Delhi,Procession,Government,V-0163,46400.0,45200.0,2.37,1,1,1,1,4.98,3.12,18,1,4,0,36.6,0
+E01164,2015,Uttar Pradesh,Concert/celebrity,Private promoter,V-0396,44800.0,53700.0,1.24,1,1,0,1,2.98,1.52,25,0,6,0,31.4,0
+E01165,2023,West Bengal,Temple festival,Religious trust,V-0323,24000.0,33900.0,1.23,0,1,0,0,5.29,0.82,6,0,4,0,32.3,0
+E01166,2023,Rajasthan,Concert/celebrity,Private promoter,V-0027,37000.0,42900.0,0.87,0,0,0,0,1.48,2.28,2,0,4,1,37.7,0
+E01167,2016,Uttar Pradesh,Procession,Religious trust,V-0355,48000.0,56900.0,1.36,0,0,0,0,2.0,0.29,4,0,4,0,30.4,0
+E01168,2023,West Bengal,Political rally,Political party,V-0345,120400.0,146900.0,0.67,0,1,0,0,2.98,2.31,4,0,8,0,28.0,0
+E01169,2016,Bihar,Sports celebration,Sports body,V-0400,105300.0,155200.0,6.5,0,1,0,0,6.54,1.47,4,0,8,0,27.0,1
+E01170,2023,Kerala,Concert/celebrity,Private promoter,V-0315,25500.0,19700.0,0.89,1,1,0,1,1.94,4.73,29,0,2,0,40.1,0
+E01171,2025,Karnataka,Concert/celebrity,Private promoter,V-0050,33200.0,31800.0,0.79,0,0,0,0,4.05,0.47,3,0,2,0,38.7,0
+E01172,2018,Bihar,Procession,Religious trust,V-0012,47500.0,57500.0,2.0,1,1,1,1,2.66,3.08,21,0,3,0,30.4,0
+E01173,2023,West Bengal,Temple festival,Religious trust,V-0216,23300.0,20200.0,1.26,1,1,0,1,1.8,2.15,20,0,2,0,37.4,0
+E01174,2015,Delhi,Procession,Government,V-0369,45600.0,37700.0,0.83,1,1,1,1,3.75,5.87,20,0,6,1,25.8,0
+E01175,2020,Maharashtra,Political rally,Political party,V-0404,66400.0,66800.0,0.74,0,0,0,0,2.79,5.33,1,0,6,0,37.2,0
+E01176,2020,Uttar Pradesh,Religious congregation,Religious trust,V-0246,135800.0,,1.77,0,1,0,0,3.21,0.89,4,0,8,1,35.9,1
+E01177,2023,Karnataka,Religious congregation,Religious trust,V-0370,57300.0,129100.0,1.39,0,1,0,0,3.0,2.62,3,0,13,0,33.5,0
+E01178,2024,Kerala,Religious congregation,Religious trust,V-0385,70800.0,68200.0,0.3,0,0,0,0,2.75,3.99,3,1,5,0,29.4,0
+E01179,2015,Andhra Pradesh,Procession,Political party,V-0220,26500.0,32000.0,0.88,0,1,0,0,0.31,0.88,2,1,2,0,30.2,0
+E01180,2015,Bihar,Political rally,Political party,V-0281,104000.0,163200.0,2.0,0,1,0,1,3.73,4.05,21,0,7,0,36.2,0
+E01181,2024,Tamil Nadu,Sports celebration,Government,V-0272,86500.0,101500.0,2.45,1,1,0,1,2.1,1.6,17,1,1,0,34.5,0
+E01182,2021,Maharashtra,Temple festival,Government,V-0118,33800.0,49400.0,3.09,1,1,1,1,3.27,4.12,17,0,7,0,35.5,0
+E01183,2022,Tamil Nadu,Sports celebration,Sports body,V-0055,72900.0,87400.0,3.74,0,0,0,0,2.27,0.36,7,1,4,0,32.6,0
+E01184,2018,Uttar Pradesh,Temple festival,Religious trust,V-0259,22800.0,19200.0,1.27,0,1,0,1,0.86,,15,0,4,0,31.5,0
+E01185,2017,West Bengal,Temple festival,Religious trust,V-0026,24100.0,19000.0,0.93,0,0,0,1,3.03,0.14,20,0,4,0,37.3,0
+E01186,2020,Maharashtra,Political rally,Political party,V-0158,76800.0,94200.0,3.02,0,1,0,0,1.5,0.31,3,1,3,0,31.9,1
+E01187,2025,Tamil Nadu,Station festival surge,Government,V-0402,22400.0,32800.0,4.1,1,1,1,1,2.2,4.89,25,0,6,0,35.5,0
+E01188,2024,West Bengal,Political rally,Political party,V-0265,113700.0,112600.0,1.31,1,1,0,1,3.69,,23,1,8,0,31.5,0
+E01189,2020,Kerala,Religious congregation,Religious trust,V-0059,112300.0,95400.0,1.28,0,1,0,0,1.93,1.66,3,0,6,1,28.4,0
+E01190,2019,Uttar Pradesh,Political rally,Political party,V-0375,70000.0,83700.0,2.47,1,1,1,1,5.59,4.24,20,0,7,0,31.6,0
+E01191,2023,Delhi,Temple festival,Religious trust,V-0347,40400.0,33900.0,2.73,0,1,0,0,2.24,3.2,2,0,0,0,36.5,0
+E01192,2023,Kerala,Procession,Religious trust,V-0214,67300.0,120700.0,6.67,0,0,0,0,1.78,1.47,5,0,8,0,31.7,3
+E01193,2020,Maharashtra,Station festival surge,Government,V-0226,126000.0,189400.0,9.38,1,1,0,1,1.4,4.14,35,1,7,0,32.2,3
+E01194,2023,Uttar Pradesh,Procession,Religious trust,V-0150,35700.0,36800.0,1.81,0,1,0,1,3.14,1.59,21,0,3,0,,0
+E01195,2017,West Bengal,Political rally,Political party,V-0221,67300.0,138900.0,0.55,1,1,0,1,2.5,5.77,28,0,6,0,31.9,0
+E01196,2020,Karnataka,Religious congregation,Government,V-0307,211800.0,223100.0,3.31,0,1,0,1,1.47,0.59,26,0,12,0,28.4,0
+E01197,2017,Andhra Pradesh,Temple festival,Religious trust,V-0029,25700.0,,1.14,0,0,0,0,3.26,,4,0,2,0,37.4,1
+E01198,2023,Gujarat,Political rally,Political party,V-0086,52500.0,49600.0,0.27,0,0,0,0,1.71,1.23,2,0,4,0,31.6,0
+E01199,2025,West Bengal,Procession,Religious trust,V-0101,70700.0,,2.41,0,1,0,0,6.37,4.95,4,1,2,0,28.1,0
+E01200,2018,Punjab,Procession,Political party,V-0388,23400.0,25800.0,0.92,0,0,0,0,1.83,0.36,3,0,2,0,31.0,0
+E01201,2025,Kerala,Sports celebration,Sports body,V-0217,32600.0,43100.0,1.42,0,1,0,1,1.34,2.0,20,1,2,1,29.0,0
+E01202,2017,Tamil Nadu,Temple festival,Religious trust,V-0211,16200.0,13300.0,0.76,0,1,0,1,1.3,3.38,24,0,2,0,30.4,0
+E01203,2022,Karnataka,Political rally,Political party,V-0349,26300.0,20700.0,-0.1,0,0,0,1,4.4,1.34,29,0,3,0,36.1,0
+E01204,2018,Andhra Pradesh,Political rally,Political party,V-0084,129700.0,112500.0,1.85,1,1,1,1,2.47,4.42,17,0,6,0,33.2,0
+E01205,2025,Rajasthan,Concert/celebrity,Private promoter,V-0238,41400.0,53200.0,0.67,1,1,0,0,8.24,3.43,4,0,5,0,37.5,0
+E01206,2021,West Bengal,Procession,Government,V-0306,43600.0,39400.0,1.94,1,1,1,1,2.31,3.32,17,1,5,0,30.8,0
+E01207,2023,Gujarat,Temple festival,Religious trust,V-0417,34900.0,20200.0,3.08,0,0,0,1,1.87,6.67,16,1,1,0,33.4,0
+E01208,2020,Gujarat,Sports celebration,Government,V-0014,46600.0,92900.0,3.17,1,1,0,0,3.44,2.8,2,0,12,0,33.5,1
+E01209,2022,Uttar Pradesh,Religious congregation,Government,V-0327,200100.0,127400.0,1.0,1,0,0,1,3.65,5.77,23,0,4,0,37.6,0
+E01210,2016,Rajasthan,Political rally,Political party,V-0267,39100.0,41100.0,0.64,0,0,0,0,2.6,3.39,2,0,5,0,30.1,0
+E01211,2022,Kerala,Concert/celebrity,Private promoter,V-0148,114200.0,147200.0,5.69,1,1,0,1,3.06,2.01,27,1,9,0,36.4,0
+E01212,2024,Punjab,Station festival surge,Government,V-0060,64000.0,46500.0,1.19,1,1,1,1,3.02,1.41,21,1,1,0,28.0,0
+E01213,2021,Tamil Nadu,Religious congregation,Government,V-0093,87200.0,,1.59,1,1,0,1,1.6,4.67,30,0,8,0,33.0,0
+E01214,2019,Tamil Nadu,Station festival surge,Government,V-0090,40900.0,53300.0,2.73,0,0,0,0,0.92,0.13,5,0,4,0,35.6,0
+E01215,2015,Kerala,Station festival surge,Government,V-0160,69500.0,,6.78,1,1,0,0,2.79,0.89,7,1,7,0,35.9,3
+E01216,2025,Rajasthan,Religious congregation,Religious trust,V-0145,65800.0,,3.11,0,0,0,1,0.46,0.91,24,1,8,0,28.1,0
+E01217,2019,Tamil Nadu,Procession,Political party,V-0283,25500.0,,2.66,0,0,0,1,1.7,1.89,21,0,5,0,28.4,1
+E01218,2018,West Bengal,Political rally,Political party,V-0116,24200.0,27100.0,0.53,0,1,0,0,3.79,0.46,2,0,3,0,35.2,0
+E01219,2021,Rajasthan,Procession,Religious trust,V-0174,16200.0,10900.0,0.52,0,1,0,1,1.45,1.65,24,0,4,0,34.9,0
+E01220,2015,Rajasthan,Political rally,Political party,V-0149,128400.0,93400.0,1.31,0,1,0,1,3.95,2.41,23,1,6,0,22.7,0
+E01221,2015,Tamil Nadu,Concert/celebrity,Private promoter,V-0055,47700.0,60900.0,1.5,0,0,0,0,3.41,0.74,5,0,2,0,36.4,0
+E01222,2016,Gujarat,Religious congregation,Government,V-0086,72700.0,89100.0,0.43,1,1,1,1,2.83,2.51,18,0,7,0,32.8,0
+E01223,2019,Uttar Pradesh,Sports celebration,Sports body,V-0277,100400.0,87300.0,4.24,1,1,0,1,2.3,5.11,23,0,8,0,32.7,0
+E01224,2015,Andhra Pradesh,Sports celebration,Sports body,V-0337,120200.0,180600.0,2.88,0,0,0,0,0.94,0.4,3,0,5,1,31.7,2
+E01225,2016,Karnataka,Political rally,Political party,V-0379,86600.0,86800.0,0.73,1,1,0,1,2.18,6.11,15,0,4,0,27.0,0
+E01226,2018,Kerala,Temple festival,Government,V-0037,38900.0,48700.0,4.87,1,1,1,1,4.92,4.01,22,0,0,0,28.2,0
+E01227,2018,Gujarat,Political rally,Political party,V-0237,44200.0,31500.0,0.29,0,1,0,1,3.07,0.3,13,0,3,0,37.7,0
+E01228,2022,Kerala,Concert/celebrity,Private promoter,V-0213,16000.0,18700.0,0.32,1,0,0,1,2.24,0.32,21,1,1,0,22.0,0
+E01229,2023,Maharashtra,Temple festival,Religious trust,V-0285,26100.0,,2.07,0,0,0,0,1.63,0.24,5,0,2,0,33.8,0
+E01230,2019,Punjab,Procession,Political party,V-0175,36200.0,63100.0,1.67,0,0,0,0,2.97,5.46,6,1,3,0,29.2,0
+E01231,2016,Uttar Pradesh,Procession,Government,V-0255,30000.0,45100.0,1.2,0,1,0,0,2.25,3.31,4,1,2,0,31.8,0
+E01232,2024,Maharashtra,Temple festival,Religious trust,V-0289,27300.0,18900.0,1.16,0,0,0,1,3.42,0.16,20,1,5,1,26.3,0
+E01233,2020,Punjab,Temple festival,Religious trust,V-0247,15300.0,22500.0,1.87,1,1,0,1,4.42,0.41,13,0,2,0,,0
+E01234,2018,Rajasthan,Religious congregation,Government,V-0099,109100.0,111500.0,2.34,1,1,1,0,0.8,6.11,7,0,5,0,34.6,0
+E01235,2018,Gujarat,Temple festival,Religious trust,V-0417,69800.0,61100.0,3.57,0,0,0,0,5.18,2.74,4,0,0,0,28.0,1
+E01236,2015,West Bengal,Temple festival,Religious trust,V-0216,80400.0,76700.0,3.21,0,1,0,0,1.66,0.65,3,0,2,0,24.9,0
+E01237,2025,Andhra Pradesh,Procession,Political party,V-0135,16100.0,18300.0,1.36,0,1,0,0,2.59,4.08,0,1,4,0,33.4,0
+E01238,2025,Maharashtra,Temple festival,Religious trust,V-0289,40900.0,,1.84,1,1,1,1,4.12,,24,0,4,1,30.6,0
+E01239,2018,Bihar,Temple festival,Religious trust,V-0325,10500.0,17400.0,1.44,0,0,0,1,4.83,1.9,28,0,4,1,27.3,1
+E01240,2022,Andhra Pradesh,Procession,Religious trust,V-0135,31200.0,37400.0,2.94,0,1,0,1,4.26,1.89,19,1,4,0,37.9,1
+E01241,2019,West Bengal,Concert/celebrity,Private promoter,V-0329,35700.0,31300.0,1.97,1,1,1,0,2.18,4.94,6,0,1,0,31.4,0
+E01242,2015,Gujarat,Concert/celebrity,Private promoter,V-0252,91000.0,106100.0,1.68,0,1,0,0,3.71,3.57,4,0,6,1,33.4,0
+E01243,2025,Uttar Pradesh,Political rally,Political party,V-0326,103200.0,159300.0,2.45,1,1,1,0,0.84,4.16,4,0,6,0,34.2,0
+E01244,2024,Punjab,Procession,Political party,V-0388,40200.0,35300.0,0.71,0,1,0,1,1.93,0.3,21,0,6,0,37.8,0
+E01245,2015,Punjab,Political rally,Political party,V-0299,41400.0,77100.0,0.74,1,1,1,1,3.47,1.07,14,0,8,0,29.6,0
+E01246,2015,Kerala,Sports celebration,Sports body,V-0148,104500.0,141700.0,3.28,1,1,1,0,1.32,3.87,5,0,4,0,36.1,0
+E01247,2018,Maharashtra,Religious congregation,Government,V-0186,217600.0,318700.0,5.85,1,1,1,0,1.99,3.84,5,1,13,0,38.6,0
+E01248,2020,Gujarat,Temple festival,Government,V-0305,27000.0,26600.0,3.14,0,1,0,0,1.4,1.79,1,1,4,0,31.8,0
+E01249,2018,Kerala,Concert/celebrity,Private promoter,V-0315,26300.0,29400.0,0.46,1,1,0,1,2.27,1.04,17,1,6,0,36.2,0
+E01250,2015,Andhra Pradesh,Religious congregation,Government,V-0084,129800.0,144200.0,2.63,0,1,0,0,0.91,0.94,2,0,8,0,30.7,0
+E01251,2021,Gujarat,Temple festival,Government,V-0091,18700.0,16500.0,2.29,1,1,0,1,4.67,,25,0,3,0,25.3,0
+E01252,2018,Andhra Pradesh,Sports celebration,Government,V-0324,109200.0,238500.0,4.05,1,1,1,1,4.07,4.27,21,1,12,0,33.2,0
+E01253,2017,Bihar,Procession,Religious trust,V-0011,18200.0,20300.0,0.78,0,0,0,1,2.54,4.94,21,0,2,1,35.9,0
+E01254,2015,Punjab,Religious congregation,Religious trust,V-0155,172600.0,242800.0,1.15,0,1,0,0,0.84,0.42,4,0,10,0,,0
+E01255,2018,Tamil Nadu,Station festival surge,Government,V-0067,22600.0,37300.0,4.31,1,1,1,0,2.68,4.82,3,0,4,0,38.6,0
+E01256,2016,Punjab,Temple festival,Religious trust,V-0244,21600.0,30200.0,1.54,0,1,0,0,5.34,1.54,6,0,1,0,40.0,0
+E01257,2021,Andhra Pradesh,Concert/celebrity,Private promoter,V-0030,40200.0,31300.0,0.78,1,1,1,1,0.62,0.58,18,1,3,0,32.3,0
+E01258,2025,Uttar Pradesh,Concert/celebrity,Private promoter,V-0041,14100.0,,1.0,1,1,1,0,2.08,1.47,4,1,2,1,32.6,0
+E01259,2016,Tamil Nadu,Temple festival,Religious trust,V-0413,70300.0,125000.0,4.88,0,0,0,1,1.67,1.22,23,1,6,0,27.5,2
+E01260,2016,Uttar Pradesh,Temple festival,Religious trust,V-0259,16700.0,22700.0,2.23,0,1,0,0,2.24,1.59,7,1,6,0,33.0,0
+E01261,2024,Andhra Pradesh,Religious congregation,Government,V-0043,96500.0,182100.0,1.05,1,1,0,0,0.79,3.4,8,0,8,0,34.8,0
+E01262,2020,West Bengal,Religious congregation,Religious trust,V-0128,254000.0,207800.0,2.14,0,1,0,0,3.07,1.53,2,0,15,0,35.2,0
+E01263,2017,Bihar,Procession,Religious trust,V-0012,59100.0,106400.0,4.06,1,1,0,1,1.96,5.16,21,0,9,0,39.6,0
+E01264,2021,Tamil Nadu,Concert/celebrity,Private promoter,V-0272,49000.0,57100.0,2.09,1,1,0,1,1.63,1.14,21,1,7,0,29.1,0
+E01265,2023,Tamil Nadu,Religious congregation,Government,V-0105,102100.0,126700.0,0.86,1,1,0,1,2.6,3.19,19,0,13,0,25.4,0
+E01266,2018,Tamil Nadu,Concert/celebrity,Private promoter,V-0055,14100.0,15800.0,0.47,0,1,0,0,1.42,1.3,3,0,2,0,27.1,0
+E01267,2022,Delhi,Station festival surge,Government,V-0234,86100.0,,7.95,1,1,1,1,4.03,0.37,15,0,7,0,34.8,2
+E01268,2020,Kerala,Concert/celebrity,Private promoter,V-0213,39200.0,36200.0,0.9,1,1,0,1,2.38,6.02,19,1,5,0,31.2,0
+E01269,2016,Gujarat,Concert/celebrity,Private promoter,V-0066,83300.0,50300.0,1.29,0,1,0,1,0.76,1.98,23,0,1,0,37.5,0
+E01270,2016,Rajasthan,Procession,Government,V-0071,26500.0,24600.0,0.5,1,1,0,1,2.71,0.92,23,0,0,0,31.9,0
+E01271,2019,Maharashtra,Religious congregation,Government,V-0357,136800.0,135100.0,0.77,0,0,0,0,1.4,1.33,5,1,7,0,31.0,0
+E01272,2015,Uttar Pradesh,Station festival surge,Government,V-0096,63400.0,61700.0,3.82,1,1,0,0,8.34,0.97,5,0,5,0,34.3,0
+E01273,2016,Rajasthan,Concert/celebrity,Private promoter,V-0238,39600.0,63700.0,1.54,1,1,1,1,8.99,6.3,22,0,5,0,35.5,0
+E01274,2022,West Bengal,Temple festival,Government,V-0319,30700.0,36100.0,0.57,1,1,1,1,1.69,1.63,24,1,2,0,32.8,0
+E01275,2016,Bihar,Concert/celebrity,Private promoter,V-0263,49600.0,67400.0,4.68,1,1,1,1,1.65,2.63,25,0,4,0,38.6,0
+E01276,2021,Andhra Pradesh,Religious congregation,Religious trust,V-0309,45000.0,32800.0,1.07,1,1,0,1,1.35,6.93,22,0,1,0,31.4,0
+E01277,2023,West Bengal,Temple festival,Religious trust,V-0319,42400.0,42300.0,2.07,1,1,0,1,2.38,2.78,18,1,4,0,29.2,0
+E01278,2024,Andhra Pradesh,Station festival surge,Government,V-0111,20200.0,,0.58,0,1,0,0,1.18,0.82,5,0,6,0,37.8,0
+E01279,2019,West Bengal,Religious congregation,Religious trust,V-0250,122100.0,,0.95,1,1,1,1,1.51,10.0,20,0,10,0,30.1,0
+E01280,2024,Maharashtra,Political rally,Political party,V-0144,74900.0,116800.0,1.31,0,1,0,0,1.64,1.29,3,1,5,0,30.0,0
+E01281,2020,Tamil Nadu,Station festival surge,Government,V-0176,43000.0,35700.0,0.57,1,0,1,1,2.91,2.21,29,0,2,0,31.5,0
+E01282,2019,Gujarat,Temple festival,Religious trust,V-0045,15800.0,26800.0,1.37,0,0,0,0,4.03,0.27,4,1,4,1,29.2,0
+E01283,2018,Punjab,Political rally,Political party,V-0184,50200.0,,1.23,1,1,0,0,3.11,2.02,3,0,6,0,30.6,0
+E01284,2024,Gujarat,Station festival surge,Government,V-0410,59500.0,72500.0,6.22,1,1,1,1,2.23,,28,1,2,0,35.6,0
+E01285,2015,Maharashtra,Sports celebration,Government,V-0339,151400.0,211000.0,3.67,1,1,0,1,2.38,2.83,27,1,10,0,36.6,0
+E01286,2017,Uttar Pradesh,Procession,Religious trust,V-0100,20300.0,20600.0,1.26,1,1,1,1,3.21,2.21,23,0,1,0,39.0,0
+E01287,2024,Kerala,Temple festival,Religious trust,V-0022,21100.0,24000.0,2.09,0,0,0,0,5.08,1.42,7,1,4,0,34.2,0
+E01288,2019,Andhra Pradesh,Procession,Government,V-0103,32900.0,28200.0,1.04,1,1,1,1,1.29,,18,0,8,1,26.8,0
+E01289,2018,Maharashtra,Political rally,Political party,V-0420,44600.0,47900.0,0.35,0,0,0,1,4.37,1.38,18,0,0,0,29.7,0
+E01290,2016,West Bengal,Temple festival,Religious trust,V-0279,34200.0,38400.0,2.05,0,0,0,1,0.83,0.4,28,0,4,0,31.5,0
+E01291,2016,Uttar Pradesh,Sports celebration,Sports body,V-0109,208600.0,402400.0,9.32,1,1,0,1,1.87,3.77,18,1,17,0,31.9,1
+E01292,2022,Uttar Pradesh,Station festival surge,Government,V-0096,38500.0,37600.0,2.34,0,1,0,0,3.56,0.09,8,0,2,0,37.2,0
+E01293,2023,Bihar,Religious congregation,Government,V-0079,77800.0,88600.0,1.84,1,1,0,1,1.51,0.35,24,0,6,0,34.9,0
+E01294,2016,Tamil Nadu,Political rally,Political party,V-0093,41900.0,45800.0,0.5,1,1,1,1,11.65,4.22,17,0,4,0,29.3,0
+E01295,2018,Uttar Pradesh,Temple festival,Religious trust,V-0313,29600.0,32400.0,2.75,0,1,0,1,2.05,0.5,25,1,4,0,30.9,0
+E01296,2023,Bihar,Station festival surge,Government,V-0013,61300.0,49700.0,0.62,1,1,1,1,3.02,0.96,17,0,0,0,,0
+E01297,2017,Uttar Pradesh,Station festival surge,Government,V-0137,218700.0,168600.0,8.59,0,0,0,0,0.6,0.19,6,0,7,0,31.4,3
+E01298,2025,Kerala,Station festival surge,Government,V-0047,55400.0,,3.55,1,1,0,1,5.17,2.39,24,0,1,0,28.8,0
+E01299,2021,Maharashtra,Temple festival,Religious trust,V-0256,10000.0,11200.0,1.99,1,1,1,1,1.71,6.84,26,1,2,0,39.1,0
+E01300,2015,Maharashtra,Concert/celebrity,Private promoter,V-0166,31900.0,44600.0,1.33,0,1,0,0,2.59,0.86,3,0,4,0,33.5,0
+E01301,2019,Kerala,Procession,Government,V-0114,28400.0,44100.0,3.53,1,1,1,0,0.77,1.81,3,0,6,0,,0
+E01302,2022,West Bengal,Religious congregation,Religious trust,V-0128,135700.0,180000.0,1.14,0,1,0,1,2.51,0.12,15,0,8,0,29.3,0
+E01303,2025,Karnataka,Station festival surge,Government,V-0243,62200.0,72200.0,5.14,1,1,0,0,2.97,0.33,4,1,4,0,31.4,0
+E01304,2025,Maharashtra,Sports celebration,Sports body,V-0218,55900.0,54200.0,1.22,1,1,1,0,3.1,4.37,6,0,5,0,28.9,0
+E01305,2016,Karnataka,Station festival surge,Government,V-0333,41000.0,49700.0,4.01,0,0,0,1,0.49,1.28,25,0,4,0,36.2,0
+E01306,2025,Punjab,Procession,Religious trust,V-0175,27200.0,24000.0,0.94,0,0,0,0,2.18,1.55,3,0,4,0,39.3,0
+E01307,2024,Delhi,Station festival surge,Government,V-0407,64100.0,76900.0,7.65,0,0,0,1,3.29,0.12,21,0,3,0,32.6,1
+E01308,2022,Tamil Nadu,Religious congregation,Government,V-0093,263200.0,262900.0,4.4,0,0,0,1,3.15,1.11,18,0,9,0,30.8,0
+E01309,2024,Maharashtra,Political rally,Political party,V-0186,73200.0,135300.0,6.36,0,0,0,0,5.84,0.68,7,1,8,0,31.8,2
+E01310,2019,Maharashtra,Sports celebration,Sports body,V-0154,74300.0,139000.0,6.56,1,1,1,1,3.64,,24,0,8,0,42.2,1
+E01311,2015,Gujarat,Temple festival,Religious trust,V-0075,30500.0,30800.0,2.27,0,1,0,0,0.45,2.03,4,1,2,0,38.3,0
+E01312,2025,West Bengal,Temple festival,Religious trust,V-0085,36900.0,27300.0,0.7,1,1,1,1,0.72,4.3,22,0,5,0,26.4,0
+E01313,2024,Tamil Nadu,Religious congregation,Religious trust,V-0105,99900.0,89200.0,0.62,0,0,0,1,0.16,1.19,17,1,2,0,31.5,0
+E01314,2016,Punjab,Station festival surge,Government,V-0207,44200.0,80900.0,4.58,1,1,0,0,4.4,2.78,1,1,5,0,,0
+E01315,2023,Bihar,Political rally,Political party,V-0016,28400.0,,0.33,0,0,0,0,1.01,1.47,0,1,5,0,36.5,0
+E01316,2025,Uttar Pradesh,Procession,Political party,V-0208,19100.0,13300.0,0.44,0,0,0,0,3.31,1.17,2,0,1,0,35.1,0
+E01317,2022,West Bengal,Temple festival,Religious trust,V-0192,33800.0,24400.0,2.57,1,1,0,1,4.62,9.3,20,0,3,0,29.9,0
+E01318,2023,Maharashtra,Political rally,Political party,V-0019,63500.0,87200.0,1.62,0,0,0,0,0.65,0.95,4,0,9,0,27.3,0
+E01319,2025,Uttar Pradesh,Temple festival,Religious trust,V-0125,16300.0,18000.0,1.91,0,1,0,0,1.75,2.79,1,1,2,0,36.3,0
+E01320,2021,Bihar,Temple festival,Religious trust,V-0206,62200.0,55500.0,8.26,0,0,0,0,3.06,7.79,4,0,3,0,31.7,3
+E01321,2016,Tamil Nadu,Political rally,Political party,V-0372,75200.0,102500.0,1.3,0,0,0,0,1.16,0.73,4,0,3,0,39.9,0
+E01322,2019,Rajasthan,Sports celebration,Sports body,V-0392,137400.0,,7.48,1,1,0,0,3.58,3.9,2,0,15,0,34.7,1
+E01323,2025,Tamil Nadu,Temple festival,Religious trust,V-0258,31600.0,53200.0,3.59,0,0,0,1,2.78,0.45,32,0,4,0,41.9,0
+E01324,2015,Maharashtra,Political rally,Political party,V-0119,45000.0,60400.0,4.78,0,1,0,1,4.99,,20,0,2,0,26.7,0
+E01325,2025,Uttar Pradesh,Concert/celebrity,Private promoter,V-0248,36300.0,48600.0,1.34,1,1,1,0,1.98,0.67,5,1,5,0,29.4,0
+E01326,2024,Uttar Pradesh,Temple festival,Religious trust,V-0049,26800.0,23900.0,1.38,0,1,0,1,1.55,0.48,16,1,3,0,31.3,0
+E01327,2024,West Bengal,Concert/celebrity,Private promoter,V-0196,24400.0,19900.0,0.4,1,1,0,1,0.97,0.6,33,1,2,0,27.3,0
+E01328,2018,Maharashtra,Political rally,Political party,V-0098,80000.0,,2.24,1,1,0,1,0.89,3.33,21,0,5,1,35.5,0
+E01329,2020,West Bengal,Station festival surge,Government,V-0141,83000.0,172500.0,5.32,1,1,1,1,4.9,1.0,18,0,13,1,32.8,0
+E01330,2018,Maharashtra,Temple festival,Religious trust,V-0393,41500.0,64900.0,9.03,1,1,0,1,1.81,1.59,25,0,4,0,35.5,3
+E01331,2016,Rajasthan,Procession,Government,V-0170,21200.0,26600.0,1.91,0,0,0,0,1.73,0.88,2,0,2,0,30.7,0
+E01332,2019,Punjab,Procession,Religious trust,V-0175,39900.0,50000.0,2.67,0,1,0,0,5.03,4.12,6,0,4,0,,0
+E01333,2019,West Bengal,Religious congregation,Religious trust,V-0242,168300.0,181400.0,2.52,0,0,0,1,1.6,3.75,16,0,7,0,,0
+E01334,2019,Maharashtra,Procession,Political party,V-0223,25300.0,19800.0,0.57,0,0,0,1,1.2,0.31,19,0,2,1,31.8,0
+E01335,2016,West Bengal,Temple festival,Government,V-0323,44100.0,44600.0,5.78,1,1,1,1,3.87,1.88,19,0,2,0,33.6,0
+E01336,2023,West Bengal,Procession,Religious trust,V-0351,50800.0,,1.72,0,1,0,0,3.62,0.49,1,0,6,0,31.9,0
+E01337,2023,Kerala,Political rally,Political party,V-0059,90300.0,106300.0,1.0,1,1,1,1,4.5,6.29,20,0,9,0,30.2,0
+E01338,2021,Maharashtra,Concert/celebrity,Private promoter,V-0218,47900.0,51700.0,1.27,1,1,0,1,2.33,3.53,26,1,3,1,41.3,0
+E01339,2020,Kerala,Concert/celebrity,Private promoter,V-0213,85400.0,81100.0,1.22,1,1,1,1,3.28,4.92,22,0,6,0,29.4,0
+E01340,2019,Uttar Pradesh,Sports celebration,Sports body,V-0109,98800.0,148600.0,3.7,0,0,0,0,3.1,0.44,4,0,10,0,33.5,0
+E01341,2021,Karnataka,Sports celebration,Sports body,V-0201,99800.0,194800.0,2.57,0,1,0,1,3.38,1.7,18,0,12,0,31.8,0
+E01342,2017,Karnataka,Religious congregation,Religious trust,V-0370,217600.0,112000.0,1.32,0,0,0,0,3.79,0.43,5,0,2,1,32.1,0
+E01343,2024,Andhra Pradesh,Concert/celebrity,Private promoter,V-0030,84100.0,61700.0,1.17,1,1,0,1,2.62,1.89,23,0,5,0,30.3,0
+E01344,2019,West Bengal,Procession,Religious trust,V-0034,39100.0,35200.0,0.64,1,1,0,1,4.02,3.19,27,0,7,0,30.9,0
+E01345,2025,Rajasthan,Procession,Religious trust,V-0174,57900.0,,4.2,0,1,0,1,2.39,0.32,30,0,5,0,31.0,0
+E01346,2024,Rajasthan,Temple festival,Religious trust,V-0122,31800.0,26500.0,2.65,0,1,0,0,2.75,0.88,0,0,3,0,34.2,0
+E01347,2015,Kerala,Station festival surge,Government,V-0245,104500.0,87300.0,6.63,1,1,1,1,4.74,0.7,25,0,7,0,43.7,0
+E01348,2019,Maharashtra,Sports celebration,Government,V-0218,62900.0,87800.0,2.17,0,0,0,1,1.59,1.37,20,1,3,1,31.2,0
+E01349,2023,Maharashtra,Sports celebration,Sports body,V-0154,12300.0,18300.0,1.5,1,1,1,1,5.1,3.31,20,0,4,0,28.7,0
+E01350,2017,Tamil Nadu,Procession,Government,V-0383,26600.0,24200.0,7.99,1,1,0,1,3.71,0.24,22,0,4,0,34.8,2
+E01351,2024,Punjab,Procession,Religious trust,V-0121,40200.0,35000.0,3.53,1,1,1,0,3.76,0.7,2,1,2,0,32.3,0
+E01352,2020,Tamil Nadu,Political rally,Political party,V-0106,71900.0,,0.69,0,0,0,0,4.98,3.6,4,0,10,0,,0
+E01353,2017,Maharashtra,Political rally,Political party,V-0119,64800.0,95800.0,5.63,0,1,0,0,5.1,0.45,4,0,10,0,32.7,1
+E01354,2023,Andhra Pradesh,Procession,Political party,V-0135,37000.0,34100.0,3.26,0,0,0,0,4.84,1.97,3,1,3,0,31.3,1
+E01355,2023,Uttar Pradesh,Political rally,Political party,V-0048,46200.0,80100.0,0.51,0,0,0,0,1.11,2.52,3,1,2,0,44.6,0
+E01356,2015,Karnataka,Temple festival,Religious trust,V-0104,98200.0,124600.0,7.4,1,1,0,1,2.19,0.78,22,0,5,0,39.8,2
+E01357,2020,Maharashtra,Concert/celebrity,Private promoter,V-0254,46900.0,,2.25,0,1,0,0,2.41,3.7,6,1,8,0,33.0,0
+E01358,2016,Maharashtra,Temple festival,Religious trust,V-0134,20800.0,19800.0,0.98,0,1,0,0,1.39,1.95,4,0,4,0,30.4,2
+E01359,2023,Rajasthan,Station festival surge,Government,V-0335,75400.0,83700.0,2.93,1,1,0,1,1.93,4.29,21,1,8,0,34.2,0
+E01360,2018,Punjab,Temple festival,Religious trust,V-0312,55500.0,53400.0,1.47,0,1,0,0,2.68,0.31,5,0,4,0,34.0,0
+E01361,2025,Maharashtra,Political rally,Political party,V-0158,28600.0,46000.0,1.04,1,1,1,1,1.92,5.35,22,1,2,0,28.2,0
+E01362,2017,Bihar,Procession,Political party,V-0011,41200.0,48400.0,6.14,1,1,1,1,4.33,,23,0,2,0,29.8,2
+E01363,2018,Uttar Pradesh,Religious congregation,Government,V-0123,175100.0,151900.0,1.09,1,1,0,1,4.3,,34,0,7,1,36.9,0
+E01364,2017,Rajasthan,Sports celebration,Sports body,V-0027,74600.0,133500.0,4.73,1,1,1,1,2.55,0.83,30,0,6,0,36.1,0
+E01365,2019,Bihar,Political rally,Political party,V-0197,118900.0,191700.0,7.44,0,1,0,0,0.97,0.39,2,1,6,0,36.5,2
+E01366,2019,Punjab,Station festival surge,Government,V-0060,27700.0,27700.0,1.38,1,1,1,1,1.44,2.29,23,1,2,0,37.2,0
+E01367,2019,Karnataka,Political rally,Political party,V-0379,43200.0,77300.0,0.28,0,1,0,0,2.32,1.23,6,1,5,0,42.0,0
+E01368,2017,West Bengal,Temple festival,Religious trust,V-0192,35600.0,29600.0,1.46,0,0,0,0,0.2,2.8,4,0,3,0,33.5,1
+E01369,2024,Uttar Pradesh,Political rally,Political party,V-0008,78700.0,99900.0,1.56,0,0,0,1,7.1,1.09,22,1,7,0,36.0,0
+E01370,2022,Bihar,Procession,Religious trust,V-0177,58300.0,43900.0,1.05,0,1,0,0,3.2,0.6,4,0,0,0,34.2,2
+E01371,2018,Kerala,Temple festival,Religious trust,V-0037,63900.0,68300.0,4.68,0,1,0,0,0.62,0.29,2,0,4,0,40.9,1
+E01372,2018,Karnataka,Religious congregation,Government,V-0307,178600.0,183200.0,4.53,1,1,0,1,2.31,1.96,25,1,8,0,31.2,0
+E01373,2024,Uttar Pradesh,Procession,Political party,V-0251,44500.0,47000.0,4.29,0,0,0,1,5.21,1.45,18,1,2,1,35.9,1
+E01374,2019,Delhi,Procession,Government,V-0163,17400.0,16700.0,1.5,1,1,1,1,2.07,2.06,16,0,5,0,32.0,0
+E01375,2021,West Bengal,Political rally,Political party,V-0116,100200.0,80100.0,1.93,0,0,0,0,4.27,2.23,5,1,6,0,33.5,0
+E01376,2025,Kerala,Temple festival,Religious trust,V-0037,25800.0,25800.0,3.72,1,1,1,0,3.0,4.27,2,0,1,0,33.0,0
+E01377,2025,Kerala,Temple festival,Religious trust,V-0275,40800.0,76100.0,5.33,0,1,0,0,2.94,2.37,0,1,7,0,39.1,1
+E01378,2023,Rajasthan,Station festival surge,Government,V-0335,53600.0,,3.0,1,1,0,1,3.23,1.58,15,0,4,0,29.1,0
+E01379,2017,Punjab,Temple festival,Religious trust,V-0312,42200.0,86100.0,4.67,1,1,0,1,1.42,3.69,15,0,3,0,34.5,0
+E01380,2025,Uttar Pradesh,Concert/celebrity,Private promoter,V-0164,44600.0,33400.0,0.48,0,0,0,0,5.04,1.49,3,1,5,0,36.8,1
+E01381,2017,Maharashtra,Temple festival,Government,V-0346,31500.0,23100.0,0.34,0,1,0,0,2.71,1.31,6,1,2,0,32.6,0
+E01382,2021,West Bengal,Sports celebration,Government,V-0340,154700.0,291500.0,4.82,1,1,0,0,1.95,4.49,3,1,14,1,32.2,0
+E01383,2018,West Bengal,Sports celebration,Government,V-0389,42800.0,62300.0,2.9,1,1,1,1,2.07,4.0,16,0,7,0,36.9,0
+E01384,2015,Delhi,Religious congregation,Government,V-0284,138900.0,104600.0,0.6,0,1,0,0,2.89,1.38,2,1,9,0,40.1,0
+E01385,2025,Karnataka,Religious congregation,Religious trust,V-0002,133400.0,143500.0,3.13,0,0,0,1,2.12,0.83,17,1,10,0,26.3,0
+E01386,2019,Tamil Nadu,Procession,Political party,V-0095,26000.0,,0.38,0,1,0,0,3.78,1.04,4,0,0,0,37.4,0
+E01387,2024,Rajasthan,Procession,Political party,V-0170,43600.0,50400.0,2.29,0,1,0,0,2.26,0.25,5,0,5,0,34.0,0
+E01388,2023,Kerala,Political rally,Political party,V-0059,170400.0,212100.0,3.0,0,0,0,1,3.17,1.14,27,1,9,0,35.8,1
+E01389,2020,Delhi,Station festival surge,Government,V-0280,71800.0,57600.0,4.14,1,1,1,1,1.62,2.01,18,0,3,1,35.0,0
+E01390,2021,Gujarat,Temple festival,Religious trust,V-0140,66900.0,64400.0,9.04,0,0,0,0,1.89,1.48,7,1,0,0,27.4,3
+E01391,2025,Tamil Nadu,Religious congregation,Religious trust,V-0106,94000.0,73600.0,0.78,1,1,0,1,4.82,,18,1,4,0,26.4,0
+E01392,2015,Uttar Pradesh,Procession,Religious trust,V-0180,38000.0,40800.0,0.89,0,0,0,1,2.8,0.9,17,0,5,0,29.1,0
+E01393,2023,Bihar,Sports celebration,Sports body,V-0263,37700.0,32900.0,1.31,0,0,0,0,1.36,1.12,2,1,3,0,31.0,0
+E01394,2016,Maharashtra,Temple festival,Religious trust,V-0112,18900.0,17600.0,1.01,0,1,0,0,0.76,2.7,4,0,2,0,33.0,1
+E01395,2018,Maharashtra,Temple festival,Religious trust,V-0393,43300.0,65500.0,7.11,1,1,0,1,3.56,5.79,18,0,3,0,28.5,0
+E01396,2015,Maharashtra,Concert/celebrity,Private promoter,V-0166,64600.0,71300.0,1.19,1,1,0,1,2.25,0.59,19,0,6,0,28.4,0
+E01397,2019,Rajasthan,Political rally,Political party,V-0149,85800.0,132800.0,2.37,0,0,0,0,1.47,0.5,6,1,3,0,32.1,0
+E01398,2016,Rajasthan,Procession,Political party,V-0170,16300.0,16400.0,0.83,1,1,1,0,0.41,0.61,4,0,2,0,41.5,0
+E01399,2025,Maharashtra,Procession,Government,V-0205,10200.0,8000.0,0.25,1,1,0,1,1.98,1.44,20,0,2,0,29.6,0
+E01400,2024,Kerala,Station festival surge,Government,V-0068,25200.0,29200.0,2.9,1,1,0,1,2.52,3.21,29,0,0,0,34.1,0
+E01401,2017,Maharashtra,Political rally,Political party,V-0132,50200.0,49200.0,0.54,0,1,0,0,10.61,0.29,2,0,4,0,35.9,0
+E01402,2021,Tamil Nadu,Concert/celebrity,Private promoter,V-0391,99000.0,103900.0,3.18,1,1,1,1,0.86,1.18,25,0,5,0,32.5,0
+E01403,2021,Bihar,Temple festival,Religious trust,V-0290,73000.0,61700.0,2.85,1,1,1,1,2.85,0.48,17,0,4,0,38.4,0
+E01404,2023,Rajasthan,Concert/celebrity,Private promoter,V-0054,40100.0,47300.0,1.13,0,0,0,1,2.41,0.95,26,1,3,0,24.6,0
+E01405,2022,Maharashtra,Temple festival,Government,V-0256,8800.0,11600.0,1.83,1,1,0,1,0.96,1.62,19,1,3,0,35.1,0
+E01406,2016,Bihar,Political rally,Political party,V-0281,107800.0,143800.0,4.06,1,1,1,1,1.97,4.87,21,0,7,0,33.9,0
+E01407,2021,Bihar,Procession,Religious trust,V-0011,37200.0,56200.0,3.57,0,1,0,0,1.6,0.95,8,0,3,0,43.8,0
+E01408,2022,Delhi,Temple festival,Religious trust,V-0347,34700.0,60900.0,8.93,0,1,0,1,1.12,0.71,22,0,3,0,32.8,2
+E01409,2015,Andhra Pradesh,Religious congregation,Religious trust,V-0189,513300.0,417700.0,4.18,0,1,0,0,5.85,2.35,4,0,19,0,35.8,0
+E01410,2023,Delhi,Station festival surge,Government,V-0113,61600.0,52200.0,4.53,1,1,0,0,2.69,3.58,3,1,2,0,37.4,0
+E01411,2019,West Bengal,Procession,Political party,V-0101,51600.0,58400.0,5.64,0,1,0,0,0.76,2.99,6,0,6,0,36.7,1
+E01412,2024,Uttar Pradesh,Religious congregation,Government,V-0302,229800.0,175000.0,1.25,1,1,0,0,3.99,5.54,5,0,6,0,26.0,0
+E01413,2015,Uttar Pradesh,Political rally,Political party,V-0215,85000.0,,2.65,0,0,0,1,1.7,4.21,19,0,6,1,28.4,0
+E01414,2022,Uttar Pradesh,Temple festival,Religious trust,V-0353,21900.0,23600.0,0.41,0,0,0,0,1.33,0.74,4,1,4,0,33.3,0
+E01415,2015,Rajasthan,Station festival surge,Government,V-0335,83300.0,91000.0,1.81,1,1,1,1,4.15,1.41,24,0,6,0,35.7,0
+E01416,2023,Bihar,Procession,Political party,V-0001,7600.0,10000.0,0.73,0,1,0,0,2.52,0.97,3,1,1,0,35.1,0
+E01417,2021,Kerala,Religious congregation,Government,V-0376,131600.0,133200.0,1.17,1,1,1,1,1.12,4.08,23,0,9,1,36.1,0
+E01418,2020,Rajasthan,Temple festival,Religious trust,V-0122,55000.0,30200.0,2.72,1,1,0,0,2.91,,4,0,5,0,30.9,0
+E01419,2015,West Bengal,Temple festival,Religious trust,V-0006,26800.0,34300.0,1.1,0,0,0,0,1.71,2.69,3,0,2,0,28.7,0
+E01420,2017,Bihar,Concert/celebrity,Private promoter,V-0400,24500.0,25800.0,0.65,1,1,1,0,0.91,2.23,6,0,2,0,32.8,0
+E01421,2024,Punjab,Religious congregation,Religious trust,V-0308,344300.0,371000.0,3.88,0,0,0,0,7.72,0.53,2,0,24,0,34.8,0
+E01422,2018,Maharashtra,Temple festival,Religious trust,V-0256,28000.0,32500.0,4.86,0,1,0,0,0.53,3.67,1,1,1,0,35.3,2
+E01423,2023,Maharashtra,Concert/celebrity,Private promoter,V-0218,22600.0,31300.0,0.38,1,1,1,1,0.45,0.64,22,1,4,0,22.7,0
+E01424,2020,Kerala,Temple festival,Religious trust,V-0398,14400.0,13800.0,0.91,0,0,0,0,7.51,0.43,1,0,4,0,28.4,0
+E01425,2025,Rajasthan,Political rally,Political party,V-0051,15800.0,21400.0,0.24,0,0,0,1,0.94,0.57,19,0,3,0,30.1,0
+E01426,2015,Punjab,Religious congregation,Government,V-0152,193400.0,144100.0,1.9,0,0,0,1,1.78,1.38,25,0,3,1,37.3,0
+E01427,2018,Uttar Pradesh,Political rally,Political party,V-0065,173000.0,168800.0,2.01,0,1,0,1,1.3,1.68,21,0,7,1,28.6,2
+E01428,2024,Punjab,Station festival surge,Government,V-0060,30000.0,39600.0,1.42,0,1,0,0,3.15,0.17,3,1,10,0,28.5,0
+E01429,2015,Maharashtra,Procession,Government,V-0151,34600.0,39700.0,4.21,1,1,1,1,1.51,2.88,33,1,0,0,28.6,0
+E01430,2024,Maharashtra,Station festival surge,Government,V-0365,66200.0,46000.0,7.94,1,1,1,1,1.71,2.44,30,1,4,0,38.9,2
+E01431,2021,Karnataka,Religious congregation,Government,V-0021,332000.0,338400.0,4.85,1,1,1,1,0.54,3.14,20,0,18,0,,0
+E01432,2025,Punjab,Religious congregation,Religious trust,V-0152,222800.0,246500.0,1.89,0,1,0,0,0.56,0.83,7,0,15,0,32.3,1
+E01433,2016,Maharashtra,Political rally,Political party,V-0019,199700.0,225700.0,3.11,0,0,0,1,1.63,0.56,21,0,12,0,35.4,0
+E01434,2016,Bihar,Sports celebration,Government,V-0322,60400.0,,0.96,0,1,0,0,0.51,0.83,2,1,10,1,31.8,0
+E01435,2024,Andhra Pradesh,Temple festival,Government,V-0374,60800.0,60400.0,5.23,0,0,0,1,0.55,,20,0,3,0,33.3,3
+E01436,2015,Maharashtra,Sports celebration,Sports body,V-0317,98800.0,58900.0,1.91,0,0,0,0,3.55,4.83,7,0,7,1,30.6,0
+E01437,2023,Tamil Nadu,Political rally,Political party,V-0200,83000.0,106500.0,1.07,1,1,0,1,2.1,2.68,19,1,5,0,35.5,0
+E01438,2018,Andhra Pradesh,Political rally,Political party,V-0419,53400.0,86200.0,0.94,0,0,0,0,1.98,1.72,7,1,4,0,35.8,0
+E01439,2024,Delhi,Procession,Political party,V-0296,11500.0,13900.0,0.83,1,1,1,1,4.35,1.06,25,1,2,0,32.5,0
+E01440,2022,Kerala,Station festival surge,Government,V-0168,44300.0,59500.0,3.89,1,1,0,1,0.96,2.21,22,1,9,0,31.4,0
+E01441,2022,West Bengal,Sports celebration,Sports body,V-0196,48000.0,71500.0,2.59,0,1,0,1,1.37,1.02,23,0,7,0,31.5,0
+E01442,2024,Kerala,Concert/celebrity,Private promoter,V-0217,32200.0,37300.0,0.44,0,1,0,0,5.15,1.16,0,1,2,0,38.0,0
+E01443,2022,Tamil Nadu,Temple festival,Religious trust,V-0046,79300.0,102800.0,7.76,0,0,0,0,8.64,3.58,4,1,3,0,34.6,3
+E01444,2025,West Bengal,Station festival surge,Government,V-0039,51900.0,49700.0,1.89,1,1,0,1,0.88,1.68,18,1,2,0,35.3,0
+E01445,2015,Maharashtra,Temple festival,Religious trust,V-0087,43400.0,45000.0,2.08,0,1,0,1,1.82,1.8,22,0,4,1,26.7,0
+E01446,2020,Andhra Pradesh,Procession,Government,V-0097,37600.0,41600.0,1.2,1,1,1,1,3.99,13.62,22,0,6,0,30.8,0
+E01447,2016,Kerala,Political rally,Political party,V-0334,47300.0,56200.0,0.89,0,0,0,0,1.7,1.28,3,0,7,0,35.8,0
+E01448,2019,Maharashtra,Station festival surge,Government,V-0226,40100.0,,4.42,1,1,1,1,3.24,0.85,23,1,3,1,30.8,0
+E01449,2016,Kerala,Political rally,Political party,V-0376,88700.0,86500.0,2.93,1,1,1,1,8.29,1.45,26,0,6,0,34.1,0
+E01450,2017,Bihar,Temple festival,Government,V-0290,89000.0,98700.0,7.68,1,0,1,0,1.01,2.74,6,1,2,1,27.5,2
+E01451,2018,West Bengal,Religious congregation,Religious trust,V-0345,122200.0,121300.0,2.99,0,1,0,1,3.11,0.17,31,0,3,0,34.0,0
+E01452,2015,Gujarat,Sports celebration,Sports body,V-0088,118000.0,245400.0,8.68,1,1,1,1,3.84,2.98,24,0,6,1,34.7,2
+E01453,2023,Maharashtra,Sports celebration,Sports body,V-0166,98100.0,135900.0,3.14,0,1,0,0,1.43,1.8,1,0,5,0,31.5,0
+E01454,2021,Andhra Pradesh,Procession,Government,V-0135,35300.0,34200.0,1.07,1,1,0,1,2.76,0.18,23,0,5,0,36.2,0
+E01455,2023,Maharashtra,Religious congregation,Religious trust,V-0019,113700.0,124500.0,1.95,0,1,0,0,5.67,1.23,4,0,5,0,34.6,0
+E01456,2024,Karnataka,Political rally,Political party,V-0021,38000.0,,0.76,0,1,0,0,4.93,1.47,4,0,5,0,35.0,0
+E01457,2017,West Bengal,Political rally,Political party,V-0225,65900.0,64500.0,1.51,1,1,1,0,1.08,0.47,1,0,3,0,30.6,0
+E01458,2018,Delhi,Procession,Government,V-0082,11900.0,15500.0,1.19,1,1,0,1,1.61,2.7,27,0,5,0,39.7,0
+E01459,2022,Uttar Pradesh,Procession,Government,V-0241,41900.0,37200.0,1.71,0,1,0,0,1.21,1.91,2,0,2,0,38.6,0
+E01460,2025,West Bengal,Procession,Religious trust,V-0351,15400.0,18400.0,0.7,0,1,0,0,2.54,1.06,3,0,4,0,30.6,0
+E01461,2015,Karnataka,Concert/celebrity,Private promoter,V-0050,107000.0,118700.0,1.22,1,1,1,1,3.06,1.69,13,0,12,0,32.3,0
+E01462,2018,Rajasthan,Religious congregation,Government,V-0267,138600.0,173800.0,3.12,0,1,0,1,1.79,0.86,21,0,9,0,32.3,0
+E01463,2017,West Bengal,Sports celebration,Government,V-0064,110900.0,158800.0,2.32,1,1,0,1,1.57,0.57,24,1,9,0,31.2,0
+E01464,2018,Delhi,Station festival surge,Government,V-0407,71400.0,,9.37,1,1,1,1,1.88,1.79,22,0,8,0,34.0,1
+E01465,2017,Punjab,Religious congregation,Religious trust,V-0155,54700.0,66300.0,0.58,0,0,0,0,1.24,0.75,5,0,5,0,30.8,0
+E01466,2025,Rajasthan,Procession,Religious trust,V-0182,18100.0,16800.0,1.33,0,0,0,0,6.39,1.27,3,1,2,0,36.0,0
+E01467,2019,Tamil Nadu,Religious congregation,Religious trust,V-0106,120000.0,159100.0,1.82,0,0,0,0,2.77,,2,0,10,0,40.6,2
+E01468,2024,Maharashtra,Temple festival,Religious trust,V-0415,32400.0,,4.88,1,1,1,1,1.68,4.78,21,1,5,0,35.8,0
+E01469,2021,Bihar,Procession,Political party,V-0001,29800.0,,1.94,0,0,0,0,10.18,1.38,1,1,3,0,28.9,0
+E01470,2025,Rajasthan,Procession,Religious trust,V-0182,28800.0,47000.0,1.82,0,0,0,0,3.59,0.89,12,1,3,0,31.7,0
+E01471,2021,Maharashtra,Religious congregation,Government,V-0332,147800.0,112400.0,3.11,1,1,0,0,2.77,12.81,3,1,7,0,31.2,0
+E01472,2020,Tamil Nadu,Station festival surge,Government,V-0067,36700.0,40700.0,1.78,1,1,1,1,1.41,1.26,18,0,2,0,32.4,0
+E01473,2018,Karnataka,Political rally,Political party,V-0367,110200.0,91700.0,1.17,0,1,0,0,6.97,0.51,2,1,7,0,24.5,0
+E01474,2016,Karnataka,Political rally,Political party,V-0349,86900.0,122000.0,0.97,0,1,0,1,1.46,2.38,13,0,9,0,33.5,0
+E01475,2015,Andhra Pradesh,Sports celebration,Government,V-0030,59400.0,78200.0,1.32,1,1,1,1,2.27,3.99,16,0,3,0,26.2,0
+E01476,2018,Gujarat,Temple festival,Religious trust,V-0140,28100.0,27400.0,8.01,1,1,1,1,4.49,4.09,27,0,5,0,35.1,1
+E01477,2021,Uttar Pradesh,Temple festival,Religious trust,V-0304,34700.0,35500.0,2.63,1,1,1,0,0.46,1.32,3,0,2,0,32.5,0
+E01478,2023,Punjab,Procession,Religious trust,V-0388,33900.0,31000.0,0.8,1,1,1,0,3.58,4.35,6,0,3,0,33.2,0
+E01479,2018,Uttar Pradesh,Procession,Government,V-0241,25800.0,50900.0,2.27,0,0,0,0,2.18,0.24,7,0,5,0,41.8,0
+E01480,2016,Tamil Nadu,Station festival surge,Government,V-0143,149100.0,160600.0,5.51,1,1,1,1,3.9,7.04,21,0,18,1,31.5,2
+E01481,2020,Andhra Pradesh,Procession,Political party,V-0273,24700.0,,0.97,0,0,0,0,2.65,0.72,6,0,1,0,32.5,0
+E01482,2023,Tamil Nadu,Political rally,Political party,V-0372,32900.0,44000.0,0.52,1,1,1,1,2.28,0.51,13,0,4,0,34.1,0
+E01483,2025,Andhra Pradesh,Sports celebration,Government,V-0324,97500.0,71000.0,1.52,0,0,0,0,2.19,0.33,6,1,5,0,38.3,0
+E01484,2020,Maharashtra,Temple festival,Religious trust,V-0087,43800.0,62700.0,4.33,1,1,0,1,1.75,4.5,12,0,0,0,34.9,0
+E01485,2017,Delhi,Station festival surge,Government,V-0276,27400.0,39500.0,2.17,1,1,1,1,4.35,,19,0,5,0,32.9,0
+E01486,2020,Maharashtra,Procession,Political party,V-0151,42100.0,58900.0,7.24,0,1,0,0,0.72,1.08,3,1,3,0,27.8,3
+E01487,2018,Uttar Pradesh,Temple festival,Religious trust,V-0304,27900.0,,3.32,1,1,1,1,1.4,0.37,24,0,3,0,37.3,0
+E01488,2022,Rajasthan,Concert/celebrity,Private promoter,V-0027,50600.0,35000.0,1.62,0,0,0,0,1.46,0.5,4,0,2,0,30.8,0
+E01489,2019,Gujarat,Sports celebration,Sports body,V-0014,19400.0,30600.0,0.64,0,1,0,1,1.48,2.41,19,0,4,0,40.4,1
+E01490,2021,Karnataka,Political rally,Political party,V-0222,66500.0,131100.0,1.56,1,1,0,0,4.61,0.15,3,0,7,0,36.0,0
+E01491,2017,Uttar Pradesh,Procession,Political party,V-0394,26100.0,27900.0,0.94,0,0,0,0,2.46,0.24,2,0,4,1,33.3,0
+E01492,2025,Delhi,Procession,Religious trust,V-0408,19900.0,18200.0,0.74,1,1,1,1,1.45,2.13,20,1,2,0,42.2,0
+E01493,2021,Rajasthan,Temple festival,Religious trust,V-0204,45000.0,32300.0,5.01,0,0,0,0,2.22,1.35,3,0,5,0,29.3,1
+E01494,2025,Gujarat,Sports celebration,Government,V-0066,66900.0,94100.0,1.07,1,1,1,1,2.33,2.12,24,1,5,1,32.6,0
+E01495,2024,West Bengal,Political rally,Political party,V-0116,61400.0,65500.0,1.47,0,1,0,1,3.48,2.65,26,1,3,0,34.0,0
+E01496,2018,Karnataka,Station festival surge,Government,V-0364,37400.0,55100.0,5.95,1,1,0,0,2.51,,5,0,4,0,36.4,1
+E01497,2024,Bihar,Procession,Religious trust,V-0080,91100.0,79900.0,6.55,1,1,1,0,2.61,1.38,4,1,7,0,32.5,2
+E01498,2021,Punjab,Procession,Political party,V-0117,31900.0,37700.0,1.29,0,0,0,0,2.0,0.44,2,0,5,0,35.8,0
+E01499,2017,Bihar,Procession,Political party,V-0177,16100.0,13500.0,0.91,0,1,0,0,4.26,0.81,5,0,5,1,28.5,0
+E01500,2023,Kerala,Religious congregation,Religious trust,V-0334,214900.0,167300.0,3.81,0,1,0,0,3.75,2.34,6,0,9,0,32.8,3
+E01501,2024,Kerala,Station festival surge,Government,V-0245,15200.0,16000.0,1.14,1,1,1,1,0.51,5.28,18,0,2,0,36.3,0
+E01502,2021,Andhra Pradesh,Procession,Government,V-0103,35600.0,54300.0,2.83,0,0,0,1,5.13,3.82,31,1,2,0,36.1,1
+E01503,2018,Punjab,Procession,Religious trust,V-0388,41600.0,49300.0,1.38,0,0,0,0,5.86,1.31,1,0,3,0,26.1,0
+E01504,2019,Tamil Nadu,Political rally,Political party,V-0200,55400.0,52900.0,1.08,1,1,0,1,4.97,2.65,19,0,0,0,31.7,0
+E01505,2022,Andhra Pradesh,Political rally,Political party,V-0162,67300.0,63400.0,1.13,1,1,0,0,1.58,0.76,5,0,5,0,42.2,0
+E01506,2023,Bihar,Sports celebration,Government,V-0322,59100.0,87500.0,1.45,1,0,1,1,2.53,3.8,22,1,5,0,34.5,0
+E01507,2023,Bihar,Procession,Religious trust,V-0080,62400.0,82300.0,5.11,0,1,0,1,7.2,1.98,22,1,5,0,36.2,1
+E01508,2019,Andhra Pradesh,Station festival surge,Government,V-0239,91500.0,107100.0,6.64,0,1,0,0,3.58,4.0,4,0,4,0,31.5,3
+E01509,2015,Punjab,Procession,Religious trust,V-0388,13700.0,22000.0,0.72,1,1,0,0,1.46,1.33,4,0,2,0,30.6,0
+E01510,2019,West Bengal,Temple festival,Religious trust,V-0006,62000.0,58700.0,4.15,0,1,0,0,1.65,1.2,6,0,8,0,36.4,0
+E01511,2016,Uttar Pradesh,Political rally,Political party,V-0048,47000.0,97500.0,0.29,0,0,0,1,2.11,0.9,27,0,10,0,34.8,0
+E01512,2020,Gujarat,Political rally,Political party,V-0031,95900.0,179700.0,2.87,1,1,0,1,4.39,0.14,26,0,8,1,29.6,0
+E01513,2015,Gujarat,Political rally,Political party,V-0018,66400.0,75000.0,0.57,0,1,0,0,2.45,1.04,4,0,9,0,31.3,0
+E01514,2019,Karnataka,Temple festival,Government,V-0300,35000.0,30500.0,2.44,1,1,0,0,1.24,3.09,6,1,2,0,,0
+E01515,2025,Andhra Pradesh,Procession,Religious trust,V-0220,13100.0,20200.0,0.3,0,1,0,0,3.84,2.25,2,1,5,0,36.6,0
+E01516,2021,Maharashtra,Religious congregation,Religious trust,V-0144,160700.0,161500.0,3.0,0,1,0,0,0.76,2.16,1,1,7,0,31.6,0
+E01517,2019,Maharashtra,Religious congregation,Government,V-0062,330100.0,460300.0,8.65,1,1,0,0,2.59,2.1,5,1,22,0,33.5,2
+E01518,2016,Maharashtra,Sports celebration,Government,V-0166,77700.0,107500.0,1.78,1,1,1,1,3.96,4.69,28,1,6,0,32.3,0
+E01519,2022,West Bengal,Temple festival,Religious trust,V-0323,24500.0,42000.0,4.43,1,1,0,1,3.09,4.34,19,0,3,1,33.5,0
+E01520,2017,Punjab,Procession,Political party,V-0175,36500.0,34700.0,1.09,1,1,0,1,4.14,5.49,22,0,4,0,32.2,0
+E01521,2020,Bihar,Political rally,Political party,V-0197,93500.0,155700.0,7.14,0,1,0,1,1.59,1.11,30,1,4,0,37.2,2
+E01522,2021,Uttar Pradesh,Political rally,Political party,V-0123,116100.0,132200.0,0.99,0,1,0,1,1.51,1.29,22,0,7,1,29.2,0
+E01523,2015,Uttar Pradesh,Concert/celebrity,Private promoter,V-0109,52500.0,70200.0,3.74,1,1,1,0,4.81,0.46,2,0,3,0,34.9,0
+E01524,2016,Andhra Pradesh,Procession,Religious trust,V-0097,10600.0,19900.0,1.32,0,0,0,0,1.02,1.92,5,0,1,1,37.4,0
+E01525,2023,Gujarat,Political rally,Political party,V-0031,83300.0,81100.0,0.51,0,0,0,0,2.28,0.02,5,1,2,0,33.7,0
+E01526,2025,Kerala,Sports celebration,Sports body,V-0382,76000.0,110500.0,1.53,0,1,0,0,4.6,1.39,2,1,10,0,33.6,0
+E01527,2017,Maharashtra,Religious congregation,Government,V-0404,91100.0,88200.0,1.86,0,0,0,1,6.32,0.46,19,1,9,0,35.1,0
+E01528,2019,West Bengal,Temple festival,Religious trust,V-0216,30700.0,34100.0,2.06,0,1,0,0,0.3,3.12,3,1,5,0,32.6,0
+E01529,2018,Punjab,Procession,Religious trust,V-0139,43200.0,35300.0,0.78,0,0,0,1,0.95,2.26,20,0,2,0,32.3,0
+E01530,2024,Rajasthan,Procession,Religious trust,V-0071,86600.0,63200.0,2.59,0,0,0,0,7.97,0.7,4,1,5,0,31.4,0
+E01531,2023,West Bengal,Procession,Government,V-0306,44100.0,,3.57,1,1,1,1,3.21,2.42,24,1,4,1,30.6,0
+E01532,2021,Delhi,Temple festival,Religious trust,V-0347,27800.0,45300.0,5.05,0,1,0,0,0.75,0.46,3,1,2,0,34.6,1
+E01533,2018,Kerala,Temple festival,Religious trust,V-0022,10200.0,9100.0,0.81,0,1,0,0,5.73,0.82,3,1,3,0,32.0,0
+E01534,2025,Andhra Pradesh,Procession,Political party,V-0135,28600.0,34100.0,0.91,0,1,0,0,0.89,2.9,5,0,4,0,29.5,0
+E01535,2016,Uttar Pradesh,Sports celebration,Sports body,V-0017,144700.0,215200.0,8.41,1,1,1,1,4.04,3.79,21,1,13,0,35.0,2
+E01536,2015,Uttar Pradesh,Procession,Religious trust,V-0418,31900.0,32600.0,3.29,1,1,1,0,0.74,2.02,3,0,2,0,38.0,0
+E01537,2016,Maharashtra,Station festival surge,Government,V-0368,42500.0,57200.0,3.28,0,0,0,0,2.82,0.92,5,0,12,0,33.0,0
+E01538,2015,Uttar Pradesh,Sports celebration,Sports body,V-0167,65100.0,73500.0,1.6,0,1,0,0,0.65,0.13,3,1,2,0,30.9,0
+E01539,2019,Punjab,Political rally,Political party,V-0308,83000.0,90500.0,1.13,0,0,0,1,3.94,1.66,21,0,2,0,32.4,0
+E01540,2019,Punjab,Political rally,Political party,V-0023,17100.0,19000.0,0.85,0,1,0,0,1.98,1.03,4,0,2,0,31.3,0
+E01541,2024,Andhra Pradesh,Religious congregation,Government,V-0084,374400.0,465200.0,5.04,0,0,0,1,1.34,4.57,24,0,23,0,38.5,1
+E01542,2016,Karnataka,Procession,Government,V-0179,44000.0,55400.0,6.23,1,1,0,0,3.32,2.81,4,0,0,0,31.2,1
+E01543,2015,Maharashtra,Temple festival,Religious trust,V-0415,34900.0,27800.0,2.94,0,0,0,0,4.93,1.51,1,0,3,0,40.4,0
+E01544,2015,Bihar,Political rally,Political party,V-0281,66700.0,,0.95,0,1,0,0,0.84,0.66,3,0,9,0,,0
+E01545,2015,Karnataka,Political rally,Political party,V-0042,37400.0,,1.27,1,1,1,1,2.17,6.23,20,0,4,0,36.6,0
+E01546,2016,Tamil Nadu,Religious congregation,Religious trust,V-0105,96700.0,60000.0,0.31,0,0,0,0,0.88,0.67,5,0,4,1,41.2,2
+E01547,2016,West Bengal,Temple festival,Religious trust,V-0192,73600.0,,8.06,0,0,0,0,1.07,2.12,7,0,2,0,28.8,2
+E01548,2018,Maharashtra,Sports celebration,Sports body,V-0166,50600.0,72100.0,5.14,0,0,0,0,4.46,0.07,2,0,5,1,34.1,1
+E01549,2017,Maharashtra,Sports celebration,Sports body,V-0218,57600.0,63200.0,0.86,1,1,0,1,3.09,1.24,31,0,4,1,28.7,0
+E01550,2021,Bihar,Procession,Government,V-0012,55900.0,39300.0,1.54,0,1,0,1,2.31,0.47,18,0,1,0,32.9,0
+E01551,2025,Tamil Nadu,Station festival surge,Government,V-0402,12000.0,16300.0,0.83,1,1,1,0,5.79,1.01,9,1,2,0,36.6,0
+E01552,2020,Rajasthan,Sports celebration,Sports body,V-0020,86400.0,168400.0,3.48,1,1,1,0,0.78,6.24,5,0,7,0,33.4,0
+E01553,2024,Kerala,Concert/celebrity,Private promoter,V-0115,37500.0,34600.0,0.28,1,0,0,1,0.39,0.37,16,0,2,0,25.5,0
+E01554,2020,Uttar Pradesh,Station festival surge,Government,V-0038,143000.0,203700.0,7.33,1,1,0,1,4.61,1.58,20,0,11,0,37.9,0
+E01555,2016,Uttar Pradesh,Political rally,Political party,V-0048,39100.0,55000.0,0.26,0,1,0,0,3.78,0.97,5,0,1,0,30.5,0
+E01556,2019,Karnataka,Concert/celebrity,Private promoter,V-0050,55300.0,,1.13,1,1,0,1,4.81,0.12,27,0,3,0,29.0,0
+E01557,2019,Uttar Pradesh,Temple festival,Religious trust,V-0313,37300.0,28100.0,1.06,1,1,0,1,0.9,0.3,13,1,8,0,33.9,0
+E01558,2024,Maharashtra,Concert/celebrity,Private promoter,V-0352,64100.0,61700.0,3.85,1,1,0,1,1.44,,24,0,7,0,31.7,0
+E01559,2018,Punjab,Procession,Government,V-0388,25900.0,24400.0,0.23,1,1,0,1,3.87,0.82,20,0,3,0,34.8,0
+E01560,2020,Rajasthan,Political rally,Political party,V-0267,44900.0,64700.0,0.97,0,1,0,0,1.34,0.56,4,0,4,0,34.5,1
+E01561,2016,Delhi,Procession,Political party,V-0082,31500.0,51300.0,4.72,0,0,0,0,0.71,2.27,4,0,1,1,34.0,2
+E01562,2018,Uttar Pradesh,Procession,Religious trust,V-0241,29600.0,62300.0,2.37,1,1,0,1,3.76,0.65,19,0,2,0,39.7,0
+E01563,2018,West Bengal,Concert/celebrity,Private promoter,V-0329,36600.0,55200.0,5.69,1,1,1,1,9.26,2.53,21,0,3,0,32.2,0
+E01564,2019,Rajasthan,Procession,Government,V-0182,58800.0,79500.0,6.22,1,0,0,1,3.21,,33,1,3,0,35.3,1
+E01565,2017,Rajasthan,Political rally,Political party,V-0187,27700.0,24900.0,0.26,1,1,1,0,2.88,4.12,8,0,3,0,,0
+E01566,2021,Bihar,Station festival surge,Government,V-0178,46700.0,53600.0,3.11,0,1,0,1,3.0,2.76,27,0,9,0,42.5,0
+E01567,2018,Karnataka,Political rally,Political party,V-0021,135600.0,212300.0,2.59,0,1,0,1,4.11,0.83,23,0,11,1,33.0,1
+E01568,2016,Karnataka,Sports celebration,Sports body,V-0015,30100.0,36500.0,0.81,1,1,1,1,5.66,3.75,20,0,3,1,33.6,0
+E01569,2024,Delhi,Religious congregation,Religious trust,V-0358,197000.0,220200.0,2.56,0,0,0,1,3.18,0.06,19,1,14,0,25.6,0
+E01570,2023,Rajasthan,Sports celebration,Sports body,V-0238,70500.0,118000.0,1.6,0,1,0,0,1.68,2.24,2,1,6,0,36.0,0
+E01571,2023,Delhi,Procession,Religious trust,V-0082,17000.0,18400.0,1.92,0,1,0,0,1.45,2.33,6,1,1,1,35.6,0
+E01572,2022,Karnataka,Temple festival,Religious trust,V-0298,8300.0,10200.0,2.64,0,1,0,0,12.04,0.18,2,0,1,0,31.5,1
+E01573,2021,Maharashtra,Concert/celebrity,Private promoter,V-0291,54800.0,,0.66,0,0,0,0,2.0,1.18,4,0,4,0,27.7,0
+E01574,2016,Andhra Pradesh,Sports celebration,Government,V-0209,31100.0,37900.0,3.35,1,1,1,0,3.47,7.81,1,1,3,0,30.8,0
+E01575,2018,Delhi,Religious congregation,Religious trust,V-0070,144200.0,170900.0,1.0,1,1,0,1,4.27,1.5,23,0,8,1,28.5,0
+E01576,2025,Karnataka,Temple festival,Religious trust,V-0300,45100.0,52200.0,2.79,0,1,0,0,3.53,1.3,4,1,1,1,29.7,1
+E01577,2017,Karnataka,Concert/celebrity,Private promoter,V-0050,52700.0,63500.0,1.21,1,1,0,1,5.53,1.95,14,0,0,0,30.4,0
+E01578,2023,Andhra Pradesh,Temple festival,Religious trust,V-0231,17500.0,17500.0,1.7,0,0,0,1,0.32,1.21,23,0,2,0,39.5,0
+E01579,2022,Punjab,Procession,Government,V-0139,66500.0,68300.0,3.13,1,1,0,1,3.15,0.96,26,1,3,0,34.1,0
+E01580,2018,Maharashtra,Political rally,Political party,V-0119,121800.0,221800.0,6.05,0,0,0,0,5.83,0.23,3,1,16,0,,3
+E01581,2020,West Bengal,Sports celebration,Sports body,V-0249,61100.0,,0.41,1,1,1,1,3.11,0.61,23,0,7,0,30.4,0
+E01582,2016,Kerala,Concert/celebrity,Private promoter,V-0148,32800.0,41100.0,2.1,0,0,0,0,4.47,0.42,5,0,5,0,35.7,0
+E01583,2018,West Bengal,Concert/celebrity,Private promoter,V-0064,24200.0,30900.0,0.67,1,1,1,1,0.44,0.43,21,0,4,0,34.8,0
+E01584,2017,Maharashtra,Temple festival,Religious trust,V-0087,48700.0,69900.0,7.49,1,1,1,0,4.32,1.73,2,1,5,0,32.7,1
+E01585,2016,Bihar,Station festival surge,Government,V-0013,55100.0,92000.0,1.82,1,1,1,1,0.06,1.75,22,1,7,1,33.2,0
+E01586,2018,Kerala,Sports celebration,Government,V-0148,82600.0,181700.0,8.19,0,1,0,1,1.48,4.69,17,0,11,0,35.4,1
+E01587,2016,Uttar Pradesh,Sports celebration,Sports body,V-0287,32900.0,36000.0,1.54,0,1,0,0,2.32,1.43,1,0,6,0,34.1,0
+E01588,2023,Andhra Pradesh,Religious congregation,Government,V-0069,106900.0,138500.0,1.95,0,0,0,0,0.83,2.34,7,0,2,0,29.4,2
+E01589,2021,Bihar,Station festival surge,Government,V-0108,79900.0,60900.0,2.03,1,1,0,1,3.23,5.12,23,0,6,0,36.4,0
+E01590,2016,Bihar,Political rally,Political party,V-0386,43600.0,54500.0,0.12,0,0,0,0,2.5,1.04,2,1,4,0,29.2,0
+E01591,2015,Maharashtra,Political rally,Political party,V-0062,55200.0,56800.0,1.0,0,1,0,0,1.52,,5,0,2,0,35.2,0
+E01592,2023,Karnataka,Concert/celebrity,Private promoter,V-0181,61600.0,83500.0,3.26,1,1,0,1,0.48,1.08,15,0,4,0,34.0,0
+E01593,2016,Uttar Pradesh,Religious congregation,Religious trust,V-0123,203800.0,261600.0,1.66,0,1,0,0,3.18,2.42,6,0,13,0,28.5,0
+E01594,2017,Rajasthan,Temple festival,Government,V-0198,25400.0,,1.5,1,1,1,0,3.39,2.89,5,0,5,0,30.1,0
+E01595,2017,Kerala,Concert/celebrity,Private promoter,V-0382,32000.0,,0.83,1,1,1,1,1.72,1.0,23,1,7,0,34.9,0
+E01596,2021,Tamil Nadu,Political rally,Political party,V-0106,38600.0,31700.0,0.49,1,1,1,0,4.41,1.85,8,0,5,0,33.3,0
+E01597,2016,Tamil Nadu,Religious congregation,Religious trust,V-0106,200900.0,344000.0,3.16,1,1,1,1,4.09,4.17,18,0,17,0,30.8,0
+E01598,2015,Kerala,Concert/celebrity,Private promoter,V-0115,43200.0,36800.0,2.45,1,1,0,1,0.39,4.06,19,0,1,0,40.1,0
+E01599,2016,Kerala,Station festival surge,Government,V-0202,45900.0,43600.0,1.96,1,1,0,1,2.84,0.6,24,1,5,0,28.4,0
+E01600,2024,Tamil Nadu,Procession,Religious trust,V-0010,67000.0,78300.0,6.11,1,0,0,1,1.15,3.71,33,0,8,0,28.6,0
+E01449,2016,Kerala,Political rally,Political party,V-0376,88700.0,86500.0,2.93,1,1,1,1,8.29,1.45,26,0,6,0,34.1,0
+E00274,2022,Bihar,Temple festival,Government,V-0316,19800.0,18300.0,1.7,1,1,1,1,1.36,4.0,19,0,1,0,38.5,0
+E01110,2015,West Bengal,Concert/celebrity,Private promoter,V-0196,83200.0,95500.0,2.43,1,1,0,0,1.89,0.27,5,0,4,0,30.6,0
+E00742,2024,Gujarat,Concert/celebrity,Private promoter,V-0252,48000.0,,0.42,1,1,0,1,2.06,0.6,31,0,9,0,35.9,1
+E00800,2021,Uttar Pradesh,Temple festival,Religious trust,V-0159,41300.0,42600.0,3.07,0,0,0,0,1.61,5.14,2,1,0,0,37.1,0
+E01064,2019,Maharashtra,Sports celebration,Sports body,V-0218,34200.0,,0.74,0,1,0,0,2.06,1.68,4,0,7,0,35.3,0
+E01349,2023,Maharashtra,Sports celebration,Sports body,V-0154,12300.0,18300.0,1.5,1,1,1,1,5.1,3.31,20,0,4,0,28.7,0
+E00587,2022,Kerala,Sports celebration,Sports body,V-0148,92400.0,132000.0,3.18,1,1,0,0,1.58,0.5,2,1,4,0,35.1,0
+E00424,2022,Gujarat,Religious congregation,Religious trust,V-0018,457500.0,581700.0,4.65,1,1,1,1,9.64,2.56,38,1,37,0,34.6,0
+E00200,2016,Maharashtra,Political rally,Political party,V-0332,193900.0,315200.0,8.99,1,1,0,1,3.57,1.04,18,0,16,0,28.6,3
+E01531,2023,West Bengal,Procession,Government,V-0306,44100.0,,3.57,1,1,1,1,3.21,2.42,24,1,4,1,30.6,0
+E00475,2017,Punjab,Political rally,Political party,V-0185,56800.0,65100.0,0.39,0,0,0,1,1.97,5.57,15,0,3,0,30.2,0
+E01489,2019,Gujarat,Sports celebration,Sports body,V-0014,19400.0,30600.0,0.64,0,1,0,1,1.48,2.41,19,0,4,0,40.4,1
+E00851,2017,Maharashtra,Temple festival,Religious trust,V-0232,25800.0,36500.0,1.02,0,0,0,0,1.53,0.65,5,1,4,0,28.0,0
+E00307,2022,Maharashtra,Temple festival,Government,V-0393,73500.0,80300.0,6.43,1,1,0,1,0.54,0.51,18,1,6,0,39.0,1
+E00333,2025,West Bengal,Temple festival,Religious trust,V-0171,63000.0,74100.0,6.75,0,0,0,1,5.77,1.94,24,0,2,1,35.6,2
+E01193,2020,Maharashtra,Station festival surge,Government,V-0226,126000.0,189400.0,9.38,1,1,0,1,1.4,4.14,35,1,7,0,32.2,3
+E01550,2021,Bihar,Procession,Government,V-0012,55900.0,39300.0,1.54,0,1,0,1,2.31,0.47,18,0,1,0,32.9,0

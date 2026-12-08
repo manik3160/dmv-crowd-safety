@@ -1,0 +1,421 @@
+venue_code,venue_type,state,usable_area,area_unit,n_exits,total_exit_width_m,single_entry_exit_route
+VEN0001,Street/route,Bihar,16580.0,m2,6,22.8,0
+VEN0002,Open ground,Karnataka,25900.0,m2,6,34.8,0
+VEN0003,Railway station,Uttar Pradesh,11980.0,m2,4,14.1,0
+VEN0004,Temple complex,Maharashtra,5510.0,m2,2,9.9,0
+VEN0005,Railway station,West Bengal,3.48,acre,2,13.7,0
+VEN0006,Temple complex,West Bengal,5.28,acre,4,21.7,0
+VEN0007,Street/route,Uttar Pradesh,13960.0,m2,2,10.3,0
+VEN0008,Open ground,Uttar Pradesh,14.88,acre,12,69.4,0
+VEN0009,Temple complex,Tamil Nadu,2.68,acre,1,5.0,0
+VEN0010,Street/route,Tamil Nadu,1.83,acre,2,11.0,0
+VEN0011,Street/route,Bihar,10190.0,m2,1,7.5,0
+VEN0012,Street/route,Bihar,4.93,acre,4,,0
+VEN0013,Railway station,Bihar,9.66,acre,12,56.1,0
+VEN0014,Stadium,Gujarat,23250.0,m2,22,68.8,0
+VEN0015,Stadium,Karnataka,26420.0,m2,14,77.5,0
+VEN0016,Open ground,Bihar,47340.0,m2,14,55.4,0
+VEN0017,Stadium,Uttar Pradesh,2.57,acre,5,33.8,1
+VEN0018,Open ground,Gujarat,16.21,acre,15,76.3,0
+VEN0019,Open ground,Maharashtra,32460.0,m2,6,42.3,0
+VEN0020,Stadium,Rajasthan,22230.0,m2,11,,0
+VEN0021,Open ground,Karnataka,40060.0,m2,8,44.7,0
+VEN0022,Temple complex,Kerala,7130.0,m2,1,4.5,0
+VEN0023,Open ground,Punjab,37620.0,m2,9,41.8,0
+VEN0024,Open ground,Kerala,98010.0,m2,19,,0
+VEN0025,Temple complex,Uttar Pradesh,5190.0,m2,1,3.0,0
+VEN0026,Temple complex,West Bengal,10600.0,m2,3,15.2,0
+VEN0027,Stadium,Rajasthan,25360.0,m2,25,75.8,0
+VEN0028,Open ground,Tamil Nadu,21100.0,m2,7,30.4,0
+VEN0029,Temple complex,Andhra Pradesh,17360.0,m2,4,15.5,0
+VEN0030,Stadium,Andhra Pradesh,10.18,acre,21,128.9,0
+VEN0031,Open ground,Gujarat,66790.0,m2,14,81.1,0
+VEN0032,Railway station,Maharashtra,1.73,acre,2,9.5,1
+VEN0033,Open ground,Punjab,16.01,acre,22,70.6,0
+VEN0034,Street/route,West Bengal,34860.0,m2,6,35.6,0
+VEN0035,Street/route,Bihar,3.95,acre,3,12.0,0
+VEN0036,Railway station,Uttar Pradesh,11800.0,m2,5,17.3,0
+VEN0037,Temple complex,Kerala,8460.0,m2,2,9.4,1
+VEN0038,Railway station,Uttar Pradesh,20290.0,m2,8,38.6,0
+VEN0039,Railway station,West Bengal,12920.0,m2,4,,0
+VEN0040,Temple complex,Gujarat,13770.0,m2,2,9.7,0
+VEN0041,Stadium,Uttar Pradesh,12210.0,m2,6,35.1,0
+VEN0042,Open ground,Karnataka,45130.0,m2,12,46.1,0
+VEN0043,Open ground,Andhra Pradesh,62790.0,m2,15,69.6,0
+VEN0044,Temple complex,Punjab,2.01,acre,2,6.6,0
+VEN0045,Temple complex,Gujarat,11760.0,m2,5,16.8,1
+VEN0046,Temple complex,Tamil Nadu,5790.0,m2,1,4.0,0
+VEN0047,Railway station,Kerala,19850.0,m2,9,33.7,0
+VEN0048,Open ground,Uttar Pradesh,143120.0,m2,37,167.3,0
+VEN0049,Temple complex,Uttar Pradesh,9960.0,m2,1,9.2,0
+VEN0050,Stadium,Karnataka,19610.0,m2,15,52.3,1
+VEN0051,Open ground,Rajasthan,72310.0,m2,18,89.3,0
+VEN0052,Railway station,West Bengal,12700.0,m2,5,22.0,0
+VEN0053,Open ground,Punjab,26.17,acre,22,124.3,0
+VEN0054,Stadium,Rajasthan,46250.0,m2,45,138.4,0
+VEN0055,Stadium,Tamil Nadu,20630.0,m2,9,63.6,0
+VEN0056,Stadium,Maharashtra,3.66,acre,13,47.2,0
+VEN0057,Stadium,Tamil Nadu,25010.0,m2,10,64.8,0
+VEN0058,Railway station,Tamil Nadu,11310.0,m2,4,18.0,0
+VEN0059,Open ground,Kerala,45770.0,m2,19,56.7,0
+VEN0060,Railway station,Punjab,24750.0,m2,9,34.7,0
+VEN0061,Open ground,Uttar Pradesh,120920.0,m2,24,147.4,0
+VEN0062,Open ground,Maharashtra,33850.0,m2,6,42.4,0
+VEN0063,Temple complex,Karnataka,8240.0,m2,1,5.3,1
+VEN0064,Stadium,West Bengal,44760.0,m2,35,135.1,0
+VEN0065,Open ground,Uttar Pradesh,46050.0,m2,11,49.8,1
+VEN0066,Stadium,Gujarat,40410.0,m2,27,118.0,0
+VEN0067,Railway station,Tamil Nadu,10720.0,m2,2,14.7,0
+VEN0068,Railway station,Kerala,2.57,acre,4,21.6,0
+VEN0069,Open ground,Andhra Pradesh,65430.0,m2,11,76.4,0
+VEN0070,Open ground,Delhi,64530.0,m2,12,81.7,0
+VEN0071,Street/route,Rajasthan,28120.0,m2,4,24.9,0
+VEN0072,Street/route,Rajasthan,29060.0,m2,7,27.6,0
+VEN0073,Temple complex,Rajasthan,13560.0,m2,3,9.4,0
+VEN0074,Temple complex,Tamil Nadu,7510.0,m2,1,3.7,0
+VEN0075,Temple complex,Gujarat,7560.0,m2,2,9.7,0
+VEN0076,Stadium,Bihar,26540.0,m2,19,82.5,0
+VEN0077,Railway station,Tamil Nadu,18640.0,m2,6,28.4,1
+VEN0078,Street/route,Karnataka,27760.0,m2,5,24.5,0
+VEN0079,Open ground,Bihar,47310.0,m2,9,47.3,0
+VEN0080,Street/route,Bihar,8610.0,m2,1,7.2,1
+VEN0081,Railway station,Delhi,7980.0,m2,3,19.0,1
+VEN0082,Street/route,Delhi,9860.0,m2,5,16.8,0
+VEN0083,Temple complex,Uttar Pradesh,1.82,acre,1,5.4,1
+VEN0084,Open ground,Andhra Pradesh,76250.0,m2,18,88.1,0
+VEN0085,Temple complex,West Bengal,8960.0,m2,3,13.6,0
+VEN0086,Open ground,Gujarat,21.98,acre,22,102.7,1
+VEN0087,Temple complex,Maharashtra,6760.0,m2,1,4.3,0
+VEN0088,Stadium,Gujarat,13360.0,m2,12,39.7,0
+VEN0089,Open ground,Kerala,22130.0,m2,4,23.8,0
+VEN0090,Railway station,Tamil Nadu,2.78,acre,4,16.1,0
+VEN0091,Temple complex,Gujarat,10560.0,m2,2,11.9,1
+VEN0092,Open ground,Kerala,55130.0,m2,15,71.5,0
+VEN0093,Open ground,Tamil Nadu,15.04,acre,11,,0
+VEN0094,Open ground,Karnataka,40960.0,m2,7,43.9,1
+VEN0095,Street/route,Tamil Nadu,21290.0,m2,3,16.3,0
+VEN0096,Railway station,Uttar Pradesh,2.15,acre,5,15.6,0
+VEN0097,Street/route,Andhra Pradesh,16520.0,m2,2,13.9,0
+VEN0098,Open ground,Maharashtra,28500.0,m2,8,35.2,1
+VEN0099,Open ground,Rajasthan,60900.0,m2,11,71.8,0
+VEN0100,Street/route,Uttar Pradesh,13020.0,m2,2,12.3,0
+VEN0101,Street/route,West Bengal,12560.0,m2,2,,0
+VEN0102,Street/route,Bihar,20130.0,m2,4,20.2,0
+VEN0103,Street/route,Andhra Pradesh,15830.0,m2,2,15.8,1
+VEN0104,Temple complex,Karnataka,4710.0,m2,1,5.1,0
+VEN0105,Open ground,Tamil Nadu,101520.0,m2,32,130.9,0
+VEN0106,Open ground,Tamil Nadu,54200.0,m2,18,70.1,0
+VEN0107,Railway station,Maharashtra,15490.0,m2,4,20.9,1
+VEN0108,Railway station,Bihar,18580.0,m2,5,30.3,0
+VEN0109,Stadium,Uttar Pradesh,22260.0,m2,23,69.6,0
+VEN0110,Open ground,Maharashtra,101610.0,m2,18,,0
+VEN0111,Railway station,Andhra Pradesh,6.89,acre,7,40.7,0
+VEN0112,Temple complex,Maharashtra,16130.0,m2,3,16.0,0
+VEN0113,Railway station,Delhi,7890.0,m2,6,18.0,1
+VEN0114,Street/route,Kerala,3.15,acre,2,14.6,0
+VEN0115,Stadium,Kerala,28560.0,m2,20,87.6,0
+VEN0116,Open ground,West Bengal,26430.0,m2,5,29.4,0
+VEN0117,Street/route,Punjab,24210.0,m2,7,26.3,0
+VEN0118,Temple complex,Maharashtra,6960.0,m2,2,6.1,1
+VEN0119,Open ground,Maharashtra,23200.0,m2,10,31.9,1
+VEN0120,Street/route,Delhi,13970.0,m2,2,8.9,0
+VEN0121,Street/route,Punjab,8950.0,m2,2,8.0,0
+VEN0122,Temple complex,Rajasthan,10230.0,m2,2,8.5,0
+VEN0123,Open ground,Uttar Pradesh,80730.0,m2,19,96.4,0
+VEN0124,Street/route,Gujarat,14110.0,m2,1,3.9,0
+VEN0125,Temple complex,Uttar Pradesh,1.43,acre,1,3.8,0
+VEN0126,Stadium,West Bengal,3.98,acre,17,52.4,1
+VEN0127,Street/route,Kerala,8660.0,m2,3,11.1,0
+VEN0128,Open ground,West Bengal,47970.0,m2,18,64.1,0
+VEN0129,Railway station,Delhi,15680.0,m2,4,19.2,0
+VEN0130,Railway station,Delhi,4.63,acre,7,32.6,0
+VEN0131,Open ground,Kerala,28700.0,m2,10,36.2,0
+VEN0132,Open ground,Maharashtra,72730.0,m2,20,82.9,0
+VEN0133,Stadium,Rajasthan,4.27,acre,8,47.5,0
+VEN0134,Temple complex,Maharashtra,3.33,acre,1,9.6,1
+VEN0135,Street/route,Andhra Pradesh,15410.0,m2,3,15.6,0
+VEN0136,Open ground,Uttar Pradesh,32910.0,m2,7,43.2,0
+VEN0137,Railway station,Uttar Pradesh,7830.0,m2,6,20.7,0
+VEN0138,Railway station,West Bengal,6270.0,m2,3,13.0,0
+VEN0139,Street/route,Punjab,21480.0,m2,3,21.4,0
+VEN0140,Temple complex,Gujarat,3740.0,m2,2,7.5,1
+VEN0141,Railway station,West Bengal,16370.0,m2,5,26.4,0
+VEN0142,Open ground,Uttar Pradesh,55500.0,m2,11,65.4,0
+VEN0143,Railway station,Tamil Nadu,8260.0,m2,2,9.4,0
+VEN0144,Open ground,Maharashtra,39760.0,m2,10,53.0,0
+VEN0145,Open ground,Rajasthan,45330.0,m2,13,55.0,0
+VEN0146,Railway station,Andhra Pradesh,12220.0,m2,5,23.2,0
+VEN0147,Stadium,Gujarat,28690.0,m2,14,86.3,0
+VEN0148,Stadium,Kerala,13630.0,m2,10,49.4,0
+VEN0149,Open ground,Rajasthan,50050.0,m2,12,46.8,0
+VEN0150,Street/route,Uttar Pradesh,19830.0,m2,4,24.1,0
+VEN0151,Street/route,Maharashtra,7990.0,m2,1,8.3,0
+VEN0152,Open ground,Punjab,84020.0,m2,24,98.0,0
+VEN0153,Street/route,West Bengal,7010.0,m2,1,5.3,0
+VEN0154,Stadium,Maharashtra,9360.0,m2,4,31.2,0
+VEN0155,Open ground,Punjab,110880.0,m2,32,133.6,0
+VEN0156,Railway station,Bihar,13520.0,m2,2,14.1,0
+VEN0157,Temple complex,Tamil Nadu,5890.0,m2,1,3.0,0
+VEN0158,Open ground,Maharashtra,29470.0,m2,6,39.9,0
+VEN0159,Temple complex,Uttar Pradesh,10850.0,m2,1,4.5,0
+VEN0160,Railway station,Kerala,8200.0,m2,1,3.0,0
+VEN0161,Temple complex,Maharashtra,9430.0,m2,3,21.1,0
+VEN0162,Open ground,Andhra Pradesh,34500.0,m2,8,44.2,0
+VEN0163,Street/route,Delhi,9560.0,m2,2,,0
+VEN0164,Stadium,Uttar Pradesh,46960.0,m2,30,,1
+VEN0165,Temple complex,West Bengal,3.94,acre,2,8.4,0
+VEN0166,Stadium,Maharashtra,25220.0,m2,12,76.6,0
+VEN0167,Stadium,Uttar Pradesh,5.49,acre,15,70.9,0
+VEN0168,Railway station,Kerala,13400.0,m2,5,20.3,1
+VEN0169,Railway station,Punjab,3.58,acre,5,24.9,1
+VEN0170,Street/route,Rajasthan,8630.0,m2,1,8.7,0
+VEN0171,Temple complex,West Bengal,10240.0,m2,2,14.0,1
+VEN0172,Open ground,Punjab,48220.0,m2,11,55.4,0
+VEN0173,Street/route,Kerala,21820.0,m2,8,25.0,0
+VEN0174,Street/route,Rajasthan,16310.0,m2,2,13.6,0
+VEN0175,Street/route,Punjab,23420.0,m2,4,24.6,0
+VEN0176,Railway station,Tamil Nadu,15200.0,m2,5,24.5,0
+VEN0177,Street/route,Bihar,14390.0,m2,3,16.6,1
+VEN0178,Railway station,Bihar,3.14,acre,7,23.2,0
+VEN0179,Street/route,Karnataka,7830.0,m2,3,,0
+VEN0180,Street/route,Uttar Pradesh,4.45,acre,4,18.7,1
+VEN0181,Stadium,Karnataka,24790.0,m2,11,70.8,0
+VEN0182,Street/route,Rajasthan,2.17,acre,3,13.6,0
+VEN0183,Open ground,Gujarat,84870.0,m2,16,98.2,0
+VEN0184,Open ground,Punjab,43760.0,m2,12,51.5,1
+VEN0185,Open ground,Punjab,91030.0,m2,34,109.2,0
+VEN0186,Open ground,Maharashtra,25310.0,m2,10,33.2,0
+VEN0187,Open ground,Rajasthan,40760.0,m2,8,48.0,0
+VEN0188,Railway station,Kerala,17500.0,m2,4,23.3,0
+VEN0189,Open ground,Andhra Pradesh,54640.0,m2,14,69.7,0
+VEN0190,Open ground,Delhi,61520.0,m2,12,72.5,0
+VEN0191,Street/route,Kerala,14180.0,m2,3,16.2,0
+VEN0192,Temple complex,West Bengal,8250.0,m2,4,11.5,0
+VEN0193,Open ground,Delhi,19.74,acre,28,86.3,0
+VEN0194,Open ground,Tamil Nadu,99290.0,m2,17,118.9,0
+VEN0195,Stadium,Maharashtra,23040.0,m2,22,68.6,0
+VEN0196,Stadium,West Bengal,28620.0,m2,12,79.9,0
+VEN0197,Open ground,Bihar,25020.0,m2,9,33.1,0
+VEN0198,Temple complex,Rajasthan,9910.0,m2,2,,0
+VEN0199,Open ground,Delhi,80380.0,m2,17,95.4,0
+VEN0200,Open ground,Tamil Nadu,12.14,acre,10,51.6,0
+VEN0201,Stadium,Karnataka,48720.0,m2,26,137.6,0
+VEN0202,Railway station,Kerala,16090.0,m2,9,28.2,0
+VEN0203,Railway station,Gujarat,12220.0,m2,3,,0
+VEN0204,Temple complex,Rajasthan,3530.0,m2,2,7.8,1
+VEN0205,Street/route,Maharashtra,15520.0,m2,4,16.5,0
+VEN0206,Temple complex,Bihar,3080.0,m2,1,3.0,1
+VEN0207,Railway station,Punjab,8430.0,m2,2,9.1,0
+VEN0208,Street/route,Uttar Pradesh,13250.0,m2,3,17.0,0
+VEN0209,Stadium,Andhra Pradesh,16380.0,m2,11,51.6,0
+VEN0210,Open ground,Karnataka,36700.0,m2,6,43.0,0
+VEN0211,Temple complex,Tamil Nadu,7000.0,m2,4,12.7,1
+VEN0212,Railway station,Karnataka,3.22,acre,4,19.6,0
+VEN0213,Stadium,Kerala,37930.0,m2,24,117.1,1
+VEN0214,Street/route,Kerala,18780.0,m2,5,18.6,0
+VEN0215,Open ground,Uttar Pradesh,59990.0,m2,12,74.3,1
+VEN0216,Temple complex,West Bengal,12390.0,m2,2,14.5,1
+VEN0217,Stadium,Kerala,6.59,acre,18,72.8,0
+VEN0218,Stadium,Maharashtra,30500.0,m2,25,89.7,0
+VEN0219,Temple complex,Maharashtra,7800.0,m2,2,8.0,0
+VEN0220,Street/route,Andhra Pradesh,33140.0,m2,6,40.9,0
+VEN0221,Open ground,West Bengal,87480.0,m2,18,109.7,0
+VEN0222,Open ground,Karnataka,56030.0,m2,15,68.5,0
+VEN0223,Street/route,Maharashtra,8.11,acre,10,35.6,1
+VEN0224,Railway station,Maharashtra,23630.0,m2,6,36.5,0
+VEN0225,Open ground,West Bengal,6.81,acre,8,34.2,0
+VEN0226,Railway station,Maharashtra,1.03,acre,2,12.7,0
+VEN0227,Railway station,Uttar Pradesh,12700.0,m2,4,16.4,0
+VEN0228,Open ground,Uttar Pradesh,96680.0,m2,34,114.5,0
+VEN0229,Open ground,Kerala,53430.0,m2,20,70.8,0
+VEN0230,Railway station,Uttar Pradesh,4.87,acre,4,28.8,0
+VEN0231,Temple complex,Andhra Pradesh,5920.0,m2,1,3.0,0
+VEN0232,Temple complex,Maharashtra,11110.0,m2,3,14.5,1
+VEN0233,Street/route,Gujarat,24620.0,m2,5,30.1,0
+VEN0234,Railway station,Delhi,10310.0,m2,2,9.4,0
+VEN0235,Street/route,Karnataka,9850.0,m2,3,11.7,0
+VEN0236,Open ground,Andhra Pradesh,48080.0,m2,12,62.5,0
+VEN0237,Open ground,Gujarat,46030.0,m2,7,45.4,1
+VEN0238,Stadium,Rajasthan,36610.0,m2,28,112.0,1
+VEN0239,Railway station,Andhra Pradesh,9860.0,m2,4,16.3,1
+VEN0240,Open ground,Punjab,13.43,acre,12,66.5,0
+VEN0241,Street/route,Uttar Pradesh,17310.0,m2,3,20.1,0
+VEN0242,Open ground,West Bengal,47260.0,m2,13,55.7,0
+VEN0243,Railway station,Karnataka,11830.0,m2,4,19.5,1
+VEN0244,Temple complex,Punjab,1.86,acre,5,15.1,0
+VEN0245,Railway station,Kerala,12880.0,m2,5,17.0,1
+VEN0246,Open ground,Uttar Pradesh,51430.0,m2,14,55.3,0
+VEN0247,Temple complex,Punjab,6850.0,m2,1,4.1,0
+VEN0248,Stadium,Uttar Pradesh,29350.0,m2,18,85.5,0
+VEN0249,Stadium,West Bengal,32830.0,m2,19,91.2,0
+VEN0250,Open ground,West Bengal,54980.0,m2,10,60.7,1
+VEN0251,Street/route,Uttar Pradesh,9300.0,m2,1,7.2,0
+VEN0252,Stadium,Gujarat,37110.0,m2,32,115.9,1
+VEN0253,Open ground,Maharashtra,17.81,acre,21,87.3,0
+VEN0254,Stadium,Maharashtra,14530.0,m2,8,50.3,0
+VEN0255,Street/route,Uttar Pradesh,25960.0,m2,7,26.7,0
+VEN0256,Temple complex,Maharashtra,3620.0,m2,1,3.3,1
+VEN0257,Open ground,Uttar Pradesh,67440.0,m2,15,89.0,0
+VEN0258,Temple complex,Tamil Nadu,10420.0,m2,1,8.8,0
+VEN0259,Temple complex,Uttar Pradesh,8330.0,m2,1,6.7,0
+VEN0260,Temple complex,Andhra Pradesh,2.08,acre,2,12.5,1
+VEN0261,Stadium,Karnataka,21210.0,m2,12,62.7,0
+VEN0262,Open ground,Kerala,59350.0,m2,18,76.4,0
+VEN0263,Stadium,Bihar,9150.0,m2,8,30.1,0
+VEN0264,Street/route,Uttar Pradesh,51600.0,m2,15,51.7,1
+VEN0265,Open ground,West Bengal,117820.0,m2,20,135.9,0
+VEN0266,Street/route,Andhra Pradesh,35380.0,m2,6,36.3,0
+VEN0267,Open ground,Rajasthan,25530.0,m2,8,31.5,0
+VEN0268,Open ground,Tamil Nadu,29630.0,m2,10,39.4,0
+VEN0269,Temple complex,Maharashtra,10120.0,m2,1,5.4,0
+VEN0270,Railway station,Bihar,6680.0,m2,2,12.7,0
+VEN0271,Street/route,Tamil Nadu,28320.0,m2,4,26.2,0
+VEN0272,Stadium,Tamil Nadu,3.77,acre,11,44.5,0
+VEN0273,Street/route,Andhra Pradesh,14960.0,m2,6,20.1,0
+VEN0274,Street/route,Uttar Pradesh,18950.0,m2,3,12.6,0
+VEN0275,Temple complex,Kerala,7670.0,m2,1,5.6,0
+VEN0276,Railway station,Delhi,16700.0,m2,5,28.3,0
+VEN0277,Stadium,Uttar Pradesh,21360.0,m2,18,67.1,0
+VEN0278,Railway station,Uttar Pradesh,10270.0,m2,4,14.7,0
+VEN0279,Temple complex,West Bengal,12470.0,m2,3,9.0,1
+VEN0280,Railway station,Delhi,9820.0,m2,4,12.3,0
+VEN0281,Open ground,Bihar,43420.0,m2,11,50.5,0
+VEN0282,Railway station,Delhi,15240.0,m2,5,18.0,1
+VEN0283,Street/route,Tamil Nadu,10600.0,m2,4,12.3,0
+VEN0284,Open ground,Delhi,63300.0,m2,16,68.5,0
+VEN0285,Temple complex,Maharashtra,8140.0,m2,3,14.6,0
+VEN0286,Temple complex,Punjab,35030.0,m2,10,37.5,1
+VEN0287,Stadium,Uttar Pradesh,29640.0,m2,17,95.7,0
+VEN0288,Railway station,Uttar Pradesh,1.9,acre,7,20.9,0
+VEN0289,Temple complex,Maharashtra,10370.0,m2,3,14.6,0
+VEN0290,Temple complex,Bihar,14480.0,m2,5,15.9,0
+VEN0291,Stadium,Maharashtra,30310.0,m2,16,,0
+VEN0292,Railway station,Maharashtra,12740.0,m2,5,28.4,0
+VEN0293,Open ground,Bihar,85340.0,m2,14,94.2,0
+VEN0294,Stadium,Punjab,37700.0,m2,17,114.0,0
+VEN0295,Open ground,Andhra Pradesh,43980.0,m2,9,52.0,0
+VEN0296,Street/route,Delhi,18220.0,m2,3,20.7,0
+VEN0297,Open ground,Bihar,121650.0,m2,34,,0
+VEN0298,Temple complex,Karnataka,11600.0,m2,2,,1
+VEN0299,Open ground,Punjab,17.12,acre,20,92.6,1
+VEN0300,Temple complex,Karnataka,11830.0,m2,4,18.2,0
+VEN0301,Stadium,Rajasthan,43230.0,m2,21,128.4,0
+VEN0302,Open ground,Uttar Pradesh,30.71,acre,43,147.3,0
+VEN0303,Railway station,West Bengal,3.15,acre,6,26.0,0
+VEN0304,Temple complex,Uttar Pradesh,7170.0,m2,2,6.5,0
+VEN0305,Temple complex,Gujarat,10900.0,m2,2,10.1,0
+VEN0306,Street/route,West Bengal,10850.0,m2,2,12.9,0
+VEN0307,Open ground,Karnataka,67250.0,m2,16,70.5,0
+VEN0308,Open ground,Punjab,46340.0,m2,10,51.5,0
+VEN0309,Open ground,Andhra Pradesh,13.45,acre,14,67.0,0
+VEN0310,Temple complex,Gujarat,11930.0,m2,2,11.6,1
+VEN0311,Stadium,Bihar,26430.0,m2,17,78.8,0
+VEN0312,Temple complex,Punjab,9680.0,m2,1,,0
+VEN0313,Temple complex,Uttar Pradesh,13170.0,m2,3,16.1,0
+VEN0314,Railway station,Karnataka,14860.0,m2,7,27.2,0
+VEN0315,Stadium,Kerala,10.65,acre,39,131.0,0
+VEN0316,Temple complex,Bihar,9050.0,m2,2,12.4,0
+VEN0317,Stadium,Maharashtra,60590.0,m2,30,183.7,0
+VEN0318,Street/route,Uttar Pradesh,14480.0,m2,3,11.2,0
+VEN0319,Temple complex,West Bengal,4.74,acre,4,17.8,0
+VEN0320,Stadium,Punjab,18250.0,m2,17,56.6,1
+VEN0321,Temple complex,Punjab,2.42,acre,1,8.3,1
+VEN0322,Stadium,Bihar,50460.0,m2,22,148.6,0
+VEN0323,Temple complex,West Bengal,7010.0,m2,1,5.7,0
+VEN0324,Stadium,Andhra Pradesh,23270.0,m2,11,72.5,1
+VEN0325,Temple complex,Bihar,8540.0,m2,2,6.9,1
+VEN0326,Open ground,Uttar Pradesh,31950.0,m2,11,38.5,0
+VEN0327,Open ground,Uttar Pradesh,111150.0,m2,29,133.5,0
+VEN0328,Street/route,Uttar Pradesh,2.97,acre,3,12.7,0
+VEN0329,Stadium,West Bengal,4.94,acre,9,62.5,0
+VEN0330,Railway station,Bihar,11110.0,m2,6,24.9,0
+VEN0331,Railway station,Gujarat,12140.0,m2,6,23.4,0
+VEN0332,Open ground,Maharashtra,20090.0,m2,4,25.4,1
+VEN0333,Railway station,Karnataka,8350.0,m2,2,12.4,0
+VEN0334,Open ground,Kerala,57720.0,m2,12,68.9,0
+VEN0335,Railway station,Rajasthan,4.37,acre,6,29.2,0
+VEN0336,Railway station,Karnataka,14350.0,m2,5,28.3,0
+VEN0337,Stadium,Andhra Pradesh,36640.0,m2,17,107.0,1
+VEN0338,Open ground,Maharashtra,25.75,acre,21,124.2,0
+VEN0339,Stadium,Maharashtra,27340.0,m2,23,82.8,0
+VEN0340,Stadium,West Bengal,23790.0,m2,14,72.4,0
+VEN0341,Open ground,Delhi,95460.0,m2,34,108.9,0
+VEN0342,Open ground,Karnataka,28760.0,m2,9,40.9,0
+VEN0343,Temple complex,Delhi,6350.0,m2,1,7.1,0
+VEN0344,Open ground,Karnataka,9.26,acre,12,46.3,0
+VEN0345,Open ground,West Bengal,21.74,acre,17,106.8,0
+VEN0346,Temple complex,Maharashtra,20840.0,m2,6,19.9,0
+VEN0347,Temple complex,Delhi,7940.0,m2,4,15.0,1
+VEN0348,Stadium,Andhra Pradesh,24940.0,m2,14,74.2,0
+VEN0349,Open ground,Karnataka,89570.0,m2,32,106.3,0
+VEN0350,Railway station,Delhi,6840.0,m2,4,15.9,0
+VEN0351,Street/route,West Bengal,28270.0,m2,7,28.7,0
+VEN0352,Stadium,Maharashtra,14360.0,m2,7,41.8,0
+VEN0353,Temple complex,Uttar Pradesh,5.1,acre,5,19.6,1
+VEN0354,Railway station,Kerala,21790.0,m2,6,39.2,0
+VEN0355,Street/route,Uttar Pradesh,8.16,acre,7,28.1,0
+VEN0356,Open ground,Uttar Pradesh,13.01,acre,12,77.9,0
+VEN0357,Open ground,Maharashtra,67880.0,m2,12,79.5,0
+VEN0358,Open ground,Delhi,36400.0,m2,14,49.2,0
+VEN0359,Open ground,Andhra Pradesh,62300.0,m2,21,76.9,0
+VEN0360,Street/route,Tamil Nadu,11130.0,m2,4,15.0,0
+VEN0361,Street/route,Kerala,18930.0,m2,7,25.4,0
+VEN0362,Railway station,Uttar Pradesh,8970.0,m2,3,13.8,0
+VEN0363,Railway station,Bihar,6110.0,m2,2,11.9,0
+VEN0364,Railway station,Karnataka,2.82,acre,5,18.2,0
+VEN0365,Railway station,Maharashtra,6350.0,m2,3,12.2,1
+VEN0366,Temple complex,Uttar Pradesh,11290.0,m2,3,13.7,0
+VEN0367,Open ground,Karnataka,37750.0,m2,16,47.7,0
+VEN0368,Railway station,Maharashtra,11940.0,m2,6,26.1,0
+VEN0369,Street/route,Delhi,12570.0,m2,2,14.1,1
+VEN0370,Open ground,Karnataka,13.38,acre,12,60.9,0
+VEN0371,Railway station,Gujarat,17320.0,m2,3,23.2,0
+VEN0372,Open ground,Tamil Nadu,51860.0,m2,11,58.9,0
+VEN0373,Open ground,Uttar Pradesh,94430.0,m2,19,109.6,1
+VEN0374,Temple complex,Andhra Pradesh,9610.0,m2,1,3.0,0
+VEN0375,Open ground,Uttar Pradesh,59850.0,m2,12,72.5,0
+VEN0376,Open ground,Kerala,36100.0,m2,11,39.4,0
+VEN0377,Stadium,Karnataka,13.51,acre,24,164.5,0
+VEN0378,Open ground,Punjab,6.44,acre,9,31.3,0
+VEN0379,Open ground,Karnataka,91320.0,m2,28,116.0,1
+VEN0380,Open ground,Maharashtra,31090.0,m2,11,35.4,0
+VEN0381,Street/route,Bihar,14420.0,m2,5,16.0,0
+VEN0382,Stadium,Kerala,23400.0,m2,21,77.8,1
+VEN0383,Street/route,Tamil Nadu,3380.0,m2,1,3.0,1
+VEN0384,Railway station,Delhi,7930.0,m2,4,13.4,0
+VEN0385,Open ground,Kerala,22.0,acre,25,103.1,0
+VEN0386,Open ground,Bihar,71130.0,m2,13,86.2,0
+VEN0387,Street/route,Maharashtra,4.71,acre,5,22.0,1
+VEN0388,Street/route,Punjab,7.57,acre,5,29.3,1
+VEN0389,Stadium,West Bengal,13250.0,m2,9,43.5,0
+VEN0390,Street/route,Kerala,19960.0,m2,3,18.8,1
+VEN0391,Stadium,Tamil Nadu,27400.0,m2,12,80.7,0
+VEN0392,Stadium,Rajasthan,18520.0,m2,9,51.8,0
+VEN0393,Temple complex,Maharashtra,6370.0,m2,2,10.9,1
+VEN0394,Street/route,Uttar Pradesh,17170.0,m2,6,23.7,0
+VEN0395,Temple complex,West Bengal,6820.0,m2,1,5.3,1
+VEN0396,Stadium,Uttar Pradesh,31430.0,m2,19,,0
+VEN0397,Railway station,Uttar Pradesh,8580.0,m2,2,9.7,0
+VEN0398,Temple complex,Kerala,6260.0,m2,2,9.7,0
+VEN0399,Street/route,Maharashtra,22970.0,m2,5,25.8,0
+VEN0400,Stadium,Bihar,15300.0,m2,10,46.4,0
+VEN0401,Open ground,West Bengal,49860.0,m2,14,59.5,0
+VEN0402,Railway station,Tamil Nadu,6170.0,m2,1,8.1,0
+VEN0403,Street/route,Andhra Pradesh,23320.0,m2,7,24.4,0
+VEN0404,Open ground,Maharashtra,38340.0,m2,11,47.6,1
+VEN0405,Railway station,Uttar Pradesh,28570.0,m2,10,38.5,1
+VEN0406,Stadium,Uttar Pradesh,6.21,acre,17,83.2,0
+VEN0407,Railway station,Delhi,5190.0,m2,2,9.4,0
+VEN0408,Street/route,Delhi,40920.0,m2,9,42.5,0
+VEN0409,Street/route,Gujarat,25720.0,m2,8,25.5,0
+VEN0410,Railway station,Gujarat,16990.0,m2,6,29.7,0
+VEN0411,Open ground,Bihar,36850.0,m2,7,40.5,0
+VEN0412,Street/route,Maharashtra,14450.0,m2,4,19.2,0
+VEN0413,Temple complex,Tamil Nadu,22290.0,m2,4,19.9,1
+VEN0414,Stadium,Maharashtra,15510.0,m2,7,36.5,0
+VEN0415,Temple complex,Maharashtra,9200.0,m2,1,9.4,0
+VEN0416,Temple complex,Delhi,18020.0,m2,3,14.8,0
+VEN0417,Temple complex,Gujarat,7960.0,m2,1,3.0,1
+VEN0418,Street/route,Uttar Pradesh,9390.0,m2,2,8.8,0
+VEN0419,Open ground,Andhra Pradesh,20.87,acre,26,101.7,1
+VEN0420,Open ground,Maharashtra,221710.0,m2,53,266.3,1
